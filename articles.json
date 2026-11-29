@@ -1,75 +1,75 @@
 {
-  "generated_at": "28/11/2026",
+  "generated_at": "29/11/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "Récession technique : impact sur la demande tertiaire PACA",
-      "body": "L'Insee confirme l'entrée en récession technique de la France avec deux baisses consécutives du PIB depuis Q2 2026. Cette contraction économique risque de réduire les investissements immobiliers d'entreprise et les relocalisations de sièges sociaux en région PACA.",
-      "impact": "Anticipez une baisse des transactions bureaux/activité PACA et durcissement des négociations commerciales sur les 12 prochains mois.",
-      "date": "28/11/2026",
-      "url": "https://www.laprovence.com/article/economie/9990048906456414/economie-a-larret-que-signifie-lannonce-de-lentree-en-recession-de-la-france",
+      "title": "Hausse du Smic de 0,6% : impact sur les charges d'exploitation",
+      "body": "Le ministre du Travail annonce une revalorisation du Smic d'au moins 0,6% à partir du 1er décembre 2026, premier coup de pouce depuis 2012. Cette augmentation intervient dans un contexte de mobilisation syndicale et risque d'accélérer l'inflation salariale dans les secteurs tertiaires.",
+      "impact": "Les propriétaires de locaux commerciaux et de bureaux PACA doivent anticiper une hausse des charges d'exploitation répercutée par les prestataires et services d'accueil.",
+      "date": "29/11/2026",
+      "url": "https://www.laprovence.com/article/economie/76129828842784/un-coup-de-pouce-au-smic-le-premier-depuis-2012-farandou-detaille-la-hausse-et-met-en-garde-les-entreprises",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Conjoncture",
-          "cls": "tg"
-        },
-        {
           "label": "PACA",
           "cls": "tp"
+        },
+        {
+          "label": "Réglementation",
+          "cls": "tr"
         }
       ]
     },
     {
       "id": "f2",
-      "title": "Dégradation perspective France : impact coûts emprunt immobilier",
-      "body": "S&P Global maintient la note A+ mais abaisse la perspective à négative, menaçant une dégradation future. Cette décision intervient alors que le gouvernement vise un déficit ramené à 5%, un objectif crucial pour éviter la hausse des coûts d'emprunt.",
-      "impact": "Profitez de l'accalmie actuelle pour refinancer les acquisitions tertiaires PACA avant une possible augmentation des taux d'intérêt.",
-      "date": "27/11/2026",
-      "url": "https://www.laprovence.com/article/economie/98391826915763/lagence-de-notation-s-p-global-ouvre-la-porte-a-une-prochaine-degradation-de-la-note-de-la-france",
+      "title": "Engagement RSE : 7 entreprises marseillaises distinguées",
+      "body": "La 22e édition des Trophées des transitions et de la RSE Paca a récompensé sept entreprises régionales du BTP à la manufacture artisanale. Cette reconnaissance du développement durable renforce l'attractivité des locaux aux normes environnementales en région PACA.",
+      "impact": "Les actifs commerciaux et de bureaux certifiés RSE gagneront en valeur locative et en demande auprès des entreprises engagées dans la transition écologique.",
+      "date": "29/11/2026",
+      "url": "https://www.laprovence.com/article/economie/2063596859513715/engagement-rse-ces-7-entreprises-marseillaises-montrent-la-voie-pour-une-economie-plus-durable-et-responsable",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Taux OAT",
-          "cls": "tt"
-        },
-        {
           "label": "PACA",
           "cls": "tp"
+        },
+        {
+          "label": "Marché",
+          "cls": "tm"
         }
       ]
     },
     {
       "id": "f3",
-      "title": "Infra routière Bonpas : amélioration accessibilité zones activité",
-      "body": "L'inauguration de l'échangeur Bonpas le 27 novembre libère enfin l'axe Avignon-Cavaillon-Apt, résorbing un point noir du trafic. Cette amélioration renforce l'attractivité des zones d'activité et commerciales du Vaucluse.",
-      "impact": "Valorisez les actifs locaux d'activité/commerce du couloir Avignon-Apt auprès des occupants sensibles à la logistique.",
-      "date": "28/11/2026",
-      "url": "https://www.laprovence.com/article/economie/1925152041322115/chantier-de-l-echangeur-bonpas-l-axe-avignon-cavaillon-apt-enfin-libere",
+      "title": "Inflation alimentaire de 4% anticipée début 2027",
+      "body": "Le ministre du Commerce Serge Papin anticipe une hausse des prix alimentaires de 4% en début 2027 suite aux négociations commerciales annuelles. Cette inflation pèsera sur les marges des commerces de proximité et restauration en région PACA.",
+      "impact": "Les propriétaires de locaux commerciaux (commerces alimentaires, restauration) doivent réviser leurs prévisions d'indexation de loyers pour 2027 en tenant compte de cette pression inflationniste.",
+      "date": "29/11/2026",
+      "url": "https://www.laprovence.com/article/economie/18704894483773/linflation-dans-lalimentaire-est-inevitable-serge-papin-met-en-garde-contre-une-flambee-des-prix",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Infrastructure",
-          "cls": "tm"
-        },
-        {
           "label": "PACA",
           "cls": "tp"
+        },
+        {
+          "label": "Conjoncture",
+          "cls": "tm"
         }
       ]
     },
     {
       "id": "f4",
-      "title": "Treely : flex-work et cohésion collaborateurs, nouveau modèle",
-      "body": "Basée à Marseille depuis 2022, Treely organise des défis de marche connectés pour renforcer la cohésion des équipes. Cette approche innovante répond à la demande croissante de flex-office et d'espaces collaboratifs modulables en PACA.",
-      "impact": "Proposez des espaces bureau PACA avec services well-being intégrés pour séduire les PME marseillaises adoptant le flex-work.",
-      "date": "27/11/2026",
-      "url": "https://www.laprovence.com/article/economie/9545369783117114/treely-mise-sur-la-marche-pour-rapprocher-les-salaries-et-soutenir-des-causes",
+      "title": "Grève du 1er décembre : mobilisation secteur public et privé",
+      "body": "Une nouvelle grève est prévue le 1er décembre 2026 avec 5,8 millions d'agents publics appelés à mobilisation pour de meilleurs salaires. Les syndicats dénoncent une perte de pouvoir d'achat de 16% depuis 2017, aggravée par un décalage avec le Smic.",
+      "impact": "Les services publics affectés (mairies, administrations) réduiront leur demande d'espaces tertiaires ; anticipez une baisse temporaire d'activité dans les secteurs support en région PACA.",
+      "date": "29/11/2026",
+      "url": "https://www.laprovence.com/article/societe/59409219242418/greve-du-1er-decembre-une-nouvelle-mobilisation-du-prive-et-du-public-prevue-pour-de-meilleurs-salaires",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Flex-office",
-          "cls": "tm"
+          "label": "Réglementation",
+          "cls": "tr"
         },
         {
           "label": "PACA",
@@ -79,20 +79,20 @@
     },
     {
       "id": "f5",
-      "title": "IA et accessibilité : nouvelle demande d'espaces innovants",
-      "body": "Les lunettes connectées Meta équipées de la solution Oorion pour l'autonomie des malvoyants ont été présentées aux Rencontres de l'IA à Marseille le 28 novembre. Cette tendance montre l'émergence d'une demande pour des locaux tertiaires aux normes handicap et dotés de technologies inclusives.",
-      "impact": "Référencez les immeubles bureaux/activité PACA certifiés accessibilité et équipés en infrastructures numériques pour cibler les entreprises tech et RSE.",
+      "title": "Entrepreneuriat régional : Ice Industry séduit Marseille",
+      "body": "La marque de streetwear marseillaise Ice Industry a conquis en un an les figures locales (Lacrim, Alonzo) et rayonne au-delà de Marseille. Cette success-story entrepreneuriale illustre la dynamique du commerce de detail innovant en région PACA.",
+      "impact": "La croissance des PME commerciales marseillaises crée une demande de petits formats retail et espaces logistiques urbains ; opportunité pour les cessions/locations de locaux commerce PACA.",
       "date": "28/11/2026",
-      "url": "https://www.laprovence.com/article/economie/20103253294850/oorion-et-lunettes-meta-lia-au-service-de-lautonomie-des-malvoyants-a-marseille",
+      "url": "https://www.laprovence.com/article/region/1034011671850615/ice-industry-lacrim-alonzo-pax-massilia-ils-succombent-a-la-marque-marseillaise-dun-jeune-issu-des-quartiers-nord",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Innovation",
-          "cls": "tm"
-        },
-        {
           "label": "PACA",
           "cls": "tp"
+        },
+        {
+          "label": "Marché",
+          "cls": "tm"
         }
       ]
     }
@@ -100,50 +100,58 @@
   "macro": [
     {
       "id": "m1",
-      "title": "France en récession : contraction PIB confirmée par l'Insee",
-      "body": "L'Insee valide l'entrée en récession technique avec deux baisses consécutives du PIB depuis Q2 2026. Cette situation détériore les prévisions de croissance et augmente les risques de hausse du chômage et de réduction des investissements d'entreprise.",
-      "impact": "Anticipez une compression des budgets d'expansion immobilière des groupes PACA et une prudence accrue des locataires.",
-      "date": "28/11/2026",
-      "url": "https://www.laprovence.com/article/economie/9990048906456414/economie-a-larret-que-signifie-lannonce-de-lentree-en-recession-de-la-france",
+      "title": "Hausse des salaires : première en 14 ans, inflation salariale attendue",
+      "body": "Le coup de pouce au Smic de 0,6% (premier depuis 2012) et la mobilisation syndicale du 1er décembre dénoncent une perte de pouvoir d'achat de 16% sur 9 ans. Cette dynamique salariale renforce les risques inflationnistes en France et contraint le gouvernement.",
+      "impact": "La BCE et les marchés OAT observeront cette spirale salariale ; les taux longs (OAT 3.70%) pourraient rester soutenus en attente d'une normalisation des salaires.",
+      "date": "29/11/2026",
+      "url": "https://www.laprovence.com/article/economie/76129828842784/un-coup-de-pouce-au-smic-le-premier-depuis-2012-farandou-detaille-la-hausse-et-met-en-garde-les-entreprises",
       "source": "La Provence",
       "tags": [
         {
           "label": "Conjoncture",
-          "cls": "tg"
+          "cls": "tm"
+        },
+        {
+          "label": "Taux",
+          "cls": "tt"
         }
       ]
     },
     {
       "id": "m2",
-      "title": "S&P Global dégrade perspective France : risque de dégradation de note",
-      "body": "L'agence S&P Global abaisse sa perspective sur la France de stable à négative malgré le maintien de la note A+, ouvrant la porte à une dégradation future. Le gouvernement cherche à ramener le déficit public à 5% pour rassurer les marchés et éviter une hausse des coûts d'emprunt.",
-      "impact": "Une dégradation de note augmenterait les rendements OAT (actuellement 3.70%) et les taux Euribor3M (2.15%), renchérissant le financement de projets immobiliers.",
-      "date": "27/11/2026",
-      "url": "https://www.laprovence.com/article/economie/98391826915763/lagence-de-notation-s-p-global-ouvre-la-porte-a-une-prochaine-degradation-de-la-note-de-la-france",
+      "title": "Inflation alimentaire confirmée à 4% début 2027",
+      "body": "Le ministre du Commerce anticipe une flambée de 4% des prix alimentaires en début 2027 suite aux tensions des négociations commerciales annuelles. Cette poussée inflationniste sectorialisée traduit des pressions amont (énergie, logistique) persistantes.",
+      "impact": "L'inflation alimentaire risque d'alimenter les craintes inflationnistes générales en France (actuellement 1.7%) et pourrait justifier le maintien de taux BCE/OAT élevés (3.70% / 2.15% Euribor3M).",
+      "date": "29/11/2026",
+      "url": "https://www.laprovence.com/article/economie/18704894483773/linflation-dans-lalimentaire-est-inevitable-serge-papin-met-en-garde-contre-une-flambee-des-prix",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Taux/Financement",
-          "cls": "tt"
+          "label": "Conjoncture",
+          "cls": "tm"
         },
         {
-          "label": "Géopolitique",
-          "cls": "tg"
+          "label": "Taux",
+          "cls": "tt"
         }
       ]
     },
     {
       "id": "m3",
-      "title": "Contexte macro : taux stables avant possible réévaluation BCE",
-      "body": "Avec l'inflation France à 1.7%, les taux OAT à 3.70% et Euribor3M à 2.15%, la BCE maintient son action clé à 2.15%. L'incertitude récessive redéfinit les attentes de politique monétaire pour 2027.",
-      "impact": "Les taux de financement immobilier restent relativement stables court-terme mais une possible baisse BCE pourrait améliorer l'accès crédit pour les projets tertiaires PACA.",
-      "date": "28/11/2026",
-      "url": "https://www.laprovence.com/article/economie/9990048906456414/economie-a-larret-que-signifie-lannonce-de-lentree-en-recession-de-la-france",
-      "source": "Données marché",
+      "title": "Contexte macroéconomique : OAT 3.70%, Euribor 2.15%, inflation 1.7%",
+      "body": "Les taux obligataires France (OAT 10Y à 3.70%) et l'Euribor 3M (2.15%) reflètent une attente de stabilisation de la BCE (taux 2.15%) face à des risques inflationnistes (hausse Smic, inflation alimentaire 4% attendue). L'inflation globale reste modérée à 1.7%.",
+      "impact": "Les conditions de financement immobilier tertiaire restent contraintes ; les taux crédit pour acquisitions CRE PACA demeureront supérieurs à 3.5-4% sur toute la période 2027.",
+      "date": "29/11/2026",
+      "url": "https://www.laprovence.com/article/economie/76129828842784/un-coup-de-pouce-au-smic-le-premier-depuis-2012-farandou-detaille-la-hausse-et-met-en-garde-les-entreprises",
+      "source": "La Provence / Données Marché",
       "tags": [
         {
-          "label": "BCE/Inflation",
+          "label": "Taux",
           "cls": "tt"
+        },
+        {
+          "label": "Conjoncture",
+          "cls": "tm"
         }
       ]
     }

@@ -1,32 +1,13 @@
 {
-  "generated_at": "29/11/2026",
+  "generated_at": "30/11/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "Hausse du Smic de 0,6% : impact sur les charges d'exploitation",
-      "body": "Le ministre du Travail annonce une revalorisation du Smic d'au moins 0,6% à partir du 1er décembre 2026, premier coup de pouce depuis 2012. Cette augmentation intervient dans un contexte de mobilisation syndicale et risque d'accélérer l'inflation salariale dans les secteurs tertiaires.",
-      "impact": "Les propriétaires de locaux commerciaux et de bureaux PACA doivent anticiper une hausse des charges d'exploitation répercutée par les prestataires et services d'accueil.",
-      "date": "29/11/2026",
-      "url": "https://www.laprovence.com/article/economie/76129828842784/un-coup-de-pouce-au-smic-le-premier-depuis-2012-farandou-detaille-la-hausse-et-met-en-garde-les-entreprises",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "PACA",
-          "cls": "tp"
-        },
-        {
-          "label": "Réglementation",
-          "cls": "tr"
-        }
-      ]
-    },
-    {
-      "id": "f2",
-      "title": "Engagement RSE : 7 entreprises marseillaises distinguées",
-      "body": "La 22e édition des Trophées des transitions et de la RSE Paca a récompensé sept entreprises régionales du BTP à la manufacture artisanale. Cette reconnaissance du développement durable renforce l'attractivité des locaux aux normes environnementales en région PACA.",
-      "impact": "Les actifs commerciaux et de bureaux certifiés RSE gagneront en valeur locative et en demande auprès des entreprises engagées dans la transition écologique.",
-      "date": "29/11/2026",
-      "url": "https://www.laprovence.com/article/economie/2063596859513715/engagement-rse-ces-7-entreprises-marseillaises-montrent-la-voie-pour-une-economie-plus-durable-et-responsable",
+      "title": "CCI Aix-Marseille-Provence : accompagnement entreprises en transition",
+      "body": "La CCI Aix-Marseille-Provence dresse le bilan d'une décennie d'accompagnement des entreprises à travers les crises et transitions énergétiques. La Chambre de commerce intensifie son soutien de la création à la transmission d'entreprise.",
+      "impact": "Opportunité de partenariat pour identifier les PME/ETI en croissance nécessitant des locaux d'activité ou bureaux via les réseaux CCI régionaux.",
+      "date": "30/11/2026",
+      "url": "https://www.laprovence.com/article/economie/37709987051573/aides-aux-entreprises-depuis-10-ans-la-cci-aix-marseille-provence-sur-tous-les-fronts",
       "source": "La Provence",
       "tags": [
         {
@@ -40,31 +21,12 @@
       ]
     },
     {
-      "id": "f3",
-      "title": "Inflation alimentaire de 4% anticipée début 2027",
-      "body": "Le ministre du Commerce Serge Papin anticipe une hausse des prix alimentaires de 4% en début 2027 suite aux négociations commerciales annuelles. Cette inflation pèsera sur les marges des commerces de proximité et restauration en région PACA.",
-      "impact": "Les propriétaires de locaux commerciaux (commerces alimentaires, restauration) doivent réviser leurs prévisions d'indexation de loyers pour 2027 en tenant compte de cette pression inflationniste.",
-      "date": "29/11/2026",
-      "url": "https://www.laprovence.com/article/economie/18704894483773/linflation-dans-lalimentaire-est-inevitable-serge-papin-met-en-garde-contre-une-flambee-des-prix",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "PACA",
-          "cls": "tp"
-        },
-        {
-          "label": "Conjoncture",
-          "cls": "tm"
-        }
-      ]
-    },
-    {
-      "id": "f4",
-      "title": "Grève du 1er décembre : mobilisation secteur public et privé",
-      "body": "Une nouvelle grève est prévue le 1er décembre 2026 avec 5,8 millions d'agents publics appelés à mobilisation pour de meilleurs salaires. Les syndicats dénoncent une perte de pouvoir d'achat de 16% depuis 2017, aggravée par un décalage avec le Smic.",
-      "impact": "Les services publics affectés (mairies, administrations) réduiront leur demande d'espaces tertiaires ; anticipez une baisse temporaire d'activité dans les secteurs support en région PACA.",
-      "date": "29/11/2026",
-      "url": "https://www.laprovence.com/article/societe/59409219242418/greve-du-1er-decembre-une-nouvelle-mobilisation-du-prive-et-du-public-prevue-pour-de-meilleurs-salaires",
+      "id": "f2",
+      "title": "Hausse du SMIC et prix du gaz : impacts opérationnels décembre 2026",
+      "body": "Le 1er décembre 2026 marque l'augmentation du SMIC et une hausse du prix du gaz, tandis que la prime de Noël et l'aide carburant soutiennent le pouvoir d'achat. Ces mesures impactent directement les charges de fonctionnement des locaux commerciaux et d'activité.",
+      "impact": "Anticiper la révision des charges locatives et des budgets énergétiques pour les négociations baux tertiaires PACA au 4e trimestre.",
+      "date": "30/11/2026",
+      "url": "https://www.laprovence.com/article/economie/2164337081706515/hausse-du-smic-et-du-prix-du-gaz-versement-de-la-prime-de-noel-ce-qui-change-a-partir-du-1er-decembre-2026",
       "source": "La Provence",
       "tags": [
         {
@@ -78,12 +40,50 @@
       ]
     },
     {
+      "id": "f3",
+      "title": "Forum emploi Pontet : dynamique recrutement tertiaire Grand Avignon",
+      "body": "Le forum du 3 décembre au Pontet réunit 30 employeurs et professionnels pour l'emploi et la formation auprès des demandeurs d'emploi. Cette concentration offre un baromètre des tensions de recrutement dans le bassin avignonnais.",
+      "impact": "Signal de dynamique recrutement tertiaire en PACA : favorise la recherche de locaux bureaux et centres d'appels dans la zone Avignon-Pontet.",
+      "date": "30/11/2026",
+      "url": "https://www.laprovence.com/article/societe/54875248888055/emploi-formation-et-orientation-le-pontet-accueille-un-forum-dedie-aux-demandeurs-d-emploi",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "PACA",
+          "cls": "tp"
+        },
+        {
+          "label": "Marché",
+          "cls": "tm"
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "title": "Franchise Buffalo Grill : densification commerciale Digne-les-Bains",
+      "body": "Buffalo Grill ouvre son 11e restaurant franchisé le 27 novembre à Digne-les-Bains en zone Saint-Christophe. Cette implantation valide le potentiel commercial et tertiaire du secteur des Alpes-de-Haute-Provence.",
+      "impact": "Hausse de la demande locale en locaux commerce et restauration : vérifier la disponibilité de surfaces complémentaires et parking dans les zones Saint-Christophe et centre-ville dignois.",
+      "date": "30/11/2026",
+      "url": "https://www.laprovence.com/article/societe/16711307770319/le-bison-rouge-de-buffalo-grill-ouvre-son-saloon-dans-la-zone-saint-christophe-a-digne-les-bains",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "PACA",
+          "cls": "tp"
+        },
+        {
+          "label": "Marché",
+          "cls": "tm"
+        }
+      ]
+    },
+    {
       "id": "f5",
-      "title": "Entrepreneuriat régional : Ice Industry séduit Marseille",
-      "body": "La marque de streetwear marseillaise Ice Industry a conquis en un an les figures locales (Lacrim, Alonzo) et rayonne au-delà de Marseille. Cette success-story entrepreneuriale illustre la dynamique du commerce de detail innovant en région PACA.",
-      "impact": "La croissance des PME commerciales marseillaises crée une demande de petits formats retail et espaces logistiques urbains ; opportunité pour les cessions/locations de locaux commerce PACA.",
-      "date": "28/11/2026",
-      "url": "https://www.laprovence.com/article/region/1034011671850615/ice-industry-lacrim-alonzo-pax-massilia-ils-succombent-a-la-marque-marseillaise-dun-jeune-issu-des-quartiers-nord",
+      "title": "Prix alimentation +1,8% an : mutation demand commerce proximité PACA",
+      "body": "Face à l'inflation alimentaire persistante (+1,8% annuel), les applications de comparaison de courses se multiplient en Provence avec des économies de 80€/mois. Cette tendance accélère la polarisation entre commerce concentré et proximité de quartier.",
+      "impact": "Repositionner les surfaces commerce PACA : petits formats proximité (+) et locaux pour pure-players food-tech (apps, points retrait) émergent vs galeries commerciales traditionnelles.",
+      "date": "30/11/2026",
+      "url": "https://www.laprovence.com/article/economie/13315874894739/pres-de-80-euros-par-mois-deconomies-face-a-la-crise-les-applications-de-comparaison-de-courses-sarrachent",
       "source": "La Provence",
       "tags": [
         {
@@ -100,35 +100,35 @@
   "macro": [
     {
       "id": "m1",
-      "title": "Hausse des salaires : première en 14 ans, inflation salariale attendue",
-      "body": "Le coup de pouce au Smic de 0,6% (premier depuis 2012) et la mobilisation syndicale du 1er décembre dénoncent une perte de pouvoir d'achat de 16% sur 9 ans. Cette dynamique salariale renforce les risques inflationnistes en France et contraint le gouvernement.",
-      "impact": "La BCE et les marchés OAT observeront cette spirale salariale ; les taux longs (OAT 3.70%) pourraient rester soutenus en attente d'une normalisation des salaires.",
+      "title": "Transitions énergétiques et sociétales : focus Trophées Économie PACA",
+      "body": "La Provence lance sa série Trophées de l'Économie le 3 décembre 2026 à Marseille autour des transitions environnementales et sociétales. Cet événement positionne la région au cœur des enjeux décarbonation tertiaire et RSE.",
+      "impact": "Les transitions énergétiques structurent la demande en bureaux BBC/RE2020 et locaux activité éco-responsables : amplifier l'offre certifiée en PACA.",
       "date": "29/11/2026",
-      "url": "https://www.laprovence.com/article/economie/76129828842784/un-coup-de-pouce-au-smic-le-premier-depuis-2012-farandou-detaille-la-hausse-et-met-en-garde-les-entreprises",
+      "url": "https://www.laprovence.com/article/economie/112735813976115/trophees-de-leconomie-tables-rondes-notre-region-au-coeur-des-transitions-avec-la-provence",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Conjoncture",
-          "cls": "tm"
+          "label": "Géopolitique",
+          "cls": "tg"
         },
         {
-          "label": "Taux",
-          "cls": "tt"
+          "label": "PACA",
+          "cls": "tp"
         }
       ]
     },
     {
       "id": "m2",
-      "title": "Inflation alimentaire confirmée à 4% début 2027",
-      "body": "Le ministre du Commerce anticipe une flambée de 4% des prix alimentaires en début 2027 suite aux tensions des négociations commerciales annuelles. Cette poussée inflationniste sectorialisée traduit des pressions amont (énergie, logistique) persistantes.",
-      "impact": "L'inflation alimentaire risque d'alimenter les craintes inflationnistes générales en France (actuellement 1.7%) et pourrait justifier le maintien de taux BCE/OAT élevés (3.70% / 2.15% Euribor3M).",
-      "date": "29/11/2026",
-      "url": "https://www.laprovence.com/article/economie/18704894483773/linflation-dans-lalimentaire-est-inevitable-serge-papin-met-en-garde-contre-une-flambee-des-prix",
+      "title": "Inflation alimentaire 1,8% annuel : contexte de financement tertiaire",
+      "body": "L'inflation alimentaire persiste à +1,8% sur un an malgré les modérations macroéconomiques. Ce contexte inflationniste partiel maintient les pressios sur les taux BCE et OAT (3.70% actuellement).",
+      "impact": "Les conditions de financement immobilier PACA restent tendues : privilégier les taux fixes long terme avant nouveaux chocs inflationnistes.",
+      "date": "30/11/2026",
+      "url": "https://www.laprovence.com/article/economie/13315874894739/pres-de-80-euros-par-mois-deconomies-face-a-la-crise-les-applications-de-comparaison-de-courses-sarrachent",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Conjoncture",
-          "cls": "tm"
+          "label": "Inflation",
+          "cls": "tt"
         },
         {
           "label": "Taux",
@@ -138,20 +138,20 @@
     },
     {
       "id": "m3",
-      "title": "Contexte macroéconomique : OAT 3.70%, Euribor 2.15%, inflation 1.7%",
-      "body": "Les taux obligataires France (OAT 10Y à 3.70%) et l'Euribor 3M (2.15%) reflètent une attente de stabilisation de la BCE (taux 2.15%) face à des risques inflationnistes (hausse Smic, inflation alimentaire 4% attendue). L'inflation globale reste modérée à 1.7%.",
-      "impact": "Les conditions de financement immobilier tertiaire restent contraintes ; les taux crédit pour acquisitions CRE PACA demeureront supérieurs à 3.5-4% sur toute la période 2027.",
+      "title": "Redynamisation territoriale : besoins immobiliers multiservices villages PACA",
+      "body": "Le projet multiservice intergénérationnel en cours à Moulès (Arles) depuis 4 ans illustre la stratégie de redynamisation des villages provençaux via l'immobilier mixte. Cette dynamique s'accélère post-crise structurelle.",
+      "impact": "Opportunité d'investissement en SCPI/fonds sectoriels immobiliers tertiaire rural PACA : diversifier l'offre mixte habitation-commerce-services dans les bourgs.",
       "date": "29/11/2026",
-      "url": "https://www.laprovence.com/article/economie/76129828842784/un-coup-de-pouce-au-smic-le-premier-depuis-2012-farandou-detaille-la-hausse-et-met-en-garde-les-entreprises",
-      "source": "La Provence / Données Marché",
+      "url": "https://www.laprovence.com/article/societe/13062897453794/imagine-pour-redynamiser-le-village-arlesien-de-moules-un-projet-immobilier-attend-toujours-des-partenaires",
+      "source": "La Provence",
       "tags": [
         {
-          "label": "Taux",
-          "cls": "tt"
+          "label": "Investissement",
+          "cls": "ti2"
         },
         {
-          "label": "Conjoncture",
-          "cls": "tm"
+          "label": "PACA",
+          "cls": "tp"
         }
       ]
     }

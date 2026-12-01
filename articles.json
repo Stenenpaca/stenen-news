@@ -1,13 +1,13 @@
 {
-  "generated_at": "30/11/2026",
+  "generated_at": "01/12/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "CCI Aix-Marseille-Provence : accompagnement entreprises en transition",
-      "body": "La CCI Aix-Marseille-Provence dresse le bilan d'une décennie d'accompagnement des entreprises à travers les crises et transitions énergétiques. La Chambre de commerce intensifie son soutien de la création à la transmission d'entreprise.",
-      "impact": "Opportunité de partenariat pour identifier les PME/ETI en croissance nécessitant des locaux d'activité ou bureaux via les réseaux CCI régionaux.",
-      "date": "30/11/2026",
-      "url": "https://www.laprovence.com/article/economie/37709987051573/aides-aux-entreprises-depuis-10-ans-la-cci-aix-marseille-provence-sur-tous-les-fronts",
+      "title": "Data center MRS5 : 200 emplois et reconversion de friche",
+      "body": "Digital Realty achève sur le port de Marseille son cinquième data center, transformant une friche industrielle en hub numérique. Le site, livré au printemps 2027, créera 200 emplois et privilégiera les énergies renouvelables avec refroidissement par eau de Gardanne.",
+      "impact": "Opportunités d'immobilier d'activité tertiaire haute-tech en zone portuaire marseillaise ; dynamique positive pour locaux techniques et bureaux connexes.",
+      "date": "01/12/2026",
+      "url": "https://www.laprovence.com/article/economie/37591474452485/a-marseille-le-futur-data-center-mrs5-mise-sur-le-vert-et-lemploi-local",
       "source": "La Provence",
       "tags": [
         {
@@ -22,30 +22,30 @@
     },
     {
       "id": "f2",
-      "title": "Hausse du SMIC et prix du gaz : impacts opérationnels décembre 2026",
-      "body": "Le 1er décembre 2026 marque l'augmentation du SMIC et une hausse du prix du gaz, tandis que la prime de Noël et l'aide carburant soutiennent le pouvoir d'achat. Ces mesures impactent directement les charges de fonctionnement des locaux commerciaux et d'activité.",
-      "impact": "Anticiper la révision des charges locatives et des budgets énergétiques pour les négociations baux tertiaires PACA au 4e trimestre.",
-      "date": "30/11/2026",
-      "url": "https://www.laprovence.com/article/economie/2164337081706515/hausse-du-smic-et-du-prix-du-gaz-versement-de-la-prime-de-noel-ce-qui-change-a-partir-du-1er-decembre-2026",
+      "title": "Tarification électricité : nouveaux horaires heures creuses/pleines",
+      "body": "EDF modifie à partir du 1er décembre 2026 les horaires de tarification électricité pour s'adapter aux saisons et production d'énergies renouvelables. Cette flexibilisation impacte directement les charges d'exploitation des immeubles tertiaires et commerciaux.",
+      "impact": "Prévoir la révision des clauses énergétiques des baux tertiaires PACA ; opportunité de valorisation pour locaux équipés de solutions smart-energy.",
+      "date": "01/12/2026",
+      "url": "https://www.laprovence.com/article/economie/72463875586455/heures-creuses-heures-pleines-les-nouveaux-horaires-qui-est-concerne-ce-qui-change-a-partir-de-ce-mardi",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Réglementation",
-          "cls": "tr"
-        },
-        {
           "label": "PACA",
           "cls": "tp"
+        },
+        {
+          "label": "Réglementation",
+          "cls": "tr"
         }
       ]
     },
     {
       "id": "f3",
-      "title": "Forum emploi Pontet : dynamique recrutement tertiaire Grand Avignon",
-      "body": "Le forum du 3 décembre au Pontet réunit 30 employeurs et professionnels pour l'emploi et la formation auprès des demandeurs d'emploi. Cette concentration offre un baromètre des tensions de recrutement dans le bassin avignonnais.",
-      "impact": "Signal de dynamique recrutement tertiaire en PACA : favorise la recherche de locaux bureaux et centres d'appels dans la zone Avignon-Pontet.",
-      "date": "30/11/2026",
-      "url": "https://www.laprovence.com/article/societe/54875248888055/emploi-formation-et-orientation-le-pontet-accueille-un-forum-dedie-aux-demandeurs-d-emploi",
+      "title": "Free Pro certifiée SecNumCloud : atout cyber-souveraineté",
+      "body": "L'opérateur B2B marseillais Free Pro obtient la certification SecNumCloud 3.2 de l'ANSSI après deux ans de conformité. Ce sésame ouvre l'accès à un marché fermé de données sensibles et infrastructure cloud hautement sécurisée.",
+      "impact": "Demande croissante de locaux sécurisés haute-spec pour data-centers et centres informatiques ; positif pour bureaux R&D et locaux techno en PACA.",
+      "date": "01/12/2026",
+      "url": "https://www.laprovence.com/article/economie/1287563371666315/donnees-sensibles-et-cybersecurite-comment-free-pro-decroche-la-certification-cloud-la-plus-stricte-de-letat",
       "source": "La Provence",
       "tags": [
         {
@@ -60,11 +60,11 @@
     },
     {
       "id": "f4",
-      "title": "Franchise Buffalo Grill : densification commerciale Digne-les-Bains",
-      "body": "Buffalo Grill ouvre son 11e restaurant franchisé le 27 novembre à Digne-les-Bains en zone Saint-Christophe. Cette implantation valide le potentiel commercial et tertiaire du secteur des Alpes-de-Haute-Provence.",
-      "impact": "Hausse de la demande locale en locaux commerce et restauration : vérifier la disponibilité de surfaces complémentaires et parking dans les zones Saint-Christophe et centre-ville dignois.",
-      "date": "30/11/2026",
-      "url": "https://www.laprovence.com/article/societe/16711307770319/le-bison-rouge-de-buffalo-grill-ouvre-son-saloon-dans-la-zone-saint-christophe-a-digne-les-bains",
+      "title": "La Meulerie : success-story commerciale en franchise",
+      "body": "La fromagerie-snacking marseillaise La Meulerie lance son réseau de franchise après succès de quatre boutiques phocéennes. Aix et Toulouse constituent les premiers relais de cette expansion commerciale.",
+      "impact": "Accélération de la demande de locaux commerciaux petits formats en PACA ; signal positif pour transactions retail premium et emplacements de prestige.",
+      "date": "01/12/2026",
+      "url": "https://www.laprovence.com/article/economie/24637858754894/marseille-la-success-story-la-meulerie-mise-sur-la-franchise",
       "source": "La Provence",
       "tags": [
         {
@@ -72,18 +72,18 @@
           "cls": "tp"
         },
         {
-          "label": "Marché",
+          "label": "Commerce",
           "cls": "tm"
         }
       ]
     },
     {
       "id": "f5",
-      "title": "Prix alimentation +1,8% an : mutation demand commerce proximité PACA",
-      "body": "Face à l'inflation alimentaire persistante (+1,8% annuel), les applications de comparaison de courses se multiplient en Provence avec des économies de 80€/mois. Cette tendance accélère la polarisation entre commerce concentré et proximité de quartier.",
-      "impact": "Repositionner les surfaces commerce PACA : petits formats proximité (+) et locaux pour pure-players food-tech (apps, points retrait) émergent vs galeries commerciales traditionnelles.",
-      "date": "30/11/2026",
-      "url": "https://www.laprovence.com/article/economie/13315874894739/pres-de-80-euros-par-mois-deconomies-face-a-la-crise-les-applications-de-comparaison-de-courses-sarrachent",
+      "title": "Défis patronaux 2026 en PACA : complexité accrue",
+      "body": "Les anciens lauréats des Trophées de l'Économie de La Provence font état d'une évolution rapide des marchés et technologies compliquant le pilotage d'entreprise. Adaptation stratégique et agilité organisationnelle deviennent critiques pour maintenir la compétitivité.",
+      "impact": "Accroissement de la demande d'espaces flexibles et co-working pour PME-PMI ; tendance flex-office favorable aux propriétaires de petits bureaux PACA.",
+      "date": "01/12/2026",
+      "url": "https://www.laprovence.com/article/economie/71635886060977/trophees-de-leconomie-de-la-provence-etre-patron-en-2026-lavis-de-nos-anciens-laureats",
       "source": "La Provence",
       "tags": [
         {
@@ -100,36 +100,28 @@
   "macro": [
     {
       "id": "m1",
-      "title": "Transitions énergétiques et sociétales : focus Trophées Économie PACA",
-      "body": "La Provence lance sa série Trophées de l'Économie le 3 décembre 2026 à Marseille autour des transitions environnementales et sociétales. Cet événement positionne la région au cœur des enjeux décarbonation tertiaire et RSE.",
-      "impact": "Les transitions énergétiques structurent la demande en bureaux BBC/RE2020 et locaux activité éco-responsables : amplifier l'offre certifiée en PACA.",
-      "date": "29/11/2026",
-      "url": "https://www.laprovence.com/article/economie/112735813976115/trophees-de-leconomie-tables-rondes-notre-region-au-coeur-des-transitions-avec-la-provence",
+      "title": "Énergie : conjoncture stable, Brent autour de 96 USD/bbl",
+      "body": "Le contexte énergétique reste équilibré en fin d'année 2026 avec un Brent stable. Les dynamiques de transition énergétique impactent les normes de performance tertiaire française.",
+      "impact": "Conformité décret tertiaire accentuée ; valorisation des immeubles bas-carbone et HQE ; révision nécessaire des stratégies d'investissement immobilier.",
+      "date": "01/12/2026",
+      "url": "https://www.laprovence.com/article/economie/37591474452485/a-marseille-le-futur-data-center-mrs5-mise-sur-le-vert-et-lemploi-local",
       "source": "La Provence",
       "tags": [
         {
           "label": "Géopolitique",
           "cls": "tg"
-        },
-        {
-          "label": "PACA",
-          "cls": "tp"
         }
       ]
     },
     {
       "id": "m2",
-      "title": "Inflation alimentaire 1,8% annuel : contexte de financement tertiaire",
-      "body": "L'inflation alimentaire persiste à +1,8% sur un an malgré les modérations macroéconomiques. Ce contexte inflationniste partiel maintient les pressios sur les taux BCE et OAT (3.70% actuellement).",
-      "impact": "Les conditions de financement immobilier PACA restent tendues : privilégier les taux fixes long terme avant nouveaux chocs inflationnistes.",
-      "date": "30/11/2026",
-      "url": "https://www.laprovence.com/article/economie/13315874894739/pres-de-80-euros-par-mois-deconomies-face-a-la-crise-les-applications-de-comparaison-de-courses-sarrachent",
+      "title": "Inflation France 2026 : modération à 1.7%, BCE 2.15%",
+      "body": "L'inflation française affiche une trajectoire maîtrisée à 1.7%, compatible avec les objectifs de la BCE qui maintient ses taux directeurs à 2.15%. Ce contexte crédite une stabilité relative des conditions de financement immobilier.",
+      "impact": "OAT 10Y à 3.70% ; taux crédit immobilier entreprise inchangés ; opportunité de refinancement pour opérateurs en PACA avant remontée potentielle.",
+      "date": "01/12/2026",
+      "url": "https://www.laprovence.com/article/economie/72463875586455/heures-creuses-heures-pleines-les-nouveaux-horaires-qui-est-concerne-ce-qui-change-a-partir-de-ce-mardi",
       "source": "La Provence",
       "tags": [
-        {
-          "label": "Inflation",
-          "cls": "tt"
-        },
         {
           "label": "Taux",
           "cls": "tt"
@@ -138,20 +130,16 @@
     },
     {
       "id": "m3",
-      "title": "Redynamisation territoriale : besoins immobiliers multiservices villages PACA",
-      "body": "Le projet multiservice intergénérationnel en cours à Moulès (Arles) depuis 4 ans illustre la stratégie de redynamisation des villages provençaux via l'immobilier mixte. Cette dynamique s'accélère post-crise structurelle.",
-      "impact": "Opportunité d'investissement en SCPI/fonds sectoriels immobiliers tertiaire rural PACA : diversifier l'offre mixte habitation-commerce-services dans les bourgs.",
-      "date": "29/11/2026",
-      "url": "https://www.laprovence.com/article/societe/13062897453794/imagine-pour-redynamiser-le-village-arlesien-de-moules-un-projet-immobilier-attend-toujours-des-partenaires",
+      "title": "Marché du travail PACA : tensions salariales, grèves",
+      "body": "Les salariés d'Aix-en-Provence réclament des augmentations au-delà de l'inflation (1.7%) ; tensions sociales s'intensifient malgré la bonne santé de certains secteurs comme le nucléaire. Pression accrue sur les coûts d'exploitation immobilière et de services.",
+      "impact": "Augmentation du coût de l'entretien et des services immobiliers ; pressions sur négociation bail tertiaire PACA ; révision des charges prévisionnelles nécessaire.",
+      "date": "01/12/2026",
+      "url": "https://www.laprovence.com/article/economie/2256451926722915/greve-sur-le-site-aixois-de-technicatome-on-nous-met-au-regime-sec-alors-que-lentreprise-se-porte-bien",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Investissement",
-          "cls": "ti2"
-        },
-        {
-          "label": "PACA",
-          "cls": "tp"
+          "label": "Marché",
+          "cls": "tm"
         }
       ]
     }

@@ -1,13 +1,13 @@
 {
-  "generated_at": "01/12/2026",
+  "generated_at": "03/12/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "Data center MRS5 : 200 emplois et reconversion de friche",
-      "body": "Digital Realty achève sur le port de Marseille son cinquième data center, transformant une friche industrielle en hub numérique. Le site, livré au printemps 2027, créera 200 emplois et privilégiera les énergies renouvelables avec refroidissement par eau de Gardanne.",
-      "impact": "Opportunités d'immobilier d'activité tertiaire haute-tech en zone portuaire marseillaise ; dynamique positive pour locaux techniques et bureaux connexes.",
-      "date": "01/12/2026",
-      "url": "https://www.laprovence.com/article/economie/37591474452485/a-marseille-le-futur-data-center-mrs5-mise-sur-le-vert-et-lemploi-local",
+      "title": "Tourisme Marseille : rebond attendu aux fêtes de fin d'année",
+      "body": "Malgré une chute des réservations en octobre-novembre, l'adjoint au tourisme reste optimiste pour le retour des visiteurs durant les festivités. Cette dynamique saisonnière pourrait soutenir la demande en espaces hôteliers et commerciaux du centre-ville marseillais.",
+      "impact": "Opportunités de négociation commerciale et hôtelière à Marseille centre sur les périodes festives pour améliorer les conditions d'occupation.",
+      "date": "02/12/2026",
+      "url": "https://www.laprovence.com/article/economie/2359439987428815/tourisme-a-marseille-malgre-la-chute-des-reservations-a-lautomne-ladjoint-julien-harounyan-se-veut-optimiste",
       "source": "La Provence",
       "tags": [
         {
@@ -22,11 +22,11 @@
     },
     {
       "id": "f2",
-      "title": "Tarification électricité : nouveaux horaires heures creuses/pleines",
-      "body": "EDF modifie à partir du 1er décembre 2026 les horaires de tarification électricité pour s'adapter aux saisons et production d'énergies renouvelables. Cette flexibilisation impacte directement les charges d'exploitation des immeubles tertiaires et commerciaux.",
-      "impact": "Prévoir la révision des clauses énergétiques des baux tertiaires PACA ; opportunité de valorisation pour locaux équipés de solutions smart-energy.",
-      "date": "01/12/2026",
-      "url": "https://www.laprovence.com/article/economie/72463875586455/heures-creuses-heures-pleines-les-nouveaux-horaires-qui-est-concerne-ce-qui-change-a-partir-de-ce-mardi",
+      "title": "Coopérative laitière Ubaye : nouvelle implantation à Saint-Pons",
+      "body": "La coopérative historique de Barcelonnette construit un nouvel outil de production à Saint-Pons pour répondre à ses ambitions d'expansion. Cette relocalisation industrielle représente un investissement majeur en immobilier d'activité dans les Alpes-de-Haute-Provence.",
+      "impact": "Suivi des demandes en locaux d'activité/industriels en PACA suite à cette réallocation : opportunités de mise en location des anciens sites ou développement de zones logistiques.",
+      "date": "02/12/2026",
+      "url": "https://www.laprovence.com/article/economie/2351030553741815/pour-que-les-gens-vivent-de-leur-travail-77-ans-apres-un-nouveau-depart-a-la-cooperative-laitiere-de-lubaye",
       "source": "La Provence",
       "tags": [
         {
@@ -34,37 +34,18 @@
           "cls": "tp"
         },
         {
-          "label": "Réglementation",
-          "cls": "tr"
-        }
-      ]
-    },
-    {
-      "id": "f3",
-      "title": "Free Pro certifiée SecNumCloud : atout cyber-souveraineté",
-      "body": "L'opérateur B2B marseillais Free Pro obtient la certification SecNumCloud 3.2 de l'ANSSI après deux ans de conformité. Ce sésame ouvre l'accès à un marché fermé de données sensibles et infrastructure cloud hautement sécurisée.",
-      "impact": "Demande croissante de locaux sécurisés haute-spec pour data-centers et centres informatiques ; positif pour bureaux R&D et locaux techno en PACA.",
-      "date": "01/12/2026",
-      "url": "https://www.laprovence.com/article/economie/1287563371666315/donnees-sensibles-et-cybersecurite-comment-free-pro-decroche-la-certification-cloud-la-plus-stricte-de-letat",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "PACA",
-          "cls": "tp"
-        },
-        {
-          "label": "Marché",
+          "label": "Activité",
           "cls": "tm"
         }
       ]
     },
     {
-      "id": "f4",
-      "title": "La Meulerie : success-story commerciale en franchise",
-      "body": "La fromagerie-snacking marseillaise La Meulerie lance son réseau de franchise après succès de quatre boutiques phocéennes. Aix et Toulouse constituent les premiers relais de cette expansion commerciale.",
-      "impact": "Accélération de la demande de locaux commerciaux petits formats en PACA ; signal positif pour transactions retail premium et emplacements de prestige.",
-      "date": "01/12/2026",
-      "url": "https://www.laprovence.com/article/economie/24637858754894/marseille-la-success-story-la-meulerie-mise-sur-la-franchise",
+      "id": "f3",
+      "title": "Marché des villes jumelles : événement commercial majeur à Aix-en-Provence",
+      "body": "Du 2 au 6 décembre, une vingtaine d'exposants internationaux animent la place François-Villon avec des spécialités d'Europe, d'Afrique et d'Asie. Cet événement illustre la vitalité du commerce de proximité et l'attractivité des espaces publics aixois.",
+      "impact": "Évaluation de la demande en espaces commerciaux temporaires et permanents à Aix-en-Provence suite à ce regain d'animation commerciale urbaine.",
+      "date": "02/12/2026",
+      "url": "https://www.laprovence.com/article/societe/23471084676876/le-marche-des-villes-jumelles-souvre-a-aix-en-provence-un-tour-du-monde-pour-les-papilles",
       "source": "La Provence",
       "tags": [
         {
@@ -78,21 +59,40 @@
       ]
     },
     {
+      "id": "f4",
+      "title": "Contexte macroéconomique : OAT 3.70%, Euribor 2.15%, inflation 1.7%",
+      "body": "Les taux longs restent stables à 3.70% sur les OAT tandis que l'Euribor 3 mois se maintient à 2.15%. L'inflation modérée à 1.7% offre un environnement favorable au financement immobilier d'entreprise en PACA.",
+      "impact": "Conditions de financement favorables pour les acquisitions et relocations tertiaires : privilégier les taux variables court terme pour limiter le coût du crédit.",
+      "date": "03/12/2026",
+      "url": "https://www.stenen-immobilier-paca.fr/donnees-marche",
+      "source": "Données marché",
+      "tags": [
+        {
+          "label": "Taux",
+          "cls": "tt"
+        },
+        {
+          "label": "Financement",
+          "cls": "tt"
+        }
+      ]
+    },
+    {
       "id": "f5",
-      "title": "Défis patronaux 2026 en PACA : complexité accrue",
-      "body": "Les anciens lauréats des Trophées de l'Économie de La Provence font état d'une évolution rapide des marchés et technologies compliquant le pilotage d'entreprise. Adaptation stratégique et agilité organisationnelle deviennent critiques pour maintenir la compétitivité.",
-      "impact": "Accroissement de la demande d'espaces flexibles et co-working pour PME-PMI ; tendance flex-office favorable aux propriétaires de petits bureaux PACA.",
-      "date": "01/12/2026",
-      "url": "https://www.laprovence.com/article/economie/71635886060977/trophees-de-leconomie-de-la-provence-etre-patron-en-2026-lavis-de-nos-anciens-laureats",
+      "title": "Transition énergétique : débats sur réseaux collectifs et réglementations",
+      "body": "Les conflits autour des réseaux de chaleur collectifs (Saint-Martin-les-Eaux) et les grèves industrielles (Velogy Berre-l'Étang) soulignent les tensions sur la conformité énergétique et les normes décret tertiaire. Les enjeux réglementaires se cristallisent autour des coûts de transition énergétique.",
+      "impact": "Anticiper les surcoûts de conformité décret tertiaire pour les bâtiments tertiaires PACA : budgétiser les travaux de décarbonation avant 2027-2030.",
+      "date": "02/12/2026",
+      "url": "https://www.laprovence.com/article/politique/2346196138719815/un-reseau-collectif-de-chaleur-seme-la-discorde-entre-un-habitant-de-saint-martin-les-eaux-et-la-mairie",
       "source": "La Provence",
       "tags": [
         {
-          "label": "PACA",
-          "cls": "tp"
+          "label": "Réglementation",
+          "cls": "tr"
         },
         {
-          "label": "Marché",
-          "cls": "tm"
+          "label": "PACA",
+          "cls": "tp"
         }
       ]
     }
@@ -100,11 +100,26 @@
   "macro": [
     {
       "id": "m1",
-      "title": "Énergie : conjoncture stable, Brent autour de 96 USD/bbl",
-      "body": "Le contexte énergétique reste équilibré en fin d'année 2026 avec un Brent stable. Les dynamiques de transition énergétique impactent les normes de performance tertiaire française.",
-      "impact": "Conformité décret tertiaire accentuée ; valorisation des immeubles bas-carbone et HQE ; révision nécessaire des stratégies d'investissement immobilier.",
-      "date": "01/12/2026",
-      "url": "https://www.laprovence.com/article/economie/37591474452485/a-marseille-le-futur-data-center-mrs5-mise-sur-le-vert-et-lemploi-local",
+      "title": "France : transition vers véhicules électriques et enjeux industriels",
+      "body": "Les véhicules électriques représentent 47% des immatriculations en novembre 2026, dopés par les aides publiques et les modèles abordables. Cette bascule historique fragilise l'industrie automobile thermique française et redessine les chaînes logistiques.",
+      "impact": "Opportunités immobilières en PACA autour des centres de logistique e-mobility et démantèlement automobile ; surveiller les relocalisations d'activités vers zones spécialisées.",
+      "date": "02/12/2026",
+      "url": "https://www.laprovence.com/article/economie/58058664871571/les-voitures-electriques-prennent-la-tete-des-ventes-en-france-renault-peugeot-et-citroen-sur-le-podium",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "Conjoncture",
+          "cls": "tg"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Géopolitique : tensions Nvidia-Chine et enjeux de souveraineté technologique",
+      "body": "Le détournement de puces Nvidia vers la Chine malgré l'embargo provoque une réaction ferme de Washington sous la houlette de Marco Rubio. Cet incident soulève des questions de sécurité nationale et de chaînes d'approvisionnement technologiques.",
+      "impact": "Suivi des relocalisations possibles de data-centers et activités technologiques en France/PACA suite aux nouvelles restrictions géopolitiques américaines.",
+      "date": "02/12/2026",
+      "url": "https://www.laprovence.com/article/economie/2333916049405815/apres-les-aveux-de-jensen-huang-sur-les-puces-detournees-vers-la-chine-washington-veut-des-sanctions",
       "source": "La Provence",
       "tags": [
         {
@@ -114,32 +129,17 @@
       ]
     },
     {
-      "id": "m2",
-      "title": "Inflation France 2026 : modération à 1.7%, BCE 2.15%",
-      "body": "L'inflation française affiche une trajectoire maîtrisée à 1.7%, compatible avec les objectifs de la BCE qui maintient ses taux directeurs à 2.15%. Ce contexte crédite une stabilité relative des conditions de financement immobilier.",
-      "impact": "OAT 10Y à 3.70% ; taux crédit immobilier entreprise inchangés ; opportunité de refinancement pour opérateurs en PACA avant remontée potentielle.",
-      "date": "01/12/2026",
-      "url": "https://www.laprovence.com/article/economie/72463875586455/heures-creuses-heures-pleines-les-nouveaux-horaires-qui-est-concerne-ce-qui-change-a-partir-de-ce-mardi",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "Taux",
-          "cls": "tt"
-        }
-      ]
-    },
-    {
       "id": "m3",
-      "title": "Marché du travail PACA : tensions salariales, grèves",
-      "body": "Les salariés d'Aix-en-Provence réclament des augmentations au-delà de l'inflation (1.7%) ; tensions sociales s'intensifient malgré la bonne santé de certains secteurs comme le nucléaire. Pression accrue sur les coûts d'exploitation immobilière et de services.",
-      "impact": "Augmentation du coût de l'entretien et des services immobiliers ; pressions sur négociation bail tertiaire PACA ; révision des charges prévisionnelles nécessaire.",
-      "date": "01/12/2026",
-      "url": "https://www.laprovence.com/article/economie/2256451926722915/greve-sur-le-site-aixois-de-technicatome-on-nous-met-au-regime-sec-alors-que-lentreprise-se-porte-bien",
+      "title": "Sécurité numérique : cyberattaque Bred Banque Populaire et risques systémiques",
+      "body": "La Banque Populaire victime d'une attaque informatique mercredi annonce la suspension temporaire de ses services numériques ; moins de 3% des clients affectés. Cet incident renforce les inquiétudes sur la résilience du secteur financier français.",
+      "impact": "Vérifier la continuité des contrats de financement immobilier en PACA et renforcer les garde-fous contractuels face aux risques de perturbations bancaires.",
+      "date": "02/12/2026",
+      "url": "https://www.laprovence.com/article/economie/43105240386367/cyberattaque-la-banque-populaire-victime-dun-vol-de-donnees-suspend-son-site-et-son-application",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Marché",
-          "cls": "tm"
+          "label": "Risque",
+          "cls": "tg"
         }
       ]
     }

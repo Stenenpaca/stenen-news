@@ -1,51 +1,13 @@
 {
-  "generated_at": "04/12/2026",
+  "generated_at": "05/12/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "Décarbonation : levier économique pour les industriels provençaux",
-      "body": "Les industriels et décideurs publics du territoire se mobilisent autour de la décarbonation comme opportunité économique internationale. Une vision stratégique long terme émerge pour transformer les contraintes environnementales en avantages compétitifs régionaux.",
-      "impact": "Les propriétaires de locaux activité PACA doivent anticiper la demande croissante de bâtiments décarbonés et certifiés, critères d'accès aux nouveaux marchés clients.",
-      "date": "03/12/2026",
-      "url": "https://www.laprovence.com/article/economie/93719713079815/decarbonation-les-industriels-provencaux-appellent-au-temps-long",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "PACA",
-          "cls": "tp"
-        },
-        {
-          "label": "Marché activité",
-          "cls": "tm"
-        }
-      ]
-    },
-    {
-      "id": "f2",
-      "title": "Agilité et coordination : clés de la stabilité économique PACA",
-      "body": "Christine Fabresse, présidente de la Caisse d'épargne Cepac, appelle à sortir de l'immobilisme via l'agilité permanente et une vision politique collective. Coordination acteurs publics, privés et économiques devient indispensable pour tenir le cap.",
-      "impact": "Les acteurs CRE PACA doivent privilégier les stratégies d'adaptation rapide et les partenariats multi-acteurs pour sécuriser les transactions et financement de biens tertiaires.",
-      "date": "03/12/2026",
-      "url": "https://www.laprovence.com/article/economie/67072048858771/pour-christine-fabresse-presidente-du-directoire-de-la-caisse-depargne-cepac-il-faut-sortir-de-l-immobilisme",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "PACA",
-          "cls": "tp"
-        },
-        {
-          "label": "Financement",
-          "cls": "tt"
-        }
-      ]
-    },
-    {
-      "id": "f3",
-      "title": "Excellence artisanale : patrimoine gastronomique comme moteur PACA",
-      "body": "Corsiglia et Marius Bernard remportent le prix Artisanat-savoir-faire pour incarner l'excellence en Bouches-du-Rhône. Transmission familiale et audace industrielle conjuguent patrimoine vivant et modernité économique.",
-      "impact": "Les commerces de prestige et locaux pour secteur gastronomique/artisanal PACA bénéficient d'une dynamique positive; opportunités locatives aux standards patrimoniaux.",
-      "date": "03/12/2026",
-      "url": "https://www.laprovence.com/article/economie/61807035879250/trophees-de-l-economie-corsiglia-et-marius-bernard-deux-fleurons-gourmands-co-laureats-du-prix-artisanat-savoir-faire",
+      "title": "Passage Agard à Aix : rénovation et remontée en gamme commerciale",
+      "body": "Le chantier de rénovation du Passage Agard à Aix sera livré en octobre 2027 avec les boutiques en place. La SAS Passage Agricole du Crédit Agricole vise une offre commerciale qualitative incarnant l'art de vivre aixois, avec plusieurs enseignes déjà positionnées.",
+      "impact": "Opportunité de transaction commerciale premium à Aix-centre : surveiller les appels d'offres pour locaux retail de standing dans ce secteur stratégique en pleine redynamisation.",
+      "date": "05/12/2026",
+      "url": "https://www.laprovence.com/article/economie/23522039989788/passage-agard-a-aix-le-chantier-de-renovation-livre-avec-les-boutiques-en-place-en-octobre-2027",
       "source": "La Provence",
       "tags": [
         {
@@ -59,12 +21,12 @@
       ]
     },
     {
-      "id": "f4",
-      "title": "Modal Group : leader européen du fret depuis Aix-en-Provence",
-      "body": "Bernard Meï, Manager de l'année 2026, a bâti depuis Aix un champion européen du transport combiné réconciliant fret et écologie. L'autodidacte au flair industriel démontre la viabilité du modèle ferroviaire décarbonalisé en région.",
-      "impact": "Demande croissante d'immobilier logistique et centres de distribution ferroviaires à proximité Aix-Marseille; niches porteuses pour investisseurs CRE PACA.",
-      "date": "03/12/2026",
-      "url": "https://www.laprovence.com/article/economie/61652188548450/trophees-de-l-economie-bernard-mei-l-homme-qui-met-le-fret-sur-les-rails-de-demain-sacre-manager-de-l-annee-2026",
+      "id": "f2",
+      "title": "Centre-ville Aix : redynamisation post-Black Friday et période festive",
+      "body": "Après des samedis plombés par les mouvements sociaux et une ambiance morose, le Black Friday a relancé les affaires aixoises. Les commerçants respirent avec l'arrivée des illuminations de Noël et de l'esprit festif.",
+      "impact": "Signal positif pour la demande de locaux commerciaux et de bureaux à Aix : le trafic de centre-ville reprend, validant les investissements en immobilier retail et activité dans le secteur.",
+      "date": "05/12/2026",
+      "url": "https://www.laprovence.com/article/economie/36165875076843/entre-fin-des-manifestations-et-illuminations-de-noel-les-commercants-respirent-enfin-a-aix-en-provence",
       "source": "La Provence",
       "tags": [
         {
@@ -72,18 +34,18 @@
           "cls": "tp"
         },
         {
-          "label": "Marché activité",
+          "label": "Marché",
           "cls": "tm"
         }
       ]
     },
     {
-      "id": "f5",
-      "title": "Générations engagées : 80 jeunes entrepreneurs redynamisant PACA",
-      "body": "Le palmarès des Trophées reconnait 80 jeunes entrepreneurs et acteurs associatifs porteurs de projets innovants. Cette nouvelle génération imprime un dynamisme durable au tissu économique régional.",
-      "impact": "Opportunités de bureaux flexibles et espaces collaboratifs pour startups PACA; demande structurelle de petites surfaces tertiaires à loyers accessibles.",
-      "date": "03/12/2026",
-      "url": "https://www.laprovence.com/article/economie/2457871121273815/generations-engagees-une-jeunesse-qui-veut-voir-grand-et-faire-bouger-l-economie-regionale",
+      "id": "f3",
+      "title": "Mooving à Oraison : PME industrielle en croissance export",
+      "body": "L'entreprise Mooving, basée à Oraison depuis 2013, conçoit des équipements pour sports d'eau vive et réalise près de 50% de son activité à l'étranger. Issue d'un garage des années 1980, elle est devenue un acteur majeur avec présence Décathlon.",
+      "impact": "Demande de locaux d'activité évolutive en PACA pour PME en croissance export : identifier espaces flexibles type flex-office ou locaux M+ avec possibilité d'extension en zone Alpes.",
+      "date": "04/12/2026",
+      "url": "https://www.laprovence.com/article/region/13886386863950/d-un-garage-aux-rayons-de-decathlon-l-entreprise-d-oraison-mooving-est-devenue-un-cador-des-sports-nautiques",
       "source": "La Provence",
       "tags": [
         {
@@ -91,8 +53,46 @@
           "cls": "tp"
         },
         {
-          "label": "Flex-office",
+          "label": "Activité",
           "cls": "tm"
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "title": "Décarbonation : levier économique pour industriels PACA",
+      "body": "Une table ronde réunissant décideurs publics, énergéticiens et industriels a dressé un diagnostic des atouts et freins du territoire en matière de décarbonation. Les industriels provençaux appellent à une approche de temps long pour cette transition.",
+      "impact": "Transition vers bâtiments tertiaires décarbonés : anticiper la demande de locaux bureaux/activité conformes aux normes futures dans PACA, en particulier pour secteurs énergie-intensifs.",
+      "date": "03/12/2026",
+      "url": "https://www.laprovence.com/article/economie/93719713079815/decarbonation-les-industriels-provencaux-appellent-au-temps-long",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "PACA",
+          "cls": "tp"
+        },
+        {
+          "label": "Régulation",
+          "cls": "tr"
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "title": "Euribor 3M stable à 2.15% : financement immobilier PACA stable",
+      "body": "L'Euribor 3 mois reste stable à 2.15%, maintenant un environnement de taux modéré pour le financement immobilier. Cette stabilité soutient les transactions commerciales et d'activité en PACA.",
+      "impact": "Profiter de la stabilité Euribor 2.15% pour verrouiller les financements client en transaction CRE : fenêtre favorable pour montages emprunteurs avant variation des taux BCE.",
+      "date": "05/12/2026",
+      "url": "https://www.laprovence.com/article/economie/2501374779329515/assurance-vie-que-vaut-vraiment-le-taux-affiche-par-votre-fonds-en-euros",
+      "source": "La Provence - données marché",
+      "tags": [
+        {
+          "label": "Taux",
+          "cls": "tt"
+        },
+        {
+          "label": "Financement",
+          "cls": "tt"
         }
       ]
     }
@@ -100,49 +100,49 @@
   "macro": [
     {
       "id": "m1",
-      "title": "Optimisme entrepreneurial régional malgré tensions commerciales",
-      "body": "Les Trophées de l'Économie soulignent l'espoir porté par les entrepreneurs du territoire. Cependant, le centre-ville marseillais reste fragilisé par les événements du 17 octobre, nécessitant un soutien collectif.",
-      "impact": "Volatilité locative attendue centre-ville Marseille; prioriser zones redynamisation et secteurs ressortis (Euroméditerranée, Vieux-Port restructuré).",
-      "date": "03/12/2026",
-      "url": "https://www.laprovence.com/article/region/2456701548649315/trophees-de-leconomie-de-la-provence-les-forces-vives-du-territoire-entre-optimisme-et-solidarite",
-      "source": "La Provence",
+      "title": "BCE maintient 2.15% : impact financement PACA stable",
+      "body": "La Banque centrale européenne maintient ses taux directeurs à 2.15%, soutenant un environnement de financement prévisible. Cette stabilité bénéficie aux investisseurs immobiliers PACA en réduisant l'incertitude.",
+      "impact": "Communiquer auprès des acquéreurs CRE sur la stabilité BCE/taux pour justifier une prise de risque mesurée en transaction tertiaire PACA.",
+      "date": "05/12/2026",
+      "url": "https://www.laprovence.com/article/economie/36165875076843/entre-fin-des-manifestations-et-illuminations-de-noel-les-commercants-respirent-enfin-a-aix-en-provence",
+      "source": "BCE - données marché",
       "tags": [
         {
-          "label": "Conjoncture France",
+          "label": "Géopolitique",
           "cls": "tg"
+        },
+        {
+          "label": "Taux",
+          "cls": "tt"
         }
       ]
     },
     {
       "id": "m2",
-      "title": "Emploi et RH face aux transitions circulaire et aspirations",
-      "body": "Les professionnels RH échangent sur nouveaux modèles de valeur articulant économie circulaire et évolution des aspirations candidats. Adaptation organisationnelle devient impérative pour rétention talent.",
-      "impact": "Hausse de la demande d'immobilier tertiaire offrant environnements travail innovants (bien-être, durabilité) pour attirer talents; impact positif sur valeurs locatives bureaux PACA.",
-      "date": "03/12/2026",
-      "url": "https://www.laprovence.com/article/region/2453646565986215/24-heures-de-leco-a-marseille-les-ressources-humaines-au-defi-des-transitions",
-      "source": "La Provence",
+      "title": "Inflation France 1.7% : contexte économique modéré favorable",
+      "body": "L'inflation française reste maîtrisée à 1.7%, offrant un contexte de stabilité économique pour les investisseurs. Cette modération soutient la confiance dans les transactions immobilières tertiaires.",
+      "impact": "Valoriser la stabilité macro pour justifier les valuations CRE PACA : inflation contrôlée = risque limité pour les acquéreurs-investisseurs.",
+      "date": "05/12/2026",
+      "url": "https://www.laprovence.com/article/economie/36165875076843/entre-fin-des-manifestations-et-illuminations-de-noel-les-commercants-respirent-enfin-a-aix-en-provence",
+      "source": "La Provence - données marché",
       "tags": [
         {
-          "label": "Conjoncture France",
+          "label": "Conjoncture",
           "cls": "tg"
-        },
-        {
-          "label": "Réglementation",
-          "cls": "tr"
         }
       ]
     },
     {
       "id": "m3",
-      "title": "Données macro France : contexte stable pour investisseurs CRE",
-      "body": "OAT 10Y affichent 3.70%, Euribor 3M à 2.15%, BCE maintient directivité neutre. Inflation France modérée à 1.7%, Brent 96 USD/baril.",
-      "impact": "Coût financement immobilier PACA stable; conditions propices aux acquisitions long terme; arbitrage bureaux/commerce favorable si actifs bien localisés.",
-      "date": "04/12/2026",
-      "url": "https://www.laprovence.com",
-      "source": "Données marché 04/12/2026",
+      "title": "OAT 3.70% : coût de refinancement France stable",
+      "body": "Les obligations françaises (OAT) affichent un taux de 3.70%, reflétant la confiance des marchés dans la solidité économique française. Cette stabilité soutient l'accès au financement des investisseurs PACA.",
+      "impact": "Communiquer sur la solidité du marché obligataire français (OAT 3.70%) pour rassurer les investisseurs instutionnels en transaction CRE PACA.",
+      "date": "05/12/2026",
+      "url": "https://www.laprovence.com/article/economie/2501374779329515/assurance-vie-que-vaut-vraiment-le-taux-affiche-par-votre-fonds-en-euros",
+      "source": "La Provence - données marché",
       "tags": [
         {
-          "label": "Taux OAT/Euribor",
+          "label": "Taux",
           "cls": "tt"
         },
         {

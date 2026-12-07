@@ -1,55 +1,93 @@
 {
-  "generated_at": "06/12/2026",
+  "generated_at": "07/12/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "Budget de Noël en PACA : 537€ moyens, arbitrages commerciaux",
-      "body": "Les ménages provençaux prévoient un budget moyen de 537 euros pour Noël, supérieur à la moyenne nationale, malgré un contexte économique incertain. Cette année, chaque euro compte et les arbitrages budgétaires se multiplient pour les familles.",
-      "impact": "Anticipez une baisse de la demande en locaux commerciaux premium et une pression accrue sur les petites surfaces de rétail en centres urbains dans les prochaines semaines.",
-      "date": "06/12/2026",
-      "url": "https://www.laprovence.com/article/economie/12008179221129/depenses-de-noel-quel-budget-moyen-pour-les-menages-de-notre-region",
+      "title": "Hausse du gaz janvier 2027 : +3,2% attendu, impact sur charges locataires",
+      "body": "Le prix repère du gaz devrait augmenter de 3,2% au 1er janvier 2027, porté par la demande hivernale et les tensions sur les stocks européens. Cette hausse validée par la CRE impactera directement les factures énergétiques des locataires tertiaires en 2027.",
+      "impact": "Anticiper les renégociations de baux tertiaires PACA avec clauses d'indexation énergétique renforcées; prévoir augmentations de charges pour commerces et bureaux.",
+      "date": "07/12/2026",
+      "url": "https://www.laprovence.com/article/economie/1253595100565414/hausse-du-prix-du-gaz-en-janvier-2027-pourquoi-votre-facture-bondit-de-1-000-euros-sur-un-an",
       "source": "La Provence",
       "tags": [
         {
-          "label": "PACA",
-          "cls": "tp"
+          "label": "Énergie",
+          "cls": "tt"
         },
         {
-          "label": "Commerce",
-          "cls": "tm"
+          "label": "PACA",
+          "cls": "tp"
         }
       ]
     },
     {
       "id": "f2",
-      "title": "Défense Var : aménagements base navale Toulon 2035",
-      "body": "La base navale de Toulon se prépare à d'importants aménagements pour accueillir le porte-avions France-Libre prévu en 2035. Ces grandes conférences défense à la CCI du Var soulignent les opportunités d'infrastructures majeures.",
-      "impact": "Opportunité majeure pour négocier des locaux d'activité et bureaux auprès des sous-traitants défense s'implantant à Toulon d'ici 2030.",
-      "date": "06/12/2026",
-      "url": "https://www.laprovence.com/article/societe/261283039513215/pour-accueillir-le-france-libre-la-base-navale-de-toulon-se-prepare-a-de-gros-amenagements",
+      "title": "DLVAgglo intègre l'IA et performance : dynamique économique régionale",
+      "body": "Durance Luberon Verdon agglomération a finalisé son parcours IA et performance lancé en septembre 2026, avec bilan du service économique. Cette initiative positionne le territoire en faveur de l'adoption technologique par les PME locales.",
+      "impact": "Opportunité pour proposer des locaux tertiaires équipés technologies numériques aux entreprises PACA cherchant modernisation et efficacité opérationnelle.",
+      "date": "07/12/2026",
+      "url": "https://www.laprovence.com/article/region/1222373851637714/parcours-ia-et-performance-l-heure-est-au-bilan-pour-durance-luberon-verdon-agglomeration",
       "source": "La Provence",
       "tags": [
         {
-          "label": "PACA",
-          "cls": "tp"
+          "label": "Marché PACA",
+          "cls": "tm"
         },
         {
-          "label": "Marché Var",
-          "cls": "tm"
+          "label": "Économie",
+          "cls": "tp"
         }
       ]
     },
     {
       "id": "f3",
-      "title": "Secteur défense Var : innovation drones/navires autonomes",
-      "body": "Les entreprises varoise présentent des innovations en drones, surveillance maritime et navires autonomes pour transformer les conflits futurs. Ces développements technologiques créent une demande croissante en espaces d'innovation et centres R&D.",
-      "impact": "Accroissement de la demande en bureaux et locaux activité pour PME/PMI de défense en périphérie toulon et côte d'azur varoise.",
-      "date": "06/12/2026",
-      "url": "https://www.laprovence.com/article/region/2610945982957315/drones-navires-autonomes-surveillance-maritime-dans-le-var-les-entreprises-preparent-les-conflits-de-demain",
+      "title": "Ciriers de Provence : expansion commerciale et recrutements 2027 en AHPACA",
+      "body": "L'entreprise inclusive Ciriers de Provence ouvre sa boutique d'usine à Sainte-Tulle après trois ans de croissance à l'export (35 pays). Elle envisage trois recrutements en 2027, confirmant la dynamique économique des Alpes-de-Haute-Provence.",
+      "impact": "Identifier espaces de petite surface retail et locaux d'activité/production à Sainte-Tulle pour entreprises en croissance export; secteur artisanal/inclusif en expansion.",
+      "date": "07/12/2026",
+      "url": "https://www.laprovence.com/article/economie/24702469312421/ciriers-de-provence-un-savoir-faire-rayonnant-a-l-international-ouvre-sa-boutique-a-sainte-tulle",
       "source": "La Provence",
       "tags": [
         {
+          "label": "Commerce",
+          "cls": "tp"
+        },
+        {
           "label": "PACA",
+          "cls": "tm"
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "title": "Vitropole Entreprendre organise café recrutement Vitrolles 10/12",
+      "body": "Le réseau des entrepreneurs Vitropole organise un Café rencontre spécial recrutement jeudi 10 décembre 2026 à Vitrolles (zone Anjoly et Estroublans). Opportunité de networking pour PME tertiaires et activité en recrutement actif.",
+      "impact": "Opportunité de prospection auprès des PME Vitrolles en expansion; identifier besoins en locaux bureaux/activité pour croissance d'effectifs.",
+      "date": "07/12/2026",
+      "url": "https://www.laprovence.com/article/region/1042438290537515/vitropole-entreprendre-invite-les-entreprises-du-territoire-a-un-cafe-rencontre-special-recrutement",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "Vitrolles",
+          "cls": "tp"
+        },
+        {
+          "label": "Marché",
+          "cls": "tm"
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "title": "France Chimie Istres : Semaine métiers 7-11 décembre, recrutements sector",
+      "body": "France Chimie organise la Semaine de la chimie du 7 au 11 décembre 2026 à la Halle 360° Istres, ouverte aux scolaires, demandeurs emploi et entreprises. Dynamique forte du secteur chimie-industrie PACA avec recrutements actifs.",
+      "impact": "Évaluer demandes locaux activité Istres pour industries chimiques en expansion; secteur tertiaire support (R&D, bureaux) en croissance.",
+      "date": "07/12/2026",
+      "url": "https://www.laprovence.com/article/region/1793479770319215/emploi-france-chimie-fait-decouvrir-ses-metiers-a-istres",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "Istres",
           "cls": "tp"
         },
         {
@@ -57,89 +95,63 @@
           "cls": "tm"
         }
       ]
-    },
-    {
-      "id": "f4",
-      "title": "Formations industrie défense Var : adaptation compétences",
-      "body": "Les formations du Var s'adaptent aux besoins futurs de l'industrie de défense avec harmonisation des cursus et compétences. Cette dynamique indique une croissance structurelle du secteur sur 3-5 ans.",
-      "impact": "Anticipez une augmentation de la demande en espaces de formation et centres d'innovation pour accueillir les nouveaux programmes d'ingénierie défense en PACA.",
-      "date": "05/12/2026",
-      "url": "https://www.laprovence.com/article/region/2609156379287715/dans-le-var-les-formations-s-adaptent-et-anticipent-les-futurs-besoins-de-l-industrie-de-defense",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "PACA",
-          "cls": "tp"
-        },
-        {
-          "label": "Marché Var",
-          "cls": "tm"
-        }
-      ]
-    },
-    {
-      "id": "f5",
-      "title": "Trophées économie AHP : décarbonation et innovation",
-      "body": "Les Trophées de l'économie du 8 décembre à Sainte-Tulle honoreront les initiatives innovantes en décarbonation et nouveautés d'entreprises. Ce focus régional reflète une forte attente en matière de transition écologique et responsabilité.",
-      "impact": "Valorisez les locaux et bureaux aux normes RE2020 et démarche ESG auprès des entreprises laureates attendues en PACA.",
-      "date": "06/12/2026",
-      "url": "https://www.laprovence.com/article/economie/31041273708175/decarbonation-innovation-nouveautes-entreprises-et-initiatives-a-l-honneur-dans-les-alpes-de-haute-provence",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "PACA",
-          "cls": "tp"
-        },
-        {
-          "label": "Réglementation",
-          "cls": "tr"
-        }
-      ]
     }
   ],
   "macro": [
     {
       "id": "m1",
-      "title": "OAT 3.70% | Euribor 2.15% | BCE 2.15%",
-      "body": "Les taux obligataires restent élevés à 3.70% sur les OAT 10Y tandis que l'Euribor 3M se maintient à 2.15%. La BCE maintient son taux directeur à 2.15% dans un contexte de vigilance inflationniste modérée à 1.7%.",
-      "impact": "Les taux de financement CRE demeurent élevés (4.5-5.5% selon durée) ; conseillez les transactions rapides avant nouvelle hausse et refinancement sur 7-10 ans pour sécuriser les acquisitions.",
-      "date": "06/12/2026",
-      "url": "https://www.laprovence.com/article/economie/12008179221129/depenses-de-noel-quel-budget-moyen-pour-les-menages-de-notre-region",
-      "source": "Données Marché",
+      "title": "Hausse gaz janvier 2027 : +3,2% confirmé, impact inflation tertiaire",
+      "body": "Le prix du gaz augmente de 3,2% au 1er janvier 2027 selon estimations Hello Watt/Selectra, validé par la CRE. Après 1000 euros de hausse sur 12 mois, les charges énergétiques restent sous tension pour 2027.",
+      "impact": "Facteur inflationniste majeur France : renchérissement charges tertiaires, ajustements baux commerciaux, pression OCR décret tertiaire.",
+      "date": "07/12/2026",
+      "url": "https://www.laprovence.com/article/economie/1253595100565414/hausse-du-prix-du-gaz-en-janvier-2027-pourquoi-votre-facture-bondit-de-1-000-euros-sur-un-an",
+      "source": "La Provence",
       "tags": [
         {
-          "label": "Taux",
+          "label": "Énergie",
+          "cls": "tg"
+        },
+        {
+          "label": "Inflation",
           "cls": "tt"
         }
       ]
     },
     {
       "id": "m2",
-      "title": "Défense France : réarmement et investissements PACA",
-      "body": "Le Var émerge comme base stratégique avancée de la France en Méditerranée avec porte-avions France-Libre horizon 2035 et innovations défense. Cette orientation géopolitique crée un nouveau moteur économique régional multi-secteurs.",
-      "impact": "Opportunité majeure pour développer portefeuille bureaux/activité auprès des clusters défense Toulon-Provence ; anticipez demande structurelle à 10 ans.",
-      "date": "05/12/2026",
-      "url": "https://www.laprovence.com/article/politique/2607033807458515/defense-le-var-peut-il-devenir-la-base-avancee-de-la-france-en-mediterranee",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "Géopolitique",
-          "cls": "tg"
-        }
-      ]
-    },
-    {
-      "id": "m3",
-      "title": "Conjoncture PACA : PME artisanat pressées, arbitrages",
-      "body": "Le contexte économique PACA reste incertain avec ménages et artisans en pleins arbitrages budgétaires pour boucler 2026. Les salons décentralisés (Manosque) cherchent à relancer la consommation avant fin d'année.",
-      "impact": "Prudence sur négociations loyers commerciaux ; proposez des contrats flexibles/court terme aux petits artisans/commerçants avant la fin 2026.",
-      "date": "05/12/2026",
-      "url": "https://www.laprovence.com/article/economie/15843863599932/au-salon-des-arts-et-gourmandises-de-manosque-les-artisans-esperent-boucler-l-annee-sur-une-bonne-note",
+      "title": "Conjoncture PACA : dynamique entrepreneuriale et recrutement soutenue fin 2026",
+      "body": "Initiatives régionales (IA/performance, semaines emploi, cafés entrepreneurs) et ouvertures commerciales (Ciriers Provence) reflètent activité économique PACA dynamique en fin 2026. Secteurs chimie, inclusif et tech affichent recrutements actifs.",
+      "impact": "Marché locatif PACA soutenu par dynamique entrepreneuriale; demandes tertiaires et activité stables avec focus PME croissance et recrutements 2027.",
+      "date": "07/12/2026",
+      "url": "https://www.laprovence.com/article/region/1222373851637714/parcours-ia-et-performance-l-heure-est-au-bilan-pour-durance-luberon-verdon-agglomeration",
       "source": "La Provence",
       "tags": [
         {
           "label": "Conjoncture",
           "cls": "tg"
+        },
+        {
+          "label": "PACA",
+          "cls": "tp"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "title": "Données macroéconomiques: OAT 3.70%, Euribor 2.15%, BCE 2.15%, inflation 1.7%",
+      "body": "Contexte taux: OAT 10Y 3.70%, Euribor 3M 2.15%, taux directeur BCE 2.15%, inflation France 1.7%. Environnement taux stable supportant financement immobilier tertiaire sans tension majeure.",
+      "impact": "Conditions financement crédit CRE PACA favorables; taux stables permettent montages acquisition/refinancement locaux; inflation modérée, charges énergétiques principal facteur coût exploitation.",
+      "date": "07/12/2026",
+      "url": "https://www.laprovence.com/article/economie/1253595100565414/hausse-du-prix-du-gaz-en-janvier-2027-pourquoi-votre-facture-bondit-de-1-000-euros-sur-un-an",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "Taux",
+          "cls": "tt"
+        },
+        {
+          "label": "Financement",
+          "cls": "tt"
         }
       ]
     }

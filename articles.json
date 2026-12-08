@@ -1,74 +1,36 @@
 {
-  "generated_at": "07/12/2026",
+  "generated_at": "08/12/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "Hausse du gaz janvier 2027 : +3,2% attendu, impact sur charges locataires",
-      "body": "Le prix repère du gaz devrait augmenter de 3,2% au 1er janvier 2027, porté par la demande hivernale et les tensions sur les stocks européens. Cette hausse validée par la CRE impactera directement les factures énergétiques des locataires tertiaires en 2027.",
-      "impact": "Anticiper les renégociations de baux tertiaires PACA avec clauses d'indexation énergétique renforcées; prévoir augmentations de charges pour commerces et bureaux.",
-      "date": "07/12/2026",
-      "url": "https://www.laprovence.com/article/economie/1253595100565414/hausse-du-prix-du-gaz-en-janvier-2027-pourquoi-votre-facture-bondit-de-1-000-euros-sur-un-an",
+      "title": "Commerces PACA : dynamique collective à Sausset-les-Pins",
+      "body": "L'association « Sausset cœur de commerce » fédère les professionnels locaux pour revitaliser le centre-village avec des événements de fin d'année. Cette initiative illustre la mobilisation croissante des petits commerces de proximité PACA face aux enjeux de fréquentation.",
+      "impact": "Pour les agences CRE PACA : opportunité d'accompagner les regroupements de commerçants en mal de visibilité avec des solutions de locaux modulables et attractifs.",
+      "date": "08/12/2026",
+      "url": "https://www.laprovence.com/article/economie/1871490983639615/les-commercants-de-sausset-les-pins-s-unissent-pour-mieux-faire-battre-le-coeur-du-village",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Énergie",
-          "cls": "tt"
-        },
-        {
           "label": "PACA",
           "cls": "tp"
+        },
+        {
+          "label": "Commerce",
+          "cls": "tm"
         }
       ]
     },
     {
       "id": "f2",
-      "title": "DLVAgglo intègre l'IA et performance : dynamique économique régionale",
-      "body": "Durance Luberon Verdon agglomération a finalisé son parcours IA et performance lancé en septembre 2026, avec bilan du service économique. Cette initiative positionne le territoire en faveur de l'adoption technologique par les PME locales.",
-      "impact": "Opportunité pour proposer des locaux tertiaires équipés technologies numériques aux entreprises PACA cherchant modernisation et efficacité opérationnelle.",
-      "date": "07/12/2026",
-      "url": "https://www.laprovence.com/article/region/1222373851637714/parcours-ia-et-performance-l-heure-est-au-bilan-pour-durance-luberon-verdon-agglomeration",
+      "title": "Artisanat marseillais : freins immobiliers pour l'expansion",
+      "body": "Le Fer à Cheval, plus ancienne savonnerie de France (classée aux Monuments historiques), a été revitalisée mais reste bloquée par un lourd différend immobilier malgré son succès en tant que marque internationale. Ce conflit de propriété freine son déploiement commercial.",
+      "impact": "Conseil transaction : sensibiliser les artisans-entrepreneurs PACA aux enjeux de maîtrise foncière et aux solutions de bail commercial structurées pour éviter les blocages immobiliers.",
+      "date": "08/12/2026",
+      "url": "https://www.laprovence.com/article/economie/2837884190283415/de-hong-kong-a-marseille-comment-raphael-seghin-a-ressuscite-la-plus-ancienne-savonnerie-de-france",
       "source": "La Provence",
       "tags": [
-        {
-          "label": "Marché PACA",
-          "cls": "tm"
-        },
-        {
-          "label": "Économie",
-          "cls": "tp"
-        }
-      ]
-    },
-    {
-      "id": "f3",
-      "title": "Ciriers de Provence : expansion commerciale et recrutements 2027 en AHPACA",
-      "body": "L'entreprise inclusive Ciriers de Provence ouvre sa boutique d'usine à Sainte-Tulle après trois ans de croissance à l'export (35 pays). Elle envisage trois recrutements en 2027, confirmant la dynamique économique des Alpes-de-Haute-Provence.",
-      "impact": "Identifier espaces de petite surface retail et locaux d'activité/production à Sainte-Tulle pour entreprises en croissance export; secteur artisanal/inclusif en expansion.",
-      "date": "07/12/2026",
-      "url": "https://www.laprovence.com/article/economie/24702469312421/ciriers-de-provence-un-savoir-faire-rayonnant-a-l-international-ouvre-sa-boutique-a-sainte-tulle",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "Commerce",
-          "cls": "tp"
-        },
         {
           "label": "PACA",
-          "cls": "tm"
-        }
-      ]
-    },
-    {
-      "id": "f4",
-      "title": "Vitropole Entreprendre organise café recrutement Vitrolles 10/12",
-      "body": "Le réseau des entrepreneurs Vitropole organise un Café rencontre spécial recrutement jeudi 10 décembre 2026 à Vitrolles (zone Anjoly et Estroublans). Opportunité de networking pour PME tertiaires et activité en recrutement actif.",
-      "impact": "Opportunité de prospection auprès des PME Vitrolles en expansion; identifier besoins en locaux bureaux/activité pour croissance d'effectifs.",
-      "date": "07/12/2026",
-      "url": "https://www.laprovence.com/article/region/1042438290537515/vitropole-entreprendre-invite-les-entreprises-du-territoire-a-un-cafe-rencontre-special-recrutement",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "Vitrolles",
           "cls": "tp"
         },
         {
@@ -78,57 +40,17 @@
       ]
     },
     {
-      "id": "f5",
-      "title": "France Chimie Istres : Semaine métiers 7-11 décembre, recrutements sector",
-      "body": "France Chimie organise la Semaine de la chimie du 7 au 11 décembre 2026 à la Halle 360° Istres, ouverte aux scolaires, demandeurs emploi et entreprises. Dynamique forte du secteur chimie-industrie PACA avec recrutements actifs.",
-      "impact": "Évaluer demandes locaux activité Istres pour industries chimiques en expansion; secteur tertiaire support (R&D, bureaux) en croissance.",
-      "date": "07/12/2026",
-      "url": "https://www.laprovence.com/article/region/1793479770319215/emploi-france-chimie-fait-decouvrir-ses-metiers-a-istres",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "Istres",
-          "cls": "tp"
-        },
-        {
-          "label": "Activité",
-          "cls": "tm"
-        }
-      ]
-    }
-  ],
-  "macro": [
-    {
-      "id": "m1",
-      "title": "Hausse gaz janvier 2027 : +3,2% confirmé, impact inflation tertiaire",
-      "body": "Le prix du gaz augmente de 3,2% au 1er janvier 2027 selon estimations Hello Watt/Selectra, validé par la CRE. Après 1000 euros de hausse sur 12 mois, les charges énergétiques restent sous tension pour 2027.",
-      "impact": "Facteur inflationniste majeur France : renchérissement charges tertiaires, ajustements baux commerciaux, pression OCR décret tertiaire.",
-      "date": "07/12/2026",
-      "url": "https://www.laprovence.com/article/economie/1253595100565414/hausse-du-prix-du-gaz-en-janvier-2027-pourquoi-votre-facture-bondit-de-1-000-euros-sur-un-an",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "Énergie",
-          "cls": "tg"
-        },
-        {
-          "label": "Inflation",
-          "cls": "tt"
-        }
-      ]
-    },
-    {
-      "id": "m2",
-      "title": "Conjoncture PACA : dynamique entrepreneuriale et recrutement soutenue fin 2026",
-      "body": "Initiatives régionales (IA/performance, semaines emploi, cafés entrepreneurs) et ouvertures commerciales (Ciriers Provence) reflètent activité économique PACA dynamique en fin 2026. Secteurs chimie, inclusif et tech affichent recrutements actifs.",
-      "impact": "Marché locatif PACA soutenu par dynamique entrepreneuriale; demandes tertiaires et activité stables avec focus PME croissance et recrutements 2027.",
-      "date": "07/12/2026",
-      "url": "https://www.laprovence.com/article/region/1222373851637714/parcours-ia-et-performance-l-heure-est-au-bilan-pour-durance-luberon-verdon-agglomeration",
+      "id": "f3",
+      "title": "Déficit commercial France : pression accrue sur locataires",
+      "body": "Le déficit commercial français s'aggrave de 600 M€ en octobre 2026 à 7,7 Md€, tiré par les importations d'énergie, avec des effets directs sur l'inflation et la compétitivité. Cette dégradation augmente la pression financière sur les entreprises locataires de bureaux et locaux d'activité.",
+      "impact": "Pour les mandats CRE PACA : anticiper des demandes de renégociation de loyers ou des réductions de surface chez les PME/ETI exportatrices fragilisées par l'érosion de compétitivité.",
+      "date": "08/12/2026",
+      "url": "https://www.laprovence.com/article/economie/1904421999644814/economie-le-deficit-commercial-de-la-france-se-degrade-de-600-millions-d-euros-la-faute-aux-importations-d-energie",
       "source": "La Provence",
       "tags": [
         {
           "label": "Conjoncture",
-          "cls": "tg"
+          "cls": "tm"
         },
         {
           "label": "PACA",
@@ -137,20 +59,82 @@
       ]
     },
     {
-      "id": "m3",
-      "title": "Données macroéconomiques: OAT 3.70%, Euribor 2.15%, BCE 2.15%, inflation 1.7%",
-      "body": "Contexte taux: OAT 10Y 3.70%, Euribor 3M 2.15%, taux directeur BCE 2.15%, inflation France 1.7%. Environnement taux stable supportant financement immobilier tertiaire sans tension majeure.",
-      "impact": "Conditions financement crédit CRE PACA favorables; taux stables permettent montages acquisition/refinancement locaux; inflation modérée, charges énergétiques principal facteur coût exploitation.",
-      "date": "07/12/2026",
-      "url": "https://www.laprovence.com/article/economie/1253595100565414/hausse-du-prix-du-gaz-en-janvier-2027-pourquoi-votre-facture-bondit-de-1-000-euros-sur-un-an",
+      "id": "f4",
+      "title": "Crédits d'impôts 2027 : délai limite pour correction",
+      "body": "Les contribuables bénéficiaires de réductions/crédits d'impôt récurrents ont jusqu'au 10 décembre 2026 pour actualiser leur situation, afin d'éviter les remboursements de trop-perçu en été 2027. Cette fenêtre est critique pour les PME propriétaires ou locataires accédant à des dispositifs fiscaux immobiliers.",
+      "impact": "Rappel client pour les consultants CRE PACA : sensibiliser les entrepreneurs aux échéances fiscales (crédit impôt recherche, amortissements, réduction ZFU) avant le 10/12.",
+      "date": "08/12/2026",
+      "url": "https://www.laprovence.com/article/economie/2849433446571615/credit-dimpots-2027-derniere-ligne-droite-pour-actualiser-votre-situation-et-le-bon-montant-en-janvier",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Taux",
-          "cls": "tt"
+          "label": "Réglementation",
+          "cls": "tr"
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "title": "Entrepreneurs 13 : mobilisation offensive pour le terrain",
+      "body": "Daniel Salenc prend la tête des Entrepreneurs 13 (ex-CPME 13) avec une logique de syndicat ancré dans les réalités locales, offensif et de proximité. Cette nouvelle dynamique représente une opportunité de dialogue structuré avec les acteurs CRE de la région.",
+      "impact": "Opportunité partenariat : établir des relations avec la nouvelle direction d'Entrepreneurs 13 pour sensibiliser les PME/ETI aux enjeux immobiliers stratégiques (flex-office, mutualisation, restructuration tertiaire).",
+      "date": "08/12/2026",
+      "url": "https://www.laprovence.com/article/economie/2835774606153115/daniel-salenc-va-prendre-la-tete-des-entrepreneurs-13-dans-une-logique-de-combat",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "PACA",
+          "cls": "tp"
         },
         {
-          "label": "Financement",
+          "label": "Marché",
+          "cls": "tm"
+        }
+      ]
+    }
+  ],
+  "macro": [
+    {
+      "id": "m1",
+      "title": "France : programme nucléaire massif, impact énergétique 2027+",
+      "body": "Le président Macron lance le 8 décembre 2026 un programme nucléaire d'envergure avec jusqu'à 20 réacteurs de nouvelle génération, dont six actés. Cette initiative vise à réduire la dépendance énergétique et juguler les importations d'énergie qui pèsent sur le déficit commercial.",
+      "impact": "Opportunité macro : amélioration attendue des coûts énergétiques des locaux d'activité PACA à moyen terme, rendant l'immobilier tertiaire plus compétitif et attirant pour les relocalisations industrielles.",
+      "date": "08/12/2026",
+      "url": "https://www.laprovence.com/article/economie/16673816415779/emmanuel-macron-veut-doter-la-france-d-un-nouveau-programme-nucleaire-d-ampleur",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "Géopolitique/Énergie",
+          "cls": "tg"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Arnaque financière : explosion de 31% en un an, vigilance accrue",
+      "body": "L'AMF rapporte le 8 décembre 2026 que 21% des Français ont été victimes d'escroquerie financière, soit une hausse de 31% en 12 mois. Cette dégradation inédite de la confiance affecte directement l'épargne et les capacités d'investissement immobilier des ménages.",
+      "impact": "Friabilité investisseurs : anticiper une contraction de la demande de SCPI et de petits investissements tertiaires PACA provenant de l'épargne retail apeurée.",
+      "date": "08/12/2026",
+      "url": "https://www.laprovence.com/article/economie/1116906303000415/chiffres-alarmants-les-arnaques-financieres-explosent-en-france-21-des-citoyens-victimes-une-hausse-de-31-en-un-an",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "Conjoncture",
+          "cls": "tm"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "title": "Taux OAT 3,70% : contexte de stabilité relative BCE 2,15%",
+      "body": "Dans un contexte de déficit commercial dégradé et d'inflation contenue à 1,7%, la BCE maintient ses taux directeurs à 2,15%. L'Euribor 3M reste stable à 2,15%, soutenant une relative prévisibilité des conditions de financement immobilier en fin d'année 2026.",
+      "impact": "Cadre financement : les conditions demeurent stables pour les emprunts d'exploitation tertiaire PACA, sans signaux aigus de renchérissement avant 2027.",
+      "date": "08/12/2026",
+      "url": "https://www.laprovence.com/article/economie/1904421999644814/economie-le-deficit-commercial-de-la-france-se-degrade-de-600-millions-d-euros-la-faute-aux-importations-d-energie",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "Taux/Financement",
           "cls": "tt"
         }
       ]

@@ -1,43 +1,13 @@
 {
-  "generated_at": "10/12/2026",
+  "generated_at": "11/12/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "IA : les entrepreneurs PACA se mobilisent pour l'adoption",
-      "body": "La convention annuelle de la CPME 13 au World Trade Center Marseille Provence a placé l'intelligence artificielle au centre des enjeux pour les entrepreneurs régionaux. Cette mobilisation reflète l'accélération de la transformation numérique dans les secteurs tertiaire, commercial et d'activité en PACA.",
-      "impact": "Les cabinets de conseil CRE doivent intégrer l'IA dans leurs services d'analyse marché et d'optimisation immobilière pour rester compétitifs auprès de la clientèle PACA.",
-      "date": "10/12/2026",
-      "url": "https://www.laprovence.com/article/economie/2077610238759915/intelligence-artificielle-les-entrepreneurs-des-bouches-du-rhone-apprennent-a-passer-a-laction",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "PACA",
-          "cls": "tp"
-        }
-      ]
-    },
-    {
-      "id": "f2",
-      "title": "Forum Europe-Afrique à Marseille : opportunités commerciales",
-      "body": "La ministre ivoirienne de la communication participe ce 11 décembre au forum Europe-Afrique de Marseille, plaçant la région au cœur des échanges commerciaux internationaux. Ces partenariats portent des enjeux majeurs pour les secteurs d'activité et commerciaux en PACA.",
-      "impact": "Renforcement prévisible de la demande en locaux commerciaux et espaces d'activité à Marseille-Provence pour accueillir les nouveaux partenariats issus du forum.",
-      "date": "10/12/2026",
-      "url": "https://www.laprovence.com/article/economie/2073178020863514/forum-europe-afrique-a-marseille-developper-des-partenariats-profitables-aux-deux-continents",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "PACA",
-          "cls": "tp"
-        }
-      ]
-    },
-    {
-      "id": "f3",
-      "title": "Plan d'investissement lycées PACA : 2Md€ sur 10 ans",
-      "body": "Le président de Région François de Canson a annoncé un plan de 2 milliards d'euros pour rénover les 174 lycées de PACA, gelant simultanément tout nouveau projet de construction. Ce gel temporaire impacte les perspectives de développement immobilier dans le secteur public régional.",
-      "impact": "Les acteurs immobiliers PACA doivent anticiper une réorientation des investissements publics vers la rénovation plutôt que l'expansion neuve dans les 24 prochains mois.",
-      "date": "10/12/2026",
-      "url": "https://www.laprovence.com/article/societe/2075015403344214/plan-daction-pour-les-174-lycees-de-paca-deux-milliards-d-euros-sur-dix-ans",
+      "title": "Marseille renforce son positionnement économique via le Forum Europe-Afrique",
+      "body": "Le Forum Europe-Afrique réuni à Marseille pose les bases d'une coopération renouvelée entre la cité phocéenne et la Côte d'Ivoire, axée sur l'investissement privé, les ports et la culture. Cette dynamique croise les enjeux de développement tertiaire et logistique dans la région PACA.",
+      "impact": "Opportunités de développement de zones d'activités et de bureaux liés aux échanges commerciaux et logistiques porto-africains à Marseille et périphérie.",
+      "date": "11/12/2026",
+      "url": "https://www.laprovence.com/article/economie/40948296276948/entre-marseille-et-l-afrique-l-alliance-des-territoires-et-des-projets-au-service-d-une-croissance-partagee",
       "source": "La Provence",
       "tags": [
         {
@@ -45,38 +15,84 @@
           "cls": "tp"
         },
         {
-          "label": "Réglementation",
-          "cls": "tr"
+          "label": "Marché",
+          "cls": "tm"
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "title": "Cepasco Spigol investit pour consolider son pôle d'expertise en PACA",
+      "body": "L'entreprise provençale centenaire a engagé des investissements significatifs sur son site de Gémenos pour renforcer son positionnement comme pôle d'expertise du groupe Haudecoeur. Cette modernisation reflète la vitalité du secteur d'activité manufacturière en région PACA.",
+      "impact": "Accélération potentielle de demande de surfaces logistiques et de bureaux administratifs/R&D associés aux investissements industriels en PACA.",
+      "date": "11/12/2026",
+      "url": "https://www.laprovence.com/article/economie/38394228528136/a-gemenos-les-150-ans-de-cepasco-spigol-ont-encore-du-piquant",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "PACA",
+          "cls": "tp"
+        },
+        {
+          "label": "Investissement",
+          "cls": "ti2"
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "title": "Taux OAT à 3.70% : contexte de financement stable pour investissement immobilier",
+      "body": "Le contexte de taux OAT 10Y à 3.70% et Euribor 3M à 2.15% maintient un environnement de financement relativement maîtrisé pour les acquisitions de bureaux et activités en PACA. Cette stabilité soutient les décisions d'investissement institutionnel et corporate.",
+      "impact": "Opportunité maintenue pour négocier les financements de transactions CRE : refinancement et acquisition restent accessibles à taux prévisibles.",
+      "date": "11/12/2026",
+      "url": "https://www.laprovence.com/article/economie/40948296276948/entre-marseille-et-l-afrique-l-alliance-des-territoires-et-des-projets-au-service-d-une-croissance-partagee",
+      "source": "Données Marché",
+      "tags": [
+        {
+          "label": "Taux",
+          "cls": "tt"
+        },
+        {
+          "label": "PACA",
+          "cls": "tp"
         }
       ]
     },
     {
       "id": "f4",
-      "title": "Taux OAT 3.70% : financement immobilier en contraction",
-      "body": "Les OAT se maintiennent à 3.70% dans un contexte budgétaire tendu, l'État prévoyant 54 milliards d'euros de mesures de redressement pour 2027. Cette trajectoire budgétaire restrictive pèse sur l'accès au financement pour les investisseurs immobiliers PACA.",
-      "impact": "Les conditions de financement se durcissent : les acquéreurs de bureaux et locaux d'activité en PACA doivent accélérer leurs projets avant une hausse supplémentaire des taux OAT en 2027.",
-      "date": "10/12/2026",
-      "url": "https://www.laprovence.com/article/economie/304916038754215/budget-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros-pour-2027",
+      "title": "Dynamique emploi PACA : job dating spécial à Marseille le 17 décembre",
+      "body": "La Provence organise un job dating spécial porteurs jeudi 17 décembre 2026 à Grand Central à Marseille, illustrant l'activité du marché de l'emploi régional. Cette initiative reflète une recherche continue de talent et mobilité professionnelle en région PACA.",
+      "impact": "Maintien d'une dynamique d'activité tertiaire à Marseille bénéfique aux demandes de bureaux et locaux commerciaux.",
+      "date": "11/12/2026",
+      "url": "https://www.laprovence.com/article/region/82522011166059/porteurs-de-la-provence-un-job-dating-prevu-decouvrez-les-portraits-de-cet-emploi-pas-comme-les-autres",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Taux",
-          "cls": "tt"
+          "label": "PACA",
+          "cls": "tp"
+        },
+        {
+          "label": "Marché",
+          "cls": "tm"
         }
       ]
     },
     {
       "id": "f5",
-      "title": "Euribor 3M 2.15% : stabilité de court terme pour investisseurs",
-      "body": "L'Euribor 3 mois se maintient à 2.15%, reflétant une certaine stabilité monétaire de court terme dans la zone euro. Cette stabilité offre une fenêtre prévisionnelle pour les financements indexés sur les taux court terme.",
-      "impact": "Les investisseurs PACA avec des lignes de crédit variable à court terme peuvent négocier des régularisations dès maintenant avant une normalisation ultérieure de l'Euribor.",
-      "date": "10/12/2026",
-      "url": "https://www.laprovence.com/article/economie/304916038754215/budget-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros-pour-2027",
+      "title": "Cybersécurité : vigilance renforcée pour les prestataires immobiliers et coworking",
+      "body": "Ryanair a subi une fuite de données affectant 500 000 passagers via son prestataire APEXX, rappelant les risques de sécurité informatique. Les exploitants de bureaux partagés et flex-office doivent renforcer leurs dispositifs de protection des données clients et locataires.",
+      "impact": "Exigences croissantes de conformité cybersécurité et data privacy pour les gestionnaires de tiers-lieux et plateformes flex-office en PACA.",
+      "date": "11/12/2026",
+      "url": "https://www.laprovence.com/article/economie/3135883880686915/cybersecurite-ryanair-victime-dune-fuite-de-donnees-qui-concerne-500-000-passagers",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Taux",
-          "cls": "tt"
+          "label": "Régulation",
+          "cls": "tr"
+        },
+        {
+          "label": "PACA",
+          "cls": "tp"
         }
       ]
     }
@@ -84,46 +100,58 @@
   "macro": [
     {
       "id": "m1",
-      "title": "EDF valide 6 réacteurs nucléaires : relance énergétique",
-      "body": "EDF a donné son feu vert financier à la construction de six réacteurs de nouvelle génération, suite au Conseil de politique nucléaire du 7 décembre à l'Élysée. Des études pour 8 réacteurs supplémentaires ont également été lancées, confirmant l'orientation énergétique française post-2026.",
-      "impact": "Hausse attendue de la demande en locaux tertiaires, industriels et de recherche auprès des zones nucléaires et des clusters énergétiques français.",
-      "date": "10/12/2026",
-      "url": "https://www.laprovence.com/article/economie/2038134311947214/edf-donne-son-feu-vert-financier-a-la-construction-des-six-premiers-reacteurs-nucleaires-de-nouvelle-generation",
-      "source": "La Provence",
+      "title": "BCE maintient taux directeur à 2.15% dans contexte inflationniste à 1.7%",
+      "body": "La Banque centrale européenne stabilise son taux directeur à 2.15% face à une inflation modérée à 1.7% en France. Cette configuration soutient la transmission monétaire aux taux crédit et aux marchés obligataires européens.",
+      "impact": "Stabilité attendue des conditions de financement immobilier en France et PACA : pas de choc de taux court terme prévisible.",
+      "date": "11/12/2026",
+      "url": "https://www.laprovence.com/article/economie/40948296276948/entre-marseille-et-l-afrique-l-alliance-des-territoires-et-des-projets-au-service-d-une-croissance-partagee",
+      "source": "Données Marché",
       "tags": [
         {
           "label": "Géopolitique",
           "cls": "tg"
+        },
+        {
+          "label": "Taux",
+          "cls": "tt"
         }
       ]
     },
     {
       "id": "m2",
-      "title": "Budget 2027 : 54Md€ de redressement contractent la conjoncture",
-      "body": "Le gouvernement annonce 54 milliards d'euros d'effort budgétaire pour 2027, visant un déficit ramené à 5%. Cette contraction fiscale majeure pèse sur les perspectives d'investissement public et privé en immobilier tertiaire pour l'année à venir.",
-      "impact": "La conjoncture française 2027 s'annonce restrictive : anticiper une compression de la demande en bureaux et activité dans les zones non-métropolitaines de PACA.",
-      "date": "10/12/2026",
-      "url": "https://www.laprovence.com/article/economie/304916038754215/budget-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros-pour-2027",
+      "title": "Marseille catalyseur de croissance partagée Europe-Afrique",
+      "body": "Le Forum Europe-Afrique à Marseille positionne la cité phocéenne comme hub de coopération économique renouvelée avec la Côte d'Ivoire, via investissement privé et ports. Cette orientation géostratégique renforce l'attractivité de la région PACA pour les flux d'investissement internationaux.",
+      "impact": "Accélération potentielle des projets logistiques, portuaires et tertiaires à Marseille bénéfiques aux marchés CRE PACA.",
+      "date": "11/12/2026",
+      "url": "https://www.laprovence.com/article/economie/40948296276948/entre-marseille-et-l-afrique-l-alliance-des-territoires-et-des-projets-au-service-d-une-croissance-partagee",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Conjoncture",
+          "label": "Géopolitique",
           "cls": "tg"
+        },
+        {
+          "label": "Marché",
+          "cls": "tm"
         }
       ]
     },
     {
       "id": "m3",
-      "title": "BCE 2.15% : politique monétaire en maintien restrictif",
-      "body": "La BCE maintient ses taux directeurs à 2.15%, confirmant une posture restrictive face à l'inflation résiduelle à 1.7%. Cette stabilité de politique monétaire préserve une pression à la baisse sur les valuations immobilières tertiaires.",
-      "impact": "Les rendements immobiliers restent comprimés : les investisseurs PACA devront démontrer la valeur ajoutée opérationnelle de leurs actifs (bureaux ESG, flex-office) pour justifier des acquisitions.",
-      "date": "10/12/2026",
-      "url": "https://www.laprovence.com/article/economie/304916038754215/budget-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros-pour-2027",
-      "source": "La Provence",
+      "title": "Petrole Brent stable à 96 USD : contexte énergétique prévisible pour secteur tertiaire",
+      "body": "Le Brent demeure à 96 USD/baril, stabilisant les coûts énergétiques pour les bâtiments tertiaires et logistiques. Cette stabilité favorise la maîtrise des charges d'exploitation immobilière.",
+      "impact": "Prévisibilité accrue des budgets énergétiques pour les locataires de bureaux et activités : argument de négociation sur les clauses révisionnelles de loyers.",
+      "date": "11/12/2026",
+      "url": "https://www.laprovence.com/article/economie/40948296276948/entre-marseille-et-l-afrique-l-alliance-des-territoires-et-des-projets-au-service-d-une-croissance-partagee",
+      "source": "Données Marché",
       "tags": [
         {
-          "label": "BCE",
-          "cls": "tt"
+          "label": "Géopolitique",
+          "cls": "tg"
+        },
+        {
+          "label": "Marché",
+          "cls": "tm"
         }
       ]
     }

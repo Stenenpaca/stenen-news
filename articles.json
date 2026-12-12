@@ -1,13 +1,13 @@
 {
-  "generated_at": "11/12/2026",
+  "generated_at": "12/12/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "Marseille renforce son positionnement économique via le Forum Europe-Afrique",
-      "body": "Le Forum Europe-Afrique réuni à Marseille pose les bases d'une coopération renouvelée entre la cité phocéenne et la Côte d'Ivoire, axée sur l'investissement privé, les ports et la culture. Cette dynamique croise les enjeux de développement tertiaire et logistique dans la région PACA.",
-      "impact": "Opportunités de développement de zones d'activités et de bureaux liés aux échanges commerciaux et logistiques porto-africains à Marseille et périphérie.",
-      "date": "11/12/2026",
-      "url": "https://www.laprovence.com/article/economie/40948296276948/entre-marseille-et-l-afrique-l-alliance-des-territoires-et-des-projets-au-service-d-une-croissance-partagee",
+      "title": "Commerce de mariage Charm'fou ouvre à Digne-les-Bains",
+      "body": "Laurence Perez, ancienne fleuriste et couturière de Cannes, a ouvert sa boutique de robes de mariée et costumes pour hommes sur le boulevard Gassendi à Digne-les-Bains. Cette réouverture commerciale illustre le redynamisme des centres-villes régionaux en PACA.",
+      "impact": "Opportunité d'identifier des locaux commerciaux disponibles dans les centres historiques PACA, secteur en revitalisation avec demande de petits espaces haut de gamme.",
+      "date": "12/12/2026",
+      "url": "https://www.laprovence.com/article/region/40908034214781/la-boutique-de-mariage-charm-fou-debarque-sur-le-boulevard-gassendi-a-digne-les-bains",
       "source": "La Provence",
       "tags": [
         {
@@ -15,18 +15,18 @@
           "cls": "tp"
         },
         {
-          "label": "Marché",
+          "label": "Commerce",
           "cls": "tm"
         }
       ]
     },
     {
       "id": "f2",
-      "title": "Cepasco Spigol investit pour consolider son pôle d'expertise en PACA",
-      "body": "L'entreprise provençale centenaire a engagé des investissements significatifs sur son site de Gémenos pour renforcer son positionnement comme pôle d'expertise du groupe Haudecoeur. Cette modernisation reflète la vitalité du secteur d'activité manufacturière en région PACA.",
-      "impact": "Accélération potentielle de demande de surfaces logistiques et de bureaux administratifs/R&D associés aux investissements industriels en PACA.",
-      "date": "11/12/2026",
-      "url": "https://www.laprovence.com/article/economie/38394228528136/a-gemenos-les-150-ans-de-cepasco-spigol-ont-encore-du-piquant",
+      "title": "Revitalisation commerciale à Pélissanne avec services de décoration",
+      "body": "Le couple Amandine et Pierre-André Benoît propose des services de décoration de vitrines aux commerçants de Pélissanne. Cette initiative témoigne d'une dynamique commerciale locale orientée vers l'amélioration de l'attractivité des espaces de vente.",
+      "impact": "Vérifier l'intérêt croissant des PME PACA pour l'amélioration de leur image commerciale, signal d'optimisme pour les locations de petits espaces retail.",
+      "date": "12/12/2026",
+      "url": "https://www.laprovence.com/article/economie/2210389445176315/amandine-et-pierre-andre-benoit-decorent-les-vitrines-des-commercants-de-pelissanne",
       "source": "La Provence",
       "tags": [
         {
@@ -34,23 +34,23 @@
           "cls": "tp"
         },
         {
-          "label": "Investissement",
-          "cls": "ti2"
+          "label": "Commerce",
+          "cls": "tm"
         }
       ]
     },
     {
       "id": "f3",
-      "title": "Taux OAT à 3.70% : contexte de financement stable pour investissement immobilier",
-      "body": "Le contexte de taux OAT 10Y à 3.70% et Euribor 3M à 2.15% maintient un environnement de financement relativement maîtrisé pour les acquisitions de bureaux et activités en PACA. Cette stabilité soutient les décisions d'investissement institutionnel et corporate.",
-      "impact": "Opportunité maintenue pour négocier les financements de transactions CRE : refinancement et acquisition restent accessibles à taux prévisibles.",
-      "date": "11/12/2026",
-      "url": "https://www.laprovence.com/article/economie/40948296276948/entre-marseille-et-l-afrique-l-alliance-des-territoires-et-des-projets-au-service-d-une-croissance-partagee",
-      "source": "Données Marché",
+      "title": "Jouets Noël 2026 : résilience du marché malgré crise pouvoir d'achat",
+      "body": "Le secteur du jouet défie la conjoncture morose avec une demande soutenue portée par les 'kidultes' et les cartes à collectionner. Cette dynamique suggère un maintien de la consommation dans certains niches commerciales.",
+      "impact": "Opportunité pour les propriétaires de petits locaux commerciaux PACA spécialisés : maintien de la demande retail de niche justifie des investissements immobiliers ciblés.",
+      "date": "12/12/2026",
+      "url": "https://www.laprovence.com/article/economie/3180485938410515/jouets-de-noel-pourquoi-les-ventes-resistent-a-linflation-et-au-pouvoir-dachat-en-berne",
+      "source": "La Provence",
       "tags": [
         {
-          "label": "Taux",
-          "cls": "tt"
+          "label": "Marché",
+          "cls": "tm"
         },
         {
           "label": "PACA",
@@ -60,11 +60,11 @@
     },
     {
       "id": "f4",
-      "title": "Dynamique emploi PACA : job dating spécial à Marseille le 17 décembre",
-      "body": "La Provence organise un job dating spécial porteurs jeudi 17 décembre 2026 à Grand Central à Marseille, illustrant l'activité du marché de l'emploi régional. Cette initiative reflète une recherche continue de talent et mobilité professionnelle en région PACA.",
-      "impact": "Maintien d'une dynamique d'activité tertiaire à Marseille bénéfique aux demandes de bureaux et locaux commerciaux.",
+      "title": "Marseille-Afrique : alliance économique et coopération investissements",
+      "body": "Le Forum Europe-Afrique réuni à Marseille a posé les bases d'une coopération renouvelée axée sur l'investissement privé, les ports et la culture avec la Côte d'Ivoire. Ce positionnement stratégique renforce Marseille comme hub régional d'affaires international.",
+      "impact": "Accélération attendue de la demande de bureaux et locaux d'activité à Marseille pour supporter les projets afro-méditerranéens ; anticiper croissance flux CRE.",
       "date": "11/12/2026",
-      "url": "https://www.laprovence.com/article/region/82522011166059/porteurs-de-la-provence-un-job-dating-prevu-decouvrez-les-portraits-de-cet-emploi-pas-comme-les-autres",
+      "url": "https://www.laprovence.com/article/economie/40948296276948/entre-marseille-et-l-afrique-l-alliance-des-territoires-et-des-projets-au-service-d-une-croissance-partagee",
       "source": "La Provence",
       "tags": [
         {
@@ -72,27 +72,27 @@
           "cls": "tp"
         },
         {
-          "label": "Marché",
-          "cls": "tm"
+          "label": "Géopolitique",
+          "cls": "tg"
         }
       ]
     },
     {
       "id": "f5",
-      "title": "Cybersécurité : vigilance renforcée pour les prestataires immobiliers et coworking",
-      "body": "Ryanair a subi une fuite de données affectant 500 000 passagers via son prestataire APEXX, rappelant les risques de sécurité informatique. Les exploitants de bureaux partagés et flex-office doivent renforcer leurs dispositifs de protection des données clients et locataires.",
-      "impact": "Exigences croissantes de conformité cybersécurité et data privacy pour les gestionnaires de tiers-lieux et plateformes flex-office en PACA.",
+      "title": "Cepasco Spigol célèbre 150 ans et investit dans son pôle Gémenos",
+      "body": "L'industriel provençal Cepasco a inauguré les portes de son usine de Gémenos et annonce des investissements stratégiques pour en faire un pôle d'expertise du groupe Haudecoeur. Cette capitalisation immobilière illustre la permanence des activités manufacturières en PACA.",
+      "impact": "Maintien de la demande de locaux d'activité/industrie légère en PACA pour les PME du secteur agroalimentaire ; potentiel transactions bâtiments avec plus-value.",
       "date": "11/12/2026",
-      "url": "https://www.laprovence.com/article/economie/3135883880686915/cybersecurite-ryanair-victime-dune-fuite-de-donnees-qui-concerne-500-000-passagers",
+      "url": "https://www.laprovence.com/article/economie/38394228528136/a-gemenos-les-150-ans-de-cepasco-spigol-ont-encore-du-piquant",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Régulation",
-          "cls": "tr"
-        },
-        {
           "label": "PACA",
           "cls": "tp"
+        },
+        {
+          "label": "Activité",
+          "cls": "tm"
         }
       ]
     }
@@ -100,28 +100,9 @@
   "macro": [
     {
       "id": "m1",
-      "title": "BCE maintient taux directeur à 2.15% dans contexte inflationniste à 1.7%",
-      "body": "La Banque centrale européenne stabilise son taux directeur à 2.15% face à une inflation modérée à 1.7% en France. Cette configuration soutient la transmission monétaire aux taux crédit et aux marchés obligataires européens.",
-      "impact": "Stabilité attendue des conditions de financement immobilier en France et PACA : pas de choc de taux court terme prévisible.",
-      "date": "11/12/2026",
-      "url": "https://www.laprovence.com/article/economie/40948296276948/entre-marseille-et-l-afrique-l-alliance-des-territoires-et-des-projets-au-service-d-une-croissance-partagee",
-      "source": "Données Marché",
-      "tags": [
-        {
-          "label": "Géopolitique",
-          "cls": "tg"
-        },
-        {
-          "label": "Taux",
-          "cls": "tt"
-        }
-      ]
-    },
-    {
-      "id": "m2",
-      "title": "Marseille catalyseur de croissance partagée Europe-Afrique",
-      "body": "Le Forum Europe-Afrique à Marseille positionne la cité phocéenne comme hub de coopération économique renouvelée avec la Côte d'Ivoire, via investissement privé et ports. Cette orientation géostratégique renforce l'attractivité de la région PACA pour les flux d'investissement internationaux.",
-      "impact": "Accélération potentielle des projets logistiques, portuaires et tertiaires à Marseille bénéfiques aux marchés CRE PACA.",
+      "title": "Marseille hub stratégique Europe-Afrique : implications géopolitiques",
+      "body": "La cité phocéenne consolide son positionnement comme porte d'entrée méditerranéenne pour les investissements afro-européens via le Forum Europe-Afrique. Les engagements portuaires et culturels annoncés renforcent l'influence économique française en Afrique de l'Ouest.",
+      "impact": "Redynamisation des investissements FDI en PACA attendue ; amélioration des perspectives de croissance économique régionale soutenant la demande immobilière tertiaire.",
       "date": "11/12/2026",
       "url": "https://www.laprovence.com/article/economie/40948296276948/entre-marseille-et-l-afrique-l-alliance-des-territoires-et-des-projets-au-service-d-une-croissance-partagee",
       "source": "La Provence",
@@ -129,29 +110,36 @@
         {
           "label": "Géopolitique",
           "cls": "tg"
-        },
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Crise élevage France : baisse collecte lait et tensions prix agricoles",
+      "body": "La sécheresse nationale affecte gravement l'élevage français avec une collecte de lait sous moyenne début novembre et pertes massives de bétail. Cette crise menace la stabilité du secteur agroalimentaire français et les prix à la consommation.",
+      "impact": "Pression inflationniste durable attendue sur secteur agro-alimentaire ; risque sur rentabilité locaux activité régionaux ; suivi OAT et Euribor critiques pour financement.",
+      "date": "12/12/2026",
+      "url": "https://www.laprovence.com/article/economie/3175541341037815/j-ai-perdu-cinq-vaches-les-producteurs-de-lait-face-a-la-secheresse-une-crise-nationale-qui-menace-l-elevage-francais",
+      "source": "La Provence",
+      "tags": [
         {
-          "label": "Marché",
+          "label": "Conjoncture",
           "cls": "tm"
         }
       ]
     },
     {
       "id": "m3",
-      "title": "Petrole Brent stable à 96 USD : contexte énergétique prévisible pour secteur tertiaire",
-      "body": "Le Brent demeure à 96 USD/baril, stabilisant les coûts énergétiques pour les bâtiments tertiaires et logistiques. Cette stabilité favorise la maîtrise des charges d'exploitation immobilière.",
-      "impact": "Prévisibilité accrue des budgets énergétiques pour les locataires de bureaux et activités : argument de négociation sur les clauses révisionnelles de loyers.",
-      "date": "11/12/2026",
-      "url": "https://www.laprovence.com/article/economie/40948296276948/entre-marseille-et-l-afrique-l-alliance-des-territoires-et-des-projets-au-service-d-une-croissance-partagee",
-      "source": "Données Marché",
+      "title": "Données références financement immobilier : OAT 3.70%, Euribor 2.15%, BCE 2.15%",
+      "body": "Les taux de référence restent stables : OAT 10Y à 3.70%, Euribor 3M à 2.15% et taux BCE directeur à 2.15%. L'environnement de taux demeure accommodant pour le financement des acquisitions immobilières tertiaires en région.",
+      "impact": "Fenêtre favorable pour refinancer transactions CRE PACA et structurer des montages LBO avant potentielle remontée taux 2027 ; anticiper taux clincher Q1 2027.",
+      "date": "12/12/2026",
+      "url": "https://www.laprovence.com/article/economie/40908034214781/la-boutique-de-mariage-charm-fou-debarque-sur-le-boulevard-gassendi-a-digne-les-bains",
+      "source": "Données marché",
       "tags": [
         {
-          "label": "Géopolitique",
-          "cls": "tg"
-        },
-        {
-          "label": "Marché",
-          "cls": "tm"
+          "label": "Taux",
+          "cls": "tt"
         }
       ]
     }

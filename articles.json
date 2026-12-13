@@ -1,97 +1,97 @@
 {
-  "generated_at": "12/12/2026",
+  "generated_at": "13/12/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "Commerce de mariage Charm'fou ouvre à Digne-les-Bains",
-      "body": "Laurence Perez, ancienne fleuriste et couturière de Cannes, a ouvert sa boutique de robes de mariée et costumes pour hommes sur le boulevard Gassendi à Digne-les-Bains. Cette réouverture commerciale illustre le redynamisme des centres-villes régionaux en PACA.",
-      "impact": "Opportunité d'identifier des locaux commerciaux disponibles dans les centres historiques PACA, secteur en revitalisation avec demande de petits espaces haut de gamme.",
-      "date": "12/12/2026",
+      "title": "Commerce de détail : nouvelle dynamique en Provence avec réouvertures ciblées",
+      "body": "Charm'fou, boutique de mariage, a ouvert sur le boulevard Gassendi à Digne-les-Bains, portée par une entrepreneur locale reconvertie. La Mangette, bar-restaurant de Puimichel, redémontre l'intérêt pour les petits commerces de proximité axés sur le circuit court et la convivialité.",
+      "impact": "Opportunités de petits commerces et restauration en centres-bourgs PACA : valoriser les locaux <150m² avec positionnement produits locaux auprès de propriétaires-investisseurs.",
+      "date": "13/12/2026",
       "url": "https://www.laprovence.com/article/region/40908034214781/la-boutique-de-mariage-charm-fou-debarque-sur-le-boulevard-gassendi-a-digne-les-bains",
       "source": "La Provence",
       "tags": [
         {
-          "label": "PACA",
+          "label": "PACA Commerce",
           "cls": "tp"
         },
         {
-          "label": "Commerce",
+          "label": "Retail",
           "cls": "tm"
         }
       ]
     },
     {
       "id": "f2",
-      "title": "Revitalisation commerciale à Pélissanne avec services de décoration",
-      "body": "Le couple Amandine et Pierre-André Benoît propose des services de décoration de vitrines aux commerçants de Pélissanne. Cette initiative témoigne d'une dynamique commerciale locale orientée vers l'amélioration de l'attractivité des espaces de vente.",
-      "impact": "Vérifier l'intérêt croissant des PME PACA pour l'amélioration de leur image commerciale, signal d'optimisme pour les locations de petits espaces retail.",
-      "date": "12/12/2026",
-      "url": "https://www.laprovence.com/article/economie/2210389445176315/amandine-et-pierre-andre-benoit-decorent-les-vitrines-des-commercants-de-pelissanne",
+      "title": "Mobilité urbaine : infrastructure et transport par câble créent demande locale",
+      "body": "Le groupe Poma a installé un ascenseur incliné à Vitrolles reliant le plateau de Cap Horizon à la gare routière, illustrant les solutions innovantes de transport urbain. Cette infrastructure témoigne des investissements en mobilité dans les Bouches-du-Rhône.",
+      "impact": "Demande croissante pour locaux d'activité dédiés aux entreprises de transport urbain et infrastructures : étudier zones de Vitrolles et périphérie marseillaise.",
+      "date": "13/12/2026",
+      "url": "https://www.laprovence.com/article/societe/3265194810052315/un-ascenseur-incline-reliant-le-plateau-de-cap-horizon-et-la-gare-de-vitrolles-cree-par-l-entreprise-poma",
       "source": "La Provence",
       "tags": [
         {
-          "label": "PACA",
+          "label": "PACA Activité",
           "cls": "tp"
         },
         {
-          "label": "Commerce",
+          "label": "Infrastructure",
           "cls": "tm"
         }
       ]
     },
     {
       "id": "f3",
-      "title": "Jouets Noël 2026 : résilience du marché malgré crise pouvoir d'achat",
-      "body": "Le secteur du jouet défie la conjoncture morose avec une demande soutenue portée par les 'kidultes' et les cartes à collectionner. Cette dynamique suggère un maintien de la consommation dans certains niches commerciales.",
-      "impact": "Opportunité pour les propriétaires de petits locaux commerciaux PACA spécialisés : maintien de la demande retail de niche justifie des investissements immobiliers ciblés.",
+      "title": "Secteur industriel : manufacturing en Isère rayonne dans PACA",
+      "body": "Sigmacabins, filiale du groupe Poma basée en Isère, fabrique des télécabines pour les stations des Alpes du Sud comme Serre Chevalier et Vars. L'expertise en construction d'équipements de transport démontre une chaîne de valeur délocalisée mais servant fortement la région.",
+      "impact": "Localiser partenaires logistiques et locaux d'activité pour sous-traitants aéronautique/mobilité desservant Poma : zones industrielles Provence-Alpes pertinentes.",
       "date": "12/12/2026",
-      "url": "https://www.laprovence.com/article/economie/3180485938410515/jouets-de-noel-pourquoi-les-ventes-resistent-a-linflation-et-au-pouvoir-dachat-en-berne",
+      "url": "https://www.laprovence.com/article/societe/14032139260959/des-matieres-premieres-brutes-a-l-assemblage-comment-construit-on-les-telecabines-qui-equipent-nos-stations",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Marché",
-          "cls": "tm"
+          "label": "PACA Activité",
+          "cls": "tp"
         },
         {
-          "label": "PACA",
-          "cls": "tp"
+          "label": "Industrie",
+          "cls": "tm"
         }
       ]
     },
     {
       "id": "f4",
-      "title": "Marseille-Afrique : alliance économique et coopération investissements",
-      "body": "Le Forum Europe-Afrique réuni à Marseille a posé les bases d'une coopération renouvelée axée sur l'investissement privé, les ports et la culture avec la Côte d'Ivoire. Ce positionnement stratégique renforce Marseille comme hub régional d'affaires international.",
-      "impact": "Accélération attendue de la demande de bureaux et locaux d'activité à Marseille pour supporter les projets afro-méditerranéens ; anticiper croissance flux CRE.",
-      "date": "11/12/2026",
-      "url": "https://www.laprovence.com/article/economie/40948296276948/entre-marseille-et-l-afrique-l-alliance-des-territoires-et-des-projets-au-service-d-une-croissance-partagee",
+      "title": "Financement entreprises : l'État soutient la restructuration industrielle",
+      "body": "Duralex bénéficie d'un prêt gouvernemental de 4 millions d'euros suite à sa reprise après redressement judiciaire, illustrant les mécanismes d'aide à la continuité industrielle. Ce soutien public démontre la priorité donnée au maintien de l'outil productif français.",
+      "impact": "Opportunités de restructurations CRE auprès d'entreprises PACA en difficulté : intégrer contexte d'aide d'État dans projets de transformation de locaux.",
+      "date": "13/12/2026",
+      "url": "https://www.laprovence.com/article/economie/2307453123428815/un-pari-risque-letat-mise-4-millions-deuros-sur-duralex-la-verrerie-aux-cinq-redressements-judiciaires",
       "source": "La Provence",
       "tags": [
         {
-          "label": "PACA",
-          "cls": "tp"
+          "label": "Financement",
+          "cls": "tt"
         },
         {
-          "label": "Géopolitique",
-          "cls": "tg"
+          "label": "Restructuration",
+          "cls": "tm"
         }
       ]
     },
     {
       "id": "f5",
-      "title": "Cepasco Spigol célèbre 150 ans et investit dans son pôle Gémenos",
-      "body": "L'industriel provençal Cepasco a inauguré les portes de son usine de Gémenos et annonce des investissements stratégiques pour en faire un pôle d'expertise du groupe Haudecoeur. Cette capitalisation immobilière illustre la permanence des activités manufacturières en PACA.",
-      "impact": "Maintien de la demande de locaux d'activité/industrie légère en PACA pour les PME du secteur agroalimentaire ; potentiel transactions bâtiments avec plus-value.",
-      "date": "11/12/2026",
-      "url": "https://www.laprovence.com/article/economie/38394228528136/a-gemenos-les-150-ans-de-cepasco-spigol-ont-encore-du-piquant",
+      "title": "Logistique PACA : positionnement stratégique national et souveraineté",
+      "body": "Une tribune de Christophe Castaner (président du conseil de surveillance du GPMM) et Anne-Marie Idrac (France Logistique) affirme que la logistique est la base de la souveraineté française. Marseille et le port consolidant leur rôle logistique régional.",
+      "impact": "Sécuriser locaux logistiques et surfaces d'activité PACA : demande structurelle pour ports/terminaux ; valoriser accès infrastructure aéroportuaire et ferroviaire.",
+      "date": "13/12/2026",
+      "url": "https://www.laprovence.com/article/economie/2077518736306714/tribune-christophe-castaner-et-anne-marie-idrac-la-logistique-base-de-la-souverainete",
       "source": "La Provence",
       "tags": [
         {
-          "label": "PACA",
+          "label": "PACA Logistique",
           "cls": "tp"
         },
         {
-          "label": "Activité",
+          "label": "Stratégie",
           "cls": "tm"
         }
       ]
@@ -100,46 +100,58 @@
   "macro": [
     {
       "id": "m1",
-      "title": "Marseille hub stratégique Europe-Afrique : implications géopolitiques",
-      "body": "La cité phocéenne consolide son positionnement comme porte d'entrée méditerranéenne pour les investissements afro-européens via le Forum Europe-Afrique. Les engagements portuaires et culturels annoncés renforcent l'influence économique française en Afrique de l'Ouest.",
-      "impact": "Redynamisation des investissements FDI en PACA attendue ; amélioration des perspectives de croissance économique régionale soutenant la demande immobilière tertiaire.",
-      "date": "11/12/2026",
-      "url": "https://www.laprovence.com/article/economie/40948296276948/entre-marseille-et-l-afrique-l-alliance-des-territoires-et-des-projets-au-service-d-une-croissance-partagee",
+      "title": "Géopolitique : France consolide supply-chain et souveraineté logistique",
+      "body": "La tribune de responsables portuaires et logistiques souligne le rôle stratégique de la logistique française face aux enjeux géopolitiques. La PACA, en tant que hub méditerranéen, renforce son positionnement.",
+      "impact": "Contexte d'investissement structurel : demande d'immobilier logistique PACA soutenue par priorités gouvernementales d'autonomie stratégique.",
+      "date": "13/12/2026",
+      "url": "https://www.laprovence.com/article/economie/2077518736306714/tribune-christophe-castaner-et-anne-marie-idrac-la-logistique-base-de-la-souverainete",
       "source": "La Provence",
       "tags": [
         {
           "label": "Géopolitique",
           "cls": "tg"
-        }
-      ]
-    },
-    {
-      "id": "m2",
-      "title": "Crise élevage France : baisse collecte lait et tensions prix agricoles",
-      "body": "La sécheresse nationale affecte gravement l'élevage français avec une collecte de lait sous moyenne début novembre et pertes massives de bétail. Cette crise menace la stabilité du secteur agroalimentaire français et les prix à la consommation.",
-      "impact": "Pression inflationniste durable attendue sur secteur agro-alimentaire ; risque sur rentabilité locaux activité régionaux ; suivi OAT et Euribor critiques pour financement.",
-      "date": "12/12/2026",
-      "url": "https://www.laprovence.com/article/economie/3175541341037815/j-ai-perdu-cinq-vaches-les-producteurs-de-lait-face-a-la-secheresse-une-crise-nationale-qui-menace-l-elevage-francais",
-      "source": "La Provence",
-      "tags": [
+        },
         {
-          "label": "Conjoncture",
+          "label": "Souveraineté",
           "cls": "tm"
         }
       ]
     },
     {
-      "id": "m3",
-      "title": "Données références financement immobilier : OAT 3.70%, Euribor 2.15%, BCE 2.15%",
-      "body": "Les taux de référence restent stables : OAT 10Y à 3.70%, Euribor 3M à 2.15% et taux BCE directeur à 2.15%. L'environnement de taux demeure accommodant pour le financement des acquisitions immobilières tertiaires en région.",
-      "impact": "Fenêtre favorable pour refinancer transactions CRE PACA et structurer des montages LBO avant potentielle remontée taux 2027 ; anticiper taux clincher Q1 2027.",
+      "id": "m2",
+      "title": "Conjoncture France : marché du jouet résiste, consommation bifide",
+      "body": "Le secteur du jouet affiche une résilience inattendue en dépit de l'inflation et de la baisse du pouvoir d'achat, portée par la tendance 'kidultes' et les cartes à collectionner. Cette dichotomie révèle une économie française fragmentée.",
+      "impact": "Consommation volatile : petits commerces spécialisés en produits de niche bénéficient ; attendre clarification conjoncturelle avant sur-exposition retail généraliste.",
       "date": "12/12/2026",
-      "url": "https://www.laprovence.com/article/economie/40908034214781/la-boutique-de-mariage-charm-fou-debarque-sur-le-boulevard-gassendi-a-digne-les-bains",
+      "url": "https://www.laprovence.com/article/economie/3180485938410515/jouets-de-noel-pourquoi-les-ventes-resistent-a-linflation-et-au-pouvoir-dachat-en-berne",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "Conjoncture",
+          "cls": "tm"
+        },
+        {
+          "label": "Consommation",
+          "cls": "tt"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "title": "Taux et financement : contexte stable à 2.15% sur Euribor 3M",
+      "body": "Taux Euribor 3M stables à 2.15% et BCE maintenue au même niveau, OAT à 3.70%. L'absence d'articles RSS sur les taux ne modifie pas le contexte de financement maîtrisé pour l'immobilier entreprise.",
+      "impact": "Coûts d'emprunt stables : opportunité pour refinancer ou concrétiser transactions CRE PACA ; taux obligataires favorables pour investisseurs long terme.",
+      "date": "13/12/2026",
+      "url": "https://www.laprovence.com",
       "source": "Données marché",
       "tags": [
         {
           "label": "Taux",
           "cls": "tt"
+        },
+        {
+          "label": "Financement",
+          "cls": "ti2"
         }
       ]
     }

@@ -1,98 +1,98 @@
 {
-  "generated_at": "13/12/2026",
+  "generated_at": "14/12/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "Commerce de détail : nouvelle dynamique en Provence avec réouvertures ciblées",
-      "body": "Charm'fou, boutique de mariage, a ouvert sur le boulevard Gassendi à Digne-les-Bains, portée par une entrepreneur locale reconvertie. La Mangette, bar-restaurant de Puimichel, redémontre l'intérêt pour les petits commerces de proximité axés sur le circuit court et la convivialité.",
-      "impact": "Opportunités de petits commerces et restauration en centres-bourgs PACA : valoriser les locaux <150m² avec positionnement produits locaux auprès de propriétaires-investisseurs.",
-      "date": "13/12/2026",
-      "url": "https://www.laprovence.com/article/region/40908034214781/la-boutique-de-mariage-charm-fou-debarque-sur-le-boulevard-gassendi-a-digne-les-bains",
+      "title": "Crise construction : Nexity supprime 475 postes",
+      "body": "Le leader français de la promotion immobilière Nexity annonce un plan de sauvegarde de l'emploi visant à réduire de 27% ses effectifs en promotion-aménagement. Cette crise de la construction, la plus grave depuis 1945, impacte directement l'offre de bureaux et locaux d'activité en PACA.",
+      "impact": "Contraction attendue de l'offre neuve de bureaux PACA : anticiper hausse des loyers et tensions sur les disponibilités 2027.",
+      "date": "14/12/2026",
+      "url": "https://www.laprovence.com/article/economie/64350413839259/immobilier-le-promoteur-nexity-va-supprimer-475-postes-face-a-la-crise-de-la-construction",
       "source": "La Provence",
       "tags": [
         {
-          "label": "PACA Commerce",
-          "cls": "tp"
+          "label": "Marché PACA",
+          "cls": "tm"
         },
         {
-          "label": "Retail",
-          "cls": "tm"
+          "label": "Promotion",
+          "cls": "tp"
         }
       ]
     },
     {
       "id": "f2",
-      "title": "Mobilité urbaine : infrastructure et transport par câble créent demande locale",
-      "body": "Le groupe Poma a installé un ascenseur incliné à Vitrolles reliant le plateau de Cap Horizon à la gare routière, illustrant les solutions innovantes de transport urbain. Cette infrastructure témoigne des investissements en mobilité dans les Bouches-du-Rhône.",
-      "impact": "Demande croissante pour locaux d'activité dédiés aux entreprises de transport urbain et infrastructures : étudier zones de Vitrolles et périphérie marseillaise.",
-      "date": "13/12/2026",
-      "url": "https://www.laprovence.com/article/societe/3265194810052315/un-ascenseur-incline-reliant-le-plateau-de-cap-horizon-et-la-gare-de-vitrolles-cree-par-l-entreprise-poma",
+      "title": "Vitropole Entreprendre : nouveaux événements 2027",
+      "body": "L'écosystème d'entreprises sur les zones Anjoly et Estroublans (Martigues) annonce un café-rencontre cybersécurité et une cérémonie des vœux 2027. Ces initiatives renforcent l'animation des zones d'activité locales et facilitent les mises en relation professionnelles.",
+      "impact": "Opportunité de networking pour accompagner les PME locales en recherche de bureaux/locaux PACA.",
+      "date": "14/12/2026",
+      "url": "https://www.laprovence.com/article/region/47735187382704/en-janvier-2027-des-nouveautes-annoncees-dans-les-rendez-vous-signes-vitropole-entreprendre",
       "source": "La Provence",
       "tags": [
         {
-          "label": "PACA Activité",
+          "label": "PACA",
           "cls": "tp"
         },
         {
-          "label": "Infrastructure",
+          "label": "Activité",
           "cls": "tm"
         }
       ]
     },
     {
       "id": "f3",
-      "title": "Secteur industriel : manufacturing en Isère rayonne dans PACA",
-      "body": "Sigmacabins, filiale du groupe Poma basée en Isère, fabrique des télécabines pour les stations des Alpes du Sud comme Serre Chevalier et Vars. L'expertise en construction d'équipements de transport démontre une chaîne de valeur délocalisée mais servant fortement la région.",
-      "impact": "Localiser partenaires logistiques et locaux d'activité pour sous-traitants aéronautique/mobilité desservant Poma : zones industrielles Provence-Alpes pertinentes.",
-      "date": "12/12/2026",
-      "url": "https://www.laprovence.com/article/societe/14032139260959/des-matieres-premieres-brutes-a-l-assemblage-comment-construit-on-les-telecabines-qui-equipent-nos-stations",
+      "title": "Dassault Aviation renforce partenariat formation Vitrolles",
+      "body": "Le groupe aéronautique signe une convention avec le lycée professionnel Pierre-Mendes-France pour développer stages et apprentissages. Cette dynamique d'emploi qualifié soutient la demande de locaux pour PME dans l'écosystème industriel istréen.",
+      "impact": "Pôle emploi Vitrolles attractif : prioriser prospection locaux d'activité/bureaux pour secteur tech-industriel PACA.",
+      "date": "14/12/2026",
+      "url": "https://www.laprovence.com/article/economie/11949511060398/dassault-aviation-tend-la-main-aux-eleves-du-lycee-professionnel-pierre-mendes-france-a-vitrolles",
       "source": "La Provence",
       "tags": [
         {
-          "label": "PACA Activité",
+          "label": "PACA",
           "cls": "tp"
         },
         {
-          "label": "Industrie",
+          "label": "Emploi",
           "cls": "tm"
         }
       ]
     },
     {
       "id": "f4",
-      "title": "Financement entreprises : l'État soutient la restructuration industrielle",
-      "body": "Duralex bénéficie d'un prêt gouvernemental de 4 millions d'euros suite à sa reprise après redressement judiciaire, illustrant les mécanismes d'aide à la continuité industrielle. Ce soutien public démontre la priorité donnée au maintien de l'outil productif français.",
-      "impact": "Opportunités de restructurations CRE auprès d'entreprises PACA en difficulté : intégrer contexte d'aide d'État dans projets de transformation de locaux.",
-      "date": "13/12/2026",
-      "url": "https://www.laprovence.com/article/economie/2307453123428815/un-pari-risque-letat-mise-4-millions-deuros-sur-duralex-la-verrerie-aux-cinq-redressements-judiciaires",
+      "title": "CCI Vaucluse : consultations juridiques gratuites 16/12",
+      "body": "L'Ordre des avocats d'Avignon tient permanence à la CCI Vaucluse le 16 décembre pour conseiller les chefs d'entreprise. Ressource utile pour acquéreurs/locataires en structuration de baux commerciaux et contrats PACA.",
+      "impact": "Référencer la permanence juridique CCI Vaucluse auprès des clients en transaction bureaux/commerce.",
+      "date": "14/12/2026",
+      "url": "https://www.laprovence.com/article/region/72314304965126/des-consultations-gratuites-avec-des-avocats-a-la-chambre-de-commerce-et-dindustrie-de-vaucluse",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Financement",
-          "cls": "tt"
+          "label": "PACA",
+          "cls": "tp"
         },
         {
-          "label": "Restructuration",
-          "cls": "tm"
+          "label": "Réglementation",
+          "cls": "tr"
         }
       ]
     },
     {
       "id": "f5",
-      "title": "Logistique PACA : positionnement stratégique national et souveraineté",
-      "body": "Une tribune de Christophe Castaner (président du conseil de surveillance du GPMM) et Anne-Marie Idrac (France Logistique) affirme que la logistique est la base de la souveraineté française. Marseille et le port consolidant leur rôle logistique régional.",
-      "impact": "Sécuriser locaux logistiques et surfaces d'activité PACA : demande structurelle pour ports/terminaux ; valoriser accès infrastructure aéroportuaire et ferroviaire.",
-      "date": "13/12/2026",
-      "url": "https://www.laprovence.com/article/economie/2077518736306714/tribune-christophe-castaner-et-anne-marie-idrac-la-logistique-base-de-la-souverainete",
+      "title": "Carrefour Aix : mobilisation peak-season commerce 2026",
+      "body": "L'hypermarché La Pioline prépare pics de 25 000 visiteurs/jour avec stratégie volumes massifs (100 k boîtes jouets, 10 t saumon). Indicateur de résilience du secteur commerce PACA malgré contexte pouvoir d'achat tendu.",
+      "impact": "Opportunités de locaux commerciaux secondaires/logistique via retailers en expansion PACA.",
+      "date": "14/12/2026",
+      "url": "https://www.laprovence.com/article/economie/55726106407189/aix-en-provence-a-carrefour-la-pioline-une-machine-millimetree-se-met-en-marche-pour-le-rush-des-fetes",
       "source": "La Provence",
       "tags": [
         {
-          "label": "PACA Logistique",
-          "cls": "tp"
+          "label": "Commerce",
+          "cls": "tm"
         },
         {
-          "label": "Stratégie",
-          "cls": "tm"
+          "label": "PACA",
+          "cls": "tp"
         }
       ]
     }
@@ -100,58 +100,58 @@
   "macro": [
     {
       "id": "m1",
-      "title": "Géopolitique : France consolide supply-chain et souveraineté logistique",
-      "body": "La tribune de responsables portuaires et logistiques souligne le rôle stratégique de la logistique française face aux enjeux géopolitiques. La PACA, en tant que hub méditerranéen, renforce son positionnement.",
-      "impact": "Contexte d'investissement structurel : demande d'immobilier logistique PACA soutenue par priorités gouvernementales d'autonomie stratégique.",
-      "date": "13/12/2026",
-      "url": "https://www.laprovence.com/article/economie/2077518736306714/tribune-christophe-castaner-et-anne-marie-idrac-la-logistique-base-de-la-souverainete",
+      "title": "Crise construction France : Nexity ampute 27% effectifs",
+      "body": "Le promoteur leader annonce plan sauvegarde emploi visant 475 suppressions postes face à la plus grave crise de la construction depuis 1945. Contraction majeure de l'investissement immobilier tertiaire attendue 2027.",
+      "impact": "Hausse loyers bureaux/activité PACA : anticiper fin baisse OAT+Euribor, refinancement emprunteurs dégradé.",
+      "date": "14/12/2026",
+      "url": "https://www.laprovence.com/article/economie/64350413839259/immobilier-le-promoteur-nexity-va-supprimer-475-postes-face-a-la-crise-de-la-construction",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Géopolitique",
+          "label": "Conjoncture",
           "cls": "tg"
         },
         {
-          "label": "Souveraineté",
+          "label": "Marché",
           "cls": "tm"
         }
       ]
     },
     {
       "id": "m2",
-      "title": "Conjoncture France : marché du jouet résiste, consommation bifide",
-      "body": "Le secteur du jouet affiche une résilience inattendue en dépit de l'inflation et de la baisse du pouvoir d'achat, portée par la tendance 'kidultes' et les cartes à collectionner. Cette dichotomie révèle une économie française fragmentée.",
-      "impact": "Consommation volatile : petits commerces spécialisés en produits de niche bénéficient ; attendre clarification conjoncturelle avant sur-exposition retail généraliste.",
-      "date": "12/12/2026",
-      "url": "https://www.laprovence.com/article/economie/3180485938410515/jouets-de-noel-pourquoi-les-ventes-resistent-a-linflation-et-au-pouvoir-dachat-en-berne",
+      "title": "BCE : futurs billets euros avec thème nature fluviale",
+      "body": "La Banque centrale européenne sélectionne paysages fluviaux et oiseaux emblématiques (tichodrome 5€, martin-pêcheur 10€, cigogne 50€) pour nouvelle série de billets. Symbole de continuité politique monétaire écologique BCE.",
+      "impact": "Stabilité attendue OAT 3.70% et Euribor3M 2.15% : contexte financement CRE PACA demeure tendu.",
+      "date": "14/12/2026",
+      "url": "https://www.laprovence.com/article/economie/552469631809614/la-banque-centrale-europeenne-choisit-des-oiseaux-et-des-cours-d-eau-pour-orner-les-futurs-billets-en-euros",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Conjoncture",
-          "cls": "tm"
+          "label": "Taux/Monnaie",
+          "cls": "tt"
         },
         {
-          "label": "Consommation",
-          "cls": "tt"
+          "label": "Géopolitique",
+          "cls": "tg"
         }
       ]
     },
     {
       "id": "m3",
-      "title": "Taux et financement : contexte stable à 2.15% sur Euribor 3M",
-      "body": "Taux Euribor 3M stables à 2.15% et BCE maintenue au même niveau, OAT à 3.70%. L'absence d'articles RSS sur les taux ne modifie pas le contexte de financement maîtrisé pour l'immobilier entreprise.",
-      "impact": "Coûts d'emprunt stables : opportunité pour refinancer ou concrétiser transactions CRE PACA ; taux obligataires favorables pour investisseurs long terme.",
-      "date": "13/12/2026",
-      "url": "https://www.laprovence.com",
-      "source": "Données marché",
+      "title": "Alertes sanitaires Trapil : risques amiante Fos-Martigues",
+      "body": "CGT Trapil dénonce manquements protection salariés sur produits cancérogènes/amiante (Martigues, Port-de-Bouc, Fos). Deux mises en demeure adressées ; groupe assure renforts prévention.",
+      "impact": "Zones portuaires/industrielles PACA en vigilance règlementaire : valider conformité locaux d'activité/risques santé locataires.",
+      "date": "14/12/2026",
+      "url": "https://www.laprovence.com/article/economie/45587380799220/amiante-produits-cancerogenes-a-martigues-port-de-bouc-et-fos-la-cgt-trapil-alerte-sur-la-sante-des-salaries",
+      "source": "La Provence",
       "tags": [
         {
-          "label": "Taux",
-          "cls": "tt"
+          "label": "Réglementation",
+          "cls": "tr"
         },
         {
-          "label": "Financement",
-          "cls": "ti2"
+          "label": "PACA",
+          "cls": "tp"
         }
       ]
     }

@@ -3,9 +3,47 @@
   "feed": [
     {
       "id": "f1",
-      "title": "Invest in Provence: 15 entreprises récompensées pour leur implantation régionale",
-      "body": "La 11e cérémonie des labels Invest in Provence confirme l'attractivité de la région PACA auprès des secteurs stratégiques (enseignement supérieur, industrie, énergies décarbonées, technologies). Cette dynamique d'implantation témoigne d'une demande soutenue en immobilier tertiaire et locaux d'activité pour accueillir ces nouvelles structures.",
-      "impact": "Renforcement de la demande locative bureaux/activité dans les zones d'implantation privilégiées (Marseille, Aix, Avignon) ; opportunités de brokerage et de structuration d'offres adaptées aux nouveaux entrants.",
+      "title": "Reprise de GiFi : deux sites commerciaux en PACA concernés",
+      "body": "E.Leclerc a notifié à l'Autorité de la concurrence le 10 décembre des projets de reprise portant sur 25 points de vente en France, dont deux sites en région PACA suite au redressement judiciaire de GiFi. Cette dynamique de consolidation commerciale génère des opportunités de relocalisations et de restructurations immobilières en centres-villes.",
+      "impact": "Opportunités pour conseil en transaction : identifier les deux sites PACA concernés et les locaux de déstockage potentiels dans les communes avoisinantes.",
+      "date": "16/12/2026",
+      "url": "https://www.laprovence.com/article/economie/1227982101551114/rachat-de-gifi-la-liste-des-magasins-qui-pourraient-devenir-des-e-leclerc-deux-enseignes-concernees-en-paca",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "PACA",
+          "cls": "tp"
+        },
+        {
+          "label": "Commerce",
+          "cls": "tm"
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "title": "Développement commercial à Gardanne : Italian Food investit en centre-ville",
+      "body": "Un entrepreneur de 33 ans, établi depuis 15 ans à Gardanne, développe son activité Italian Food pour dynamiser le centre-ville et créer de l'emploi. Ce projet illustre le renouveau entrepreneurial dans les communes périurbaines de PACA avec volonté de relocalisations en hyper-centres.",
+      "impact": "Localiser les surfaces disponibles en RDC de centre-ville à Gardanne pour accompagner ce type de projet de croissance commerciale.",
+      "date": "16/12/2026",
+      "url": "https://www.laprovence.com/article/region/33062741386138/un-projet-peut-devenir-realite-avec-du-travail-yassine-tamaste-un-entrepreneur-qui-veut-s-investir-pour-gardanne",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "PACA",
+          "cls": "tp"
+        },
+        {
+          "label": "Commerce",
+          "cls": "tm"
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "title": "Invest in Provence : 15 entreprises accueillis en région PACA en 2026",
+      "body": "La 11e cérémonie Invest in Provence a récompensé le 15 décembre quinze entreprises implantées en région, couvrant l'enseignement, l'industrie, les énergies décarbonées et les technologies. Cette dynamique d'attraction de talents confirme l'amélioration du marché immobilier tertiaire PACA.",
+      "impact": "Accélérer la prospection auprès des lauréats Invest in Provence pour identifier leurs besoins en surfaces bureaux et activité dans les 24 mois.",
       "date": "15/12/2026",
       "url": "https://www.laprovence.com/article/economie/14743785880076/11e-ceremonie-des-labels-invest-in-provence-quinze-entreprises-recompensees-pour-leur-implantation-dans-la-region",
       "source": "La Provence",
@@ -15,75 +53,37 @@
           "cls": "tp"
         },
         {
-          "label": "Marché",
-          "cls": "tm"
-        }
-      ]
-    },
-    {
-      "id": "f2",
-      "title": "Crédit Agricole Alpes-Provence: relance de l'immobilier et financement des entreprises",
-      "body": "Laurent Fromageau, directeur régional du Crédit Agricole Alpes-Provence, réaffirme le rôle de la banque comme partenaire de proximité face à l'incertitude économique. L'établissement affiche sa volonté de relancer le financement de l'immobilier et d'accompagner les entreprises en difficulté structurelle.",
-      "impact": "Accès aux financements immobiliers tertiaires et activité facilité en PACA ; à exploiter pour montrer la stabilité du marché et rassurer les occupants/investisseurs lors des négociations.",
-      "date": "15/12/2026",
-      "url": "https://www.laprovence.com/article/economie/42205475973868/laurent-fromageau-quand-une-entreprise-traverse-des-difficultes-elle-a-plus-que-jamais-besoin-de-savoir-qu-elle-peut-compter-sur-sa-banque",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "PACA",
-          "cls": "tp"
-        },
-        {
-          "label": "Taux/Financement",
-          "cls": "tt"
-        }
-      ]
-    },
-    {
-      "id": "f3",
-      "title": "Grand Avignon: 350 M€ d'investissements structurels sur 6 ans",
-      "body": "Le conseil communautaire d'Avignon a adopté un débat d'orientations budgétaires 2027 ambitieux avec 200 M€ d'investissement pour le budget principal et transports. Ce plan de relance territoriale stimulera la demande en locaux commerciaux, activités et bureaux pour soutenir les projets urbains.",
-      "impact": "Pipeline structurant pour les transactions CRE : augmentation probable de la demande en espaces tertiaires et commerciaux autour des axes de développement urbain avignonnais.",
-      "date": "15/12/2026",
-      "url": "https://www.laprovence.com/article/economie/40725719652705/grand-avignon-lagglomeration-sengage-a-investir-350-me-sur-six-ans",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "PACA",
-          "cls": "tp"
-        },
-        {
-          "label": "Marché",
-          "cls": "tm"
+          "label": "Investissement",
+          "cls": "ti2"
         }
       ]
     },
     {
       "id": "f4",
-      "title": "Marseille: écosystème dynamique autour de la mode et l'économie circulaire",
-      "body": "Sakina M'sa souligne le dynamisme de Marseille avec son énergie entrepreneuriale, ses talents et son bouillonnement autour des secteurs créatifs et de l'économie circulaire. Cette concentration d'initiatives innovantes attire des PME/TPE du secteur tertiaire créatif cherchant des locaux flexibles.",
-      "impact": "Identification de clusters tertiaires spécialisés (mode, création, ESS) à Marseille : adapter l'offre immobilière aux besoins en espaces collaboratifs et flex-office pour ces secteurs à fort potentiel.",
-      "date": "15/12/2026",
-      "url": "https://www.laprovence.com/article/economie/33833882116012/sakina-msa-a-marseille-il-y-a-une-energie-des-initiatives-des-talents-et-un-veritable-bouillonnement-autour-de-la-mode",
+      "title": "OAT France 2027 : contexte budgétaire stable après adoption",
+      "body": "L'Assemblée nationale a adopté le 16 décembre le budget 2027 de l'État, stabilisant le cadre de financement français et les taux OAT à 3.70%. Cette certitude réglementaire limite la volatilité des taux d'emprunt pour les investisseurs immobiliers en 2027.",
+      "impact": "Profiter de la stabilité budgétaire pour verrouiller les crédits documentaires destinés aux acquisitions de biens tertiaires avant la fin Q4 2026.",
+      "date": "16/12/2026",
+      "url": "https://www.laprovence.com/article/politique/37611123281082/le-budget-2027-de-l-etat-adopte-en-nouvelle-lecture-a-l-assemblee-nationale-apres-le-rejet-de-deux-motions-de-censure",
       "source": "La Provence",
       "tags": [
         {
-          "label": "PACA",
-          "cls": "tp"
+          "label": "Taux",
+          "cls": "tt"
         },
         {
-          "label": "Marché",
-          "cls": "tm"
+          "label": "Financement",
+          "cls": "tt"
         }
       ]
     },
     {
       "id": "f5",
-      "title": "Corsair relie Marseille à la Guadeloupe: essor du fret tertiaire et activités connexes",
-      "body": "La nouvelle liaison aérienne directe Marseille-Pointe-à-Pitre lancée par Corsair ouvre des opportunités de développement logistique et tertiaire autour de l'aéroport Marseille-Provence. Cette connectivité accrue attractivera les entreprises de fret, logistique et services aéroportuaires.",
-      "impact": "Opportunités de transaction dans les zones portuaires et aéroportuaires (locaux logistique, activité, bureaux) ; à valoriser auprès des opérateurs spécialisés dans le commerce international.",
-      "date": "15/12/2026",
-      "url": "https://www.laprovence.com/article/economie/45288490242049/corsair-inaugure-sa-premiere-liaison-directe-entre-marseille-et-pointe-a-pitre",
+      "title": "Hausse portuaire Marseille : impact sur locaux logistiques côtiers",
+      "body": "La Métropole Aix-Marseille annonce une hausse de 10 à 15% des tarifs portuaires à partir de janvier 2027 pour certains plans d'eau. Cette augmentation pénalise les activités logistiques et maritimes implantées en zone portuaire marseillaise.",
+      "impact": "Évaluer les opportunités de relocalisation de stocks depuis les zones portuaires chères vers des locaux d'activité en périphérie PACA moins onéreux.",
+      "date": "16/12/2026",
+      "url": "https://www.laprovence.com/article/politique/94424693597317/hausse-des-tarifs-portuaires-les-clubs-nautiques-de-la-region-marseillaise-inquiets",
       "source": "La Provence",
       "tags": [
         {
@@ -100,58 +100,46 @@
   "macro": [
     {
       "id": "m1",
-      "title": "Données financières: OAT 3.70%, Euribor 3M 2.15%, Brent 96 USD",
-      "body": "Les taux de long terme restent élevés avec les OAT à 3.70% et l'Euribor 3 mois à 2.15%, reflétant une politique monétaire restrictive de la BCE (taux directeur 2.15%). Le pétrole Brent oscille autour de 96 USD, impactant les coûts d'exploitation immobilière.",
-      "impact": "Maintien de la pression sur les coûts de financement et les valorisations immobilières ; négocier les baux commerciaux/activité avec clauses d'indexation énergétique adaptées au contexte volatil.",
+      "title": "Budget 2027 France : cadre budgétaire confirmé, stabilité OAT 3.70%",
+      "body": "Le budget 2027 de l'État a été adopté le 16 décembre 2026 par l'Assemblée nationale après rejet des motions de censure. Cette stabilité politico-budgétaire maintient les OAT françaises à 3.70% et l'Euribor 3M à 2.15%, créant un environnement de financement prévisible.",
+      "impact": "Calendrier d'acquisition immobilier sécurisé jusqu'à fin 2027 : verrouiller les enveloppes de trésorerie clients avant basculement potentiel mi-2027.",
       "date": "16/12/2026",
-      "url": "https://www.laprovence.com/",
-      "source": "Reuters/ECB Monitoring",
+      "url": "https://www.laprovence.com/article/politique/37611123281082/le-budget-2027-de-l-etat-adopte-en-nouvelle-lecture-a-l-assemblee-nationale-apres-le-rejet-de-deux-motions-de-censure",
+      "source": "La Provence",
       "tags": [
         {
-          "label": "Taux/Financement",
-          "cls": "tt"
-        },
-        {
-          "label": "Énergie/Géopolitique",
+          "label": "Conjoncture",
           "cls": "tg"
         }
       ]
     },
     {
       "id": "m2",
-      "title": "Économie française: contexte incertain et recomposition budgétaire territoriale",
-      "body": "Les débats budgétaires en PACA (contestations Hautes-Alpes, placements Marignane) reflètent une recomposition des finances publiques territoriales et une prudence accrue dans les investissements locaux. L'inflation modérée (1.7%) pèse moins mais l'incertitude économique perdure.",
-      "impact": "Les délais de décision publique s'allongent ; adapter les calendriers de transaction immobilière tertiaire aux cycles électoraux et budgétaires territoriaux.",
+      "title": "Connexion aérienne Marseille-Guadeloupe : redynamisation transport régional",
+      "body": "Corsair a inauguré le 15 décembre sa première liaison directe sans escale entre Marseille et Pointe-à-Pitre avec un vol hebdomadaire hivernal. Cette nouvelle connectivité améliore l'attractivité de Marseille comme hub régional alternatif à Paris.",
+      "impact": "Accélération attendue des implantations de sièges sociaux et bureaux import-export à Marseille : anticiper demande foncière tertiaire aéroportuaire Q1 2027.",
       "date": "15/12/2026",
-      "url": "https://www.laprovence.com/article/economie/46309082829345/vote-du-budget-dans-les-hautes-alpes-un-vent-de-contestation-souffle-sur-les-finances-du-conseil-departemental",
+      "url": "https://www.laprovence.com/article/economie/45288490242049/corsair-inaugure-sa-premiere-liaison-directe-entre-marseille-et-pointe-a-pitre",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Conjoncture",
+          "label": "Géopolitique",
           "cls": "tg"
-        },
-        {
-          "label": "PACA",
-          "cls": "tp"
         }
       ]
     },
     {
       "id": "m3",
-      "title": "Crises sectorielles: BHV et dégradation du retail parisien, implications interrégionales",
-      "body": "Le BHV parisien traverse une crise majeure (2.9 M€ d'impayés, risque de liquidation) illustrant les difficultés structurelles du commerce de détail en France. Cette contraction du retail impacte indirectement la demande de locaux commerciaux et les stratégies de révision locative en région.",
-      "impact": "Prudence accrue pour les investissements commerciaux PACA ; favoriser les actifs B+ de centre-ville diversifiés (mix tertiaire/commerce) plutôt que les monoboutiques.",
-      "date": "15/12/2026",
-      "url": "https://www.laprovence.com/article/economie/42031579255959/le-grand-magasin-parisien-bhv-face-a-2-9-millions-deuros-dimpayes-et-des-plaintes-pour-abus-de-confiance",
+      "title": "Inflation France 1.7% : contexte monétaire de la BCE stable 2.15%",
+      "body": "L'inflation française reste maîtrisée à 1.7% tandis que la BCE maintient ses taux à 2.15% et l'Euribor 3M à 2.15%. Brent demeure à 96 USD/baril, reflet d'une économie globale en équilibre avec légère pression énergétique.",
+      "impact": "Coût d'emprunt immobilier stabilisé : fenêtre d'opportunité pour acquisitions tertiaires avant potentielle remontée des taux en H2 2027.",
+      "date": "16/12/2026",
+      "url": "https://www.laprovence.com/article/economie/14743785880076/11e-ceremonie-des-labels-invest-in-provence-quinze-entreprises-recompensees-pour-leur-implantation-dans-la-region",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Marché",
-          "cls": "tm"
-        },
-        {
-          "label": "Réglementation",
-          "cls": "tr"
+          "label": "BCE",
+          "cls": "tt"
         }
       ]
     }

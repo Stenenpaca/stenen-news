@@ -1,11 +1,68 @@
 {
-  "generated_at": "16/12/2026",
+  "generated_at": "17/12/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "Reprise de GiFi : deux sites commerciaux en PACA concernés",
-      "body": "E.Leclerc a notifié à l'Autorité de la concurrence le 10 décembre des projets de reprise portant sur 25 points de vente en France, dont deux sites en région PACA suite au redressement judiciaire de GiFi. Cette dynamique de consolidation commerciale génère des opportunités de relocalisations et de restructurations immobilières en centres-villes.",
-      "impact": "Opportunités pour conseil en transaction : identifier les deux sites PACA concernés et les locaux de déstockage potentiels dans les communes avoisinantes.",
+      "title": "Département Bouches-du-Rhône maintient sa note A+ Fitch",
+      "body": "L'agence Fitch a confirmé la notation A+ du Département des Bouches-du-Rhône, reflétant sa stabilité financière. Cette excellente notation renforce la confiance des investisseurs institutionnels dans les collectivités locales PACA.",
+      "impact": "Contexte favorable pour les acteurs CRE PACA bénéficiant de projets soutenus par les collectivités territorialement.",
+      "date": "16/12/2026",
+      "url": "https://www.laprovence.com/article/economie/1484768420845814/lagence-fitch-maintient-la-note-a-du-departement-des-bouches-du-rhone-martine-vassal-sen-felicite",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "PACA",
+          "cls": "tp"
+        },
+        {
+          "label": "Marché",
+          "cls": "tm"
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "title": "5 jeunes entrepreneurs PACA en finale du concours Initiative France",
+      "body": "Cinq représentants régionaux ont participé à la finale nationale du concours de pitchs d'Initiative France à Marseille, avec trois projets récompensés. Cette dynamique entrepreneuriale crée une demande accrue d'espaces flexibles et de petits locaux d'activité en région.",
+      "impact": "Opportunité de segment flex-office et petits locaux pour jeunes entreprises en croissance sur Marseille-Aix.",
+      "date": "16/12/2026",
+      "url": "https://www.laprovence.com/article/economie/1380612115304914/a-marseille-5-jeunes-entrepreneurs-de-la-region-en-finale-du-concours-national-de-pitchs-dinitiative-france",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "PACA",
+          "cls": "tp"
+        },
+        {
+          "label": "Marché",
+          "cls": "tm"
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "title": "Semaine chimie Istres mobilise secteur industriel stratégique",
+      "body": "La Semaine de la chimie 2026 réunie à Istres met en avant l'urgence de recruter et former dans la filière chimique portée par la décarbonation. Ce secteur industriel stratégique génère une demande structurelle de locaux et espaces d'activité de qualité.",
+      "impact": "Renforcement de la demande de locaux d'activité neufs normes décarbonation dans l'axe Étuve-Istres pour le secteur chimique-pharma PACA.",
+      "date": "17/12/2026",
+      "url": "https://www.laprovence.com/article/economie/1374763273377914/tout-un-ecosysteme-se-mobilise-pour-seduire-et-former-la-releve-dans-l-industrie-chimique-en-provence",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "PACA",
+          "cls": "tp"
+        },
+        {
+          "label": "Réglementation",
+          "cls": "tr"
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "title": "Commerce de détail : GiFi reprise par E.Leclerc en PACA",
+      "body": "Deux magasins GiFi en redressement judiciaire pourraient être repris par adhérents E.Leclerc en région PACA sur 25 points de vente en France. Cette restructuration du commerce de détail illustre l'accélération des consolidations dans le retail généraliste territorial.",
+      "impact": "Vigilance transaction commerces PACA : reprise de surfaces par grand groupe E.Leclerc peut redéfinir dynamique immobilière commerciale locale.",
       "date": "16/12/2026",
       "url": "https://www.laprovence.com/article/economie/1227982101551114/rachat-de-gifi-la-liste-des-magasins-qui-pourraient-devenir-des-e-leclerc-deux-enseignes-concernees-en-paca",
       "source": "La Provence",
@@ -15,75 +72,18 @@
           "cls": "tp"
         },
         {
-          "label": "Commerce",
+          "label": "Marché",
           "cls": "tm"
-        }
-      ]
-    },
-    {
-      "id": "f2",
-      "title": "Développement commercial à Gardanne : Italian Food investit en centre-ville",
-      "body": "Un entrepreneur de 33 ans, établi depuis 15 ans à Gardanne, développe son activité Italian Food pour dynamiser le centre-ville et créer de l'emploi. Ce projet illustre le renouveau entrepreneurial dans les communes périurbaines de PACA avec volonté de relocalisations en hyper-centres.",
-      "impact": "Localiser les surfaces disponibles en RDC de centre-ville à Gardanne pour accompagner ce type de projet de croissance commerciale.",
-      "date": "16/12/2026",
-      "url": "https://www.laprovence.com/article/region/33062741386138/un-projet-peut-devenir-realite-avec-du-travail-yassine-tamaste-un-entrepreneur-qui-veut-s-investir-pour-gardanne",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "PACA",
-          "cls": "tp"
-        },
-        {
-          "label": "Commerce",
-          "cls": "tm"
-        }
-      ]
-    },
-    {
-      "id": "f3",
-      "title": "Invest in Provence : 15 entreprises accueillis en région PACA en 2026",
-      "body": "La 11e cérémonie Invest in Provence a récompensé le 15 décembre quinze entreprises implantées en région, couvrant l'enseignement, l'industrie, les énergies décarbonées et les technologies. Cette dynamique d'attraction de talents confirme l'amélioration du marché immobilier tertiaire PACA.",
-      "impact": "Accélérer la prospection auprès des lauréats Invest in Provence pour identifier leurs besoins en surfaces bureaux et activité dans les 24 mois.",
-      "date": "15/12/2026",
-      "url": "https://www.laprovence.com/article/economie/14743785880076/11e-ceremonie-des-labels-invest-in-provence-quinze-entreprises-recompensees-pour-leur-implantation-dans-la-region",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "PACA",
-          "cls": "tp"
-        },
-        {
-          "label": "Investissement",
-          "cls": "ti2"
-        }
-      ]
-    },
-    {
-      "id": "f4",
-      "title": "OAT France 2027 : contexte budgétaire stable après adoption",
-      "body": "L'Assemblée nationale a adopté le 16 décembre le budget 2027 de l'État, stabilisant le cadre de financement français et les taux OAT à 3.70%. Cette certitude réglementaire limite la volatilité des taux d'emprunt pour les investisseurs immobiliers en 2027.",
-      "impact": "Profiter de la stabilité budgétaire pour verrouiller les crédits documentaires destinés aux acquisitions de biens tertiaires avant la fin Q4 2026.",
-      "date": "16/12/2026",
-      "url": "https://www.laprovence.com/article/politique/37611123281082/le-budget-2027-de-l-etat-adopte-en-nouvelle-lecture-a-l-assemblee-nationale-apres-le-rejet-de-deux-motions-de-censure",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "Taux",
-          "cls": "tt"
-        },
-        {
-          "label": "Financement",
-          "cls": "tt"
         }
       ]
     },
     {
       "id": "f5",
-      "title": "Hausse portuaire Marseille : impact sur locaux logistiques côtiers",
-      "body": "La Métropole Aix-Marseille annonce une hausse de 10 à 15% des tarifs portuaires à partir de janvier 2027 pour certains plans d'eau. Cette augmentation pénalise les activités logistiques et maritimes implantées en zone portuaire marseillaise.",
-      "impact": "Évaluer les opportunités de relocalisation de stocks depuis les zones portuaires chères vers des locaux d'activité en périphérie PACA moins onéreux.",
-      "date": "16/12/2026",
-      "url": "https://www.laprovence.com/article/politique/94424693597317/hausse-des-tarifs-portuaires-les-clubs-nautiques-de-la-region-marseillaise-inquiets",
+      "title": "Artisans-commerçants Villelaure renforcent écosystème local",
+      "body": "Le Groupement des commerçants, artisans et professions libérales de Villelaure entend renforcer les liens entre acteurs économiques via agenda 2027. Cette initiative de regroupement local favorise la cohésion territoriale et les opportunités d'immobilier de proximité.",
+      "impact": "Renforcement de la demande locale de petits bureaux et locaux d'activité pour regroupements de professionnels en villages PACA.",
+      "date": "17/12/2026",
+      "url": "https://www.laprovence.com/article/economie/1256985480655414/villelaure-les-commercants-locaux-cultivent-l-esprit-de-village-avec-leur-agenda-2027",
       "source": "La Provence",
       "tags": [
         {
@@ -100,45 +100,49 @@
   "macro": [
     {
       "id": "m1",
-      "title": "Budget 2027 France : cadre budgétaire confirmé, stabilité OAT 3.70%",
-      "body": "Le budget 2027 de l'État a été adopté le 16 décembre 2026 par l'Assemblée nationale après rejet des motions de censure. Cette stabilité politico-budgétaire maintient les OAT françaises à 3.70% et l'Euribor 3M à 2.15%, créant un environnement de financement prévisible.",
-      "impact": "Calendrier d'acquisition immobilier sécurisé jusqu'à fin 2027 : verrouiller les enveloppes de trésorerie clients avant basculement potentiel mi-2027.",
+      "title": "Budget État 2027 adopté : stabilité pour investissement public",
+      "body": "L'Assemblée nationale a adopté le budget de l'État 2027 après rejet des motions de censure, confirmant l'orientation budgétaire nationale. Cette adoption crée un cadre de visibilité pour les collectivités locales PACA et leurs investissements immobiliers.",
+      "impact": "Visibilité accrue pour programmes d'investissement public immobilier en région ; continuité attendue des financements territoriaux.",
       "date": "16/12/2026",
       "url": "https://www.laprovence.com/article/politique/37611123281082/le-budget-2027-de-l-etat-adopte-en-nouvelle-lecture-a-l-assemblee-nationale-apres-le-rejet-de-deux-motions-de-censure",
       "source": "La Provence",
       "tags": [
         {
           "label": "Conjoncture",
-          "cls": "tg"
+          "cls": "tm"
         }
       ]
     },
     {
       "id": "m2",
-      "title": "Connexion aérienne Marseille-Guadeloupe : redynamisation transport régional",
-      "body": "Corsair a inauguré le 15 décembre sa première liaison directe sans escale entre Marseille et Pointe-à-Pitre avec un vol hebdomadaire hivernal. Cette nouvelle connectivité améliore l'attractivité de Marseille comme hub régional alternatif à Paris.",
-      "impact": "Accélération attendue des implantations de sièges sociaux et bureaux import-export à Marseille : anticiper demande foncière tertiaire aéroportuaire Q1 2027.",
-      "date": "15/12/2026",
-      "url": "https://www.laprovence.com/article/economie/45288490242049/corsair-inaugure-sa-premiere-liaison-directe-entre-marseille-et-pointe-a-pitre",
+      "title": "AMF sanctionne LCL : manquements graves gestion sous mandat",
+      "body": "La Commission des sanctions de l'AMF inflige 7 millions d'euros d'amende à LCL pour manquements graves en gestion sous mandat générant surcoûts de plusieurs millions pour clients 2021-2025. Cette sanction renforce la vigilance réglementaire sur les acteurs de financement et investissement immobilier.",
+      "impact": "Durcissement du contrôle réglementaire sur financement immobilier ; conseil CRE doit valider conformité partenaires financiers et SCPI sur structuration transactions.",
+      "date": "17/12/2026",
+      "url": "https://www.laprovence.com/article/economie/4471952613673/7-millions-deuros-damende-pour-lcl-lamf-denonce-des-surcouts-de-plusieurs-millions-pour-les-clients",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Géopolitique",
-          "cls": "tg"
+          "label": "Réglementation",
+          "cls": "tr"
+        },
+        {
+          "label": "Investissement",
+          "cls": "ti2"
         }
       ]
     },
     {
       "id": "m3",
-      "title": "Inflation France 1.7% : contexte monétaire de la BCE stable 2.15%",
-      "body": "L'inflation française reste maîtrisée à 1.7% tandis que la BCE maintient ses taux à 2.15% et l'Euribor 3M à 2.15%. Brent demeure à 96 USD/baril, reflet d'une économie globale en équilibre avec légère pression énergétique.",
-      "impact": "Coût d'emprunt immobilier stabilisé : fenêtre d'opportunité pour acquisitions tertiaires avant potentielle remontée des taux en H2 2027.",
-      "date": "16/12/2026",
-      "url": "https://www.laprovence.com/article/economie/14743785880076/11e-ceremonie-des-labels-invest-in-provence-quinze-entreprises-recompensees-pour-leur-implantation-dans-la-region",
-      "source": "La Provence",
+      "title": "Taux OAT 3.70% : financement long terme stable décembre 2026",
+      "body": "Les OAT 10Y se maintiennent à 3.70% avec Euribor 3M à 2.15%, reflétant stabilité monétaire BCE à 2.15%. Contexte de taux toujours élévés mais stabilisés favorise refinancement et portage immobilier long terme pour SCPI et fonds spécialisés.",
+      "impact": "Coût du financement immobilier demeure structurellement élevé ; avantage relatif au portage long terme vs court terme pour transactions CRE PACA.",
+      "date": "17/12/2026",
+      "url": "https://www.laprovence.com/article/economie/4471952613673/7-millions-deuros-damende-pour-lcl-lamf-denonce-des-surcouts-de-plusieurs-millions-pour-les-clients",
+      "source": "Données marché",
       "tags": [
         {
-          "label": "BCE",
+          "label": "Taux",
           "cls": "tt"
         }
       ]

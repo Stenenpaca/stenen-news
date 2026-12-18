@@ -1,13 +1,13 @@
 {
-  "generated_at": "17/12/2026",
+  "generated_at": "18/12/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "Département Bouches-du-Rhône maintient sa note A+ Fitch",
-      "body": "L'agence Fitch a confirmé la notation A+ du Département des Bouches-du-Rhône, reflétant sa stabilité financière. Cette excellente notation renforce la confiance des investisseurs institutionnels dans les collectivités locales PACA.",
-      "impact": "Contexte favorable pour les acteurs CRE PACA bénéficiant de projets soutenus par les collectivités territorialement.",
-      "date": "16/12/2026",
-      "url": "https://www.laprovence.com/article/economie/1484768420845814/lagence-fitch-maintient-la-note-a-du-departement-des-bouches-du-rhone-martine-vassal-sen-felicite",
+      "title": "Commerce en centre-ville PACA : appel à relocalisation",
+      "body": "Le maire de Marseille Benoît Payan lance un appel aux consommateurs pour soutenir les commerces locaux face à la concurrence du e-commerce. Cette initiative reflète la détresse des commerçants du centre-ville et la nécessité de revitaliser les zones commerciales traditionnelles.",
+      "impact": "Opportunité pour Stenen d'identifier des espaces commerciaux vacants en centre-ville à reprendre/louer face à cette volonté politique de redynamisation.",
+      "date": "18/12/2026",
+      "url": "https://www.laprovence.com/article/politique/2680680177296114/n-allez-pas-sur-amazon-descendez-en-ville-consommez-benoit-payan-invite-les-marseillais-a-acheter-local",
       "source": "La Provence",
       "tags": [
         {
@@ -15,56 +15,37 @@
           "cls": "tp"
         },
         {
-          "label": "Marché",
+          "label": "Commerce",
           "cls": "tm"
         }
       ]
     },
     {
       "id": "f2",
-      "title": "5 jeunes entrepreneurs PACA en finale du concours Initiative France",
-      "body": "Cinq représentants régionaux ont participé à la finale nationale du concours de pitchs d'Initiative France à Marseille, avec trois projets récompensés. Cette dynamique entrepreneuriale crée une demande accrue d'espaces flexibles et de petits locaux d'activité en région.",
-      "impact": "Opportunité de segment flex-office et petits locaux pour jeunes entreprises en croissance sur Marseille-Aix.",
-      "date": "16/12/2026",
-      "url": "https://www.laprovence.com/article/economie/1380612115304914/a-marseille-5-jeunes-entrepreneurs-de-la-region-en-finale-du-concours-national-de-pitchs-dinitiative-france",
+      "title": "Pouvoir d'achat : impact sur consommation commerciale",
+      "body": "64% des Français ont renoncé à au moins un produit alimentaire en 12 mois selon Ifop. Cette contraction du pouvoir d'achat s'étend au-delà du secteur alimentaire et affecte directement la fréquentation des zones commerciales.",
+      "impact": "Prévoir une contraction potentielle des mètres carrés commerciaux demandés en PACA et ajuster les stratégies de valorisation des petits locaux.",
+      "date": "18/12/2026",
+      "url": "https://www.laprovence.com/article/economie/269910294068514/pouvoir-d-achat-ces-aliments-auxquels-les-francais-ont-renonce-cette-annee-pour-preserver-leur-budget",
       "source": "La Provence",
       "tags": [
         {
-          "label": "PACA",
-          "cls": "tp"
-        },
-        {
           "label": "Marché",
           "cls": "tm"
+        },
+        {
+          "label": "PACA",
+          "cls": "tp"
         }
       ]
     },
     {
       "id": "f3",
-      "title": "Semaine chimie Istres mobilise secteur industriel stratégique",
-      "body": "La Semaine de la chimie 2026 réunie à Istres met en avant l'urgence de recruter et former dans la filière chimique portée par la décarbonation. Ce secteur industriel stratégique génère une demande structurelle de locaux et espaces d'activité de qualité.",
-      "impact": "Renforcement de la demande de locaux d'activité neufs normes décarbonation dans l'axe Étuve-Istres pour le secteur chimique-pharma PACA.",
-      "date": "17/12/2026",
-      "url": "https://www.laprovence.com/article/economie/1374763273377914/tout-un-ecosysteme-se-mobilise-pour-seduire-et-former-la-releve-dans-l-industrie-chimique-en-provence",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "PACA",
-          "cls": "tp"
-        },
-        {
-          "label": "Réglementation",
-          "cls": "tr"
-        }
-      ]
-    },
-    {
-      "id": "f4",
-      "title": "Commerce de détail : GiFi reprise par E.Leclerc en PACA",
-      "body": "Deux magasins GiFi en redressement judiciaire pourraient être repris par adhérents E.Leclerc en région PACA sur 25 points de vente en France. Cette restructuration du commerce de détail illustre l'accélération des consolidations dans le retail généraliste territorial.",
-      "impact": "Vigilance transaction commerces PACA : reprise de surfaces par grand groupe E.Leclerc peut redéfinir dynamique immobilière commerciale locale.",
-      "date": "16/12/2026",
-      "url": "https://www.laprovence.com/article/economie/1227982101551114/rachat-de-gifi-la-liste-des-magasins-qui-pourraient-devenir-des-e-leclerc-deux-enseignes-concernees-en-paca",
+      "title": "Trophées économie Aix-en-Provence : dynamique PME locale",
+      "body": "Six entreprises régionales honorées dont Neptech, Agrosemens et BUP témoignent de la vitalité entrepreneuriale en PACA. Cette reconnaissance du tissu économique local confirme la présence de PME-PMI actives en besoin d'espaces d'activité.",
+      "impact": "Référencer ces lauréats comme prospects potentiels pour l'optimisation de leurs surfaces bureaux/activité dans le secteur d'Aix-en-Provence.",
+      "date": "18/12/2026",
+      "url": "https://www.laprovence.com/article/economie/17542782856487/trophees-de-l-economie-a-aix-en-provence-six-entreprises-honorees-pour-la-1re-edition-dans-la-cite-du-roi-rene",
       "source": "La Provence",
       "tags": [
         {
@@ -78,12 +59,31 @@
       ]
     },
     {
+      "id": "f4",
+      "title": "Régulation démarchage commercial : impact compliance B2B",
+      "body": "L'obligation de consentement préalable depuis août 2026 crée une nouvelle app Tissona pour les entreprises prouvant l'accord de prospects. Cette évolution réglementaire impacte les stratégies de prospection commerciale et de conformité.",
+      "impact": "Vérifier la conformité des pratiques commerciales de Stenen face à cette nouvelle régulation sur le consentement préalable des prospections.",
+      "date": "18/12/2026",
+      "url": "https://www.laprovence.com/article/economie/27241691781841/demarchage-telephonique-abusif-l-appli-d-un-marseillais-qui-bloque-les-publicites-et-garde-la-preuve-de-votre-accord",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "Régulation",
+          "cls": "tr"
+        },
+        {
+          "label": "PACA",
+          "cls": "tp"
+        }
+      ]
+    },
+    {
       "id": "f5",
-      "title": "Artisans-commerçants Villelaure renforcent écosystème local",
-      "body": "Le Groupement des commerçants, artisans et professions libérales de Villelaure entend renforcer les liens entre acteurs économiques via agenda 2027. Cette initiative de regroupement local favorise la cohésion territoriale et les opportunités d'immobilier de proximité.",
-      "impact": "Renforcement de la demande locale de petits bureaux et locaux d'activité pour regroupements de professionnels en villages PACA.",
+      "title": "Redynamisation événementielle : nouvelle stratégie immobilière",
+      "body": "Sisteron annule sa foire-expo 2027 pour réfléchir à une nouvelle formule d'événement en centre-ville. Cette restructuration montre la tendance à repenser l'usage des espaces publics et commerciaux traditionnels.",
+      "impact": "Opportunité d'identifier des locaux événementiels/commerciaux à redynamiser en centre-ville via des formats innovants.",
       "date": "17/12/2026",
-      "url": "https://www.laprovence.com/article/economie/1256985480655414/villelaure-les-commercants-locaux-cultivent-l-esprit-de-village-avec-leur-agenda-2027",
+      "url": "https://www.laprovence.com/article/politique/80930006322823/annulation-de-la-foire-expo-de-sisteron-la-mairie-veut-se-laisser-le-temps-de-reflechir-a-une-nouvelle-formule",
       "source": "La Provence",
       "tags": [
         {
@@ -100,47 +100,47 @@
   "macro": [
     {
       "id": "m1",
-      "title": "Budget État 2027 adopté : stabilité pour investissement public",
-      "body": "L'Assemblée nationale a adopté le budget de l'État 2027 après rejet des motions de censure, confirmant l'orientation budgétaire nationale. Cette adoption crée un cadre de visibilité pour les collectivités locales PACA et leurs investissements immobiliers.",
-      "impact": "Visibilité accrue pour programmes d'investissement public immobilier en région ; continuité attendue des financements territoriaux.",
-      "date": "16/12/2026",
-      "url": "https://www.laprovence.com/article/politique/37611123281082/le-budget-2027-de-l-etat-adopte-en-nouvelle-lecture-a-l-assemblee-nationale-apres-le-rejet-de-deux-motions-de-censure",
-      "source": "La Provence",
+      "title": "Taux OAT 10Y stable à 3.70% : refinancement maîtrisé",
+      "body": "Les obligations françaises se maintiennent à 3.70% reflétant une relative stabilité macroéconomique. L'Euribor3M demeure à 2.15% supportant une conjoncture de financement modérée pour les PME.",
+      "impact": "Maintenir une vigilance sur les conditions de financement immobilier pour les acquisitions/développements en PACA.",
+      "date": "18/12/2026",
+      "url": "https://www.laprovence.com/article/economie/",
+      "source": "Données marché",
       "tags": [
         {
-          "label": "Conjoncture",
-          "cls": "tm"
+          "label": "Taux",
+          "cls": "tt"
         }
       ]
     },
     {
       "id": "m2",
-      "title": "AMF sanctionne LCL : manquements graves gestion sous mandat",
-      "body": "La Commission des sanctions de l'AMF inflige 7 millions d'euros d'amende à LCL pour manquements graves en gestion sous mandat générant surcoûts de plusieurs millions pour clients 2021-2025. Cette sanction renforce la vigilance réglementaire sur les acteurs de financement et investissement immobilier.",
-      "impact": "Durcissement du contrôle réglementaire sur financement immobilier ; conseil CRE doit valider conformité partenaires financiers et SCPI sur structuration transactions.",
-      "date": "17/12/2026",
-      "url": "https://www.laprovence.com/article/economie/4471952613673/7-millions-deuros-damende-pour-lcl-lamf-denonce-des-surcouts-de-plusieurs-millions-pour-les-clients",
+      "title": "France : conjoncture mitigée, contraction consommation",
+      "body": "L'inflation modérée à 1.7% ne suffit pas à compenser la perte de pouvoir d'achat français (64% de renonciation consommateurs). La France traverse une période de faible dynamique économique pénalisant retail et services.",
+      "impact": "Anticiper une contraction de la demande immobilière commerciale/activité en PACA et affiner la valorisation des petites surfaces.",
+      "date": "18/12/2026",
+      "url": "https://www.laprovence.com/article/economie/269910294068514/pouvoir-d-achat-ces-aliments-auxquels-les-francais-ont-renonce-cette-annee-pour-preserver-leur-budget",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Réglementation",
-          "cls": "tr"
-        },
-        {
-          "label": "Investissement",
-          "cls": "ti2"
+          "label": "Conjoncture",
+          "cls": "tg"
         }
       ]
     },
     {
       "id": "m3",
-      "title": "Taux OAT 3.70% : financement long terme stable décembre 2026",
-      "body": "Les OAT 10Y se maintiennent à 3.70% avec Euribor 3M à 2.15%, reflétant stabilité monétaire BCE à 2.15%. Contexte de taux toujours élévés mais stabilisés favorise refinancement et portage immobilier long terme pour SCPI et fonds spécialisés.",
-      "impact": "Coût du financement immobilier demeure structurellement élevé ; avantage relatif au portage long terme vs court terme pour transactions CRE PACA.",
-      "date": "17/12/2026",
-      "url": "https://www.laprovence.com/article/economie/4471952613673/7-millions-deuros-damende-pour-lcl-lamf-denonce-des-surcouts-de-plusieurs-millions-pour-les-clients",
-      "source": "Données marché",
+      "title": "BCE 2.15% : politique monétaire restrictive maintenue",
+      "body": "La Banque centrale européenne maintient son taux directeur à 2.15% dans un contexte d'inflation contrôlée à 1.7% en France. Cette stabilité monétaire prolonge un environnement de financement coûteux pour l'investissement immobilier.",
+      "impact": "Le coût du capital reste élevé pour les acquisitions CRE ; favoriser les stratégies de leasing/location longue durée plutôt que l'achat.",
+      "date": "18/12/2026",
+      "url": "https://www.laprovence.com/article/economie/",
+      "source": "Données marché BCE",
       "tags": [
+        {
+          "label": "Géopolitique",
+          "cls": "tg"
+        },
         {
           "label": "Taux",
           "cls": "tt"

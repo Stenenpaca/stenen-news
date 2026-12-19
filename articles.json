@@ -1,74 +1,55 @@
 {
-  "generated_at": "18/12/2026",
+  "generated_at": "19/12/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "Commerce en centre-ville PACA : appel à relocalisation",
-      "body": "Le maire de Marseille Benoît Payan lance un appel aux consommateurs pour soutenir les commerces locaux face à la concurrence du e-commerce. Cette initiative reflète la détresse des commerçants du centre-ville et la nécessité de revitaliser les zones commerciales traditionnelles.",
-      "impact": "Opportunité pour Stenen d'identifier des espaces commerciaux vacants en centre-ville à reprendre/louer face à cette volonté politique de redynamisation.",
-      "date": "18/12/2026",
-      "url": "https://www.laprovence.com/article/politique/2680680177296114/n-allez-pas-sur-amazon-descendez-en-ville-consommez-benoit-payan-invite-les-marseillais-a-acheter-local",
+      "title": "Amazon accélère sur la livraison de produits frais en région",
+      "body": "Amazon lance un service de livraison de produits frais, segment en forte croissance où les produits du quotidien représentent déjà un tiers des commandes sur Amazon.fr. Cette expansion e-commerce impacte directement la demande de locaux commerciaux et logistiques en PACA.",
+      "impact": "Renforcement de la pression concurrentielle sur le commerce de proximité marseillais et provençal ; accélération de la demande de petits locaux logistiques et zones de stockage derniers kilomètres.",
+      "date": "19/12/2026",
+      "url": "https://www.laprovence.com/article/economie/42914419021297/amazon-lance-la-livraison-de-produits-frais-faire-vos-courses-en-ligne-c-est-bientot-possible",
       "source": "La Provence",
       "tags": [
         {
-          "label": "PACA",
-          "cls": "tp"
-        },
-        {
           "label": "Commerce",
           "cls": "tm"
+        },
+        {
+          "label": "PACA",
+          "cls": "tp"
         }
       ]
     },
     {
       "id": "f2",
-      "title": "Pouvoir d'achat : impact sur consommation commerciale",
-      "body": "64% des Français ont renoncé à au moins un produit alimentaire en 12 mois selon Ifop. Cette contraction du pouvoir d'achat s'étend au-delà du secteur alimentaire et affecte directement la fréquentation des zones commerciales.",
-      "impact": "Prévoir une contraction potentielle des mètres carrés commerciaux demandés en PACA et ajuster les stratégies de valorisation des petits locaux.",
-      "date": "18/12/2026",
-      "url": "https://www.laprovence.com/article/economie/269910294068514/pouvoir-d-achat-ces-aliments-auxquels-les-francais-ont-renonce-cette-annee-pour-preserver-leur-budget",
+      "title": "Ensol sécurise 3M€ de chantiers photovoltaïques face à la hausse énergétique",
+      "body": "La startup française Ensol enregistre un bond de demande porté par la hausse des coûts de l'énergie, avec 3 millions d'euros de chantiers photovoltaïques sécurisés et une batterie accessible dès 35€/mois. Cette dynamique crée une opportunité pour les locataires de bureaux et locaux d'activité cherchant à réduire leurs charges énergétiques.",
+      "impact": "Les propriétaires et gestionnaires de locaux tertiaires en PACA doivent anticiper les demandes de conformité énergétique et de solution solaire ; potentiel de valorisation immobilière via l'équipement photovoltaïque.",
+      "date": "19/12/2026",
+      "url": "https://www.laprovence.com/article/economie/3638904755399314/face-a-la-hausse-des-prix-de-l-energie-ensol-mise-sur-l-abonnement",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Marché",
-          "cls": "tm"
+          "label": "Énergie",
+          "cls": "tg"
         },
         {
-          "label": "PACA",
-          "cls": "tp"
+          "label": "Réglementation",
+          "cls": "tr"
         }
       ]
     },
     {
       "id": "f3",
-      "title": "Trophées économie Aix-en-Provence : dynamique PME locale",
-      "body": "Six entreprises régionales honorées dont Neptech, Agrosemens et BUP témoignent de la vitalité entrepreneuriale en PACA. Cette reconnaissance du tissu économique local confirme la présence de PME-PMI actives en besoin d'espaces d'activité.",
-      "impact": "Référencer ces lauréats comme prospects potentiels pour l'optimisation de leurs surfaces bureaux/activité dans le secteur d'Aix-en-Provence.",
+      "title": "Budgets 2027 adoptés : impact sur les investissements tertiaires régionaux",
+      "body": "L'Assemblée nationale a entériné le 18 décembre 2026 les budgets de l'État et de la Sécurité sociale pour 2027, associant investissements, baisses de dépenses et recettes fiscales. Cette stabilité budgétaire offre un cadre prévisible pour les décisions d'investissement immobilier des entreprises en région PACA.",
+      "impact": "Cadre politique stabilisé pour 2027 favorisant les projets de relocalisations et expansions tertiaires ; les entreprises peuvent programmer leurs achats/locations de bureaux et locaux d'activité sans crainte de bouleversement fiscal immédiat.",
       "date": "18/12/2026",
-      "url": "https://www.laprovence.com/article/economie/17542782856487/trophees-de-l-economie-a-aix-en-provence-six-entreprises-honorees-pour-la-1re-edition-dans-la-cite-du-roi-rene",
+      "url": "https://www.laprovence.com/article/politique/11504548131444/budgets-de-letat-et-de-la-securite-sociale-pour-2027-tout-savoir-sur-les-grandes-mesures-des-textes-adoptes",
       "source": "La Provence",
       "tags": [
         {
-          "label": "PACA",
-          "cls": "tp"
-        },
-        {
-          "label": "Marché",
-          "cls": "tm"
-        }
-      ]
-    },
-    {
-      "id": "f4",
-      "title": "Régulation démarchage commercial : impact compliance B2B",
-      "body": "L'obligation de consentement préalable depuis août 2026 crée une nouvelle app Tissona pour les entreprises prouvant l'accord de prospects. Cette évolution réglementaire impacte les stratégies de prospection commerciale et de conformité.",
-      "impact": "Vérifier la conformité des pratiques commerciales de Stenen face à cette nouvelle régulation sur le consentement préalable des prospections.",
-      "date": "18/12/2026",
-      "url": "https://www.laprovence.com/article/economie/27241691781841/demarchage-telephonique-abusif-l-appli-d-un-marseillais-qui-bloque-les-publicites-et-garde-la-preuve-de-votre-accord",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "Régulation",
+          "label": "Réglementation",
           "cls": "tr"
         },
         {
@@ -78,21 +59,40 @@
       ]
     },
     {
-      "id": "f5",
-      "title": "Redynamisation événementielle : nouvelle stratégie immobilière",
-      "body": "Sisteron annule sa foire-expo 2027 pour réfléchir à une nouvelle formule d'événement en centre-ville. Cette restructuration montre la tendance à repenser l'usage des espaces publics et commerciaux traditionnels.",
-      "impact": "Opportunité d'identifier des locaux événementiels/commerciaux à redynamiser en centre-ville via des formats innovants.",
-      "date": "17/12/2026",
-      "url": "https://www.laprovence.com/article/politique/80930006322823/annulation-de-la-foire-expo-de-sisteron-la-mairie-veut-se-laisser-le-temps-de-reflechir-a-une-nouvelle-formule",
+      "id": "f4",
+      "title": "Commerciants marseillais mobilisés pour sauver les ventes de Noël 2026",
+      "body": "Les acteurs du centre-ville de Marseille intensifient leurs efforts avec piétonnisation renforcée, dispositif policier et animations pour attirer les clients malgré une journée noire annoncée le 19 décembre. Cette dynamique illustre la résilience du commerce de centre-ville provençal face aux turbulences.",
+      "impact": "Les propriétaires de locaux commerciaux marseillais doivent anticiper une évolution des modèles de viabilité commerciale ; adaptation immobilière requise vers les espaces multifonctionnels et événementiels.",
+      "date": "18/12/2026",
+      "url": "https://www.laprovence.com/article/economie/51939379064664/mobilisation-du-19-decembre-a-marseille-les-commercants-marseillais-esperent-encore-sauver-noel",
       "source": "La Provence",
       "tags": [
         {
-          "label": "PACA",
-          "cls": "tp"
+          "label": "Commerce",
+          "cls": "tm"
         },
         {
-          "label": "Marché",
-          "cls": "tm"
+          "label": "PACA",
+          "cls": "tp"
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "title": "Accès à la propriété 2027 : déductibilité partielle des intérêts d'emprunt",
+      "body": "Le candidat LR à la présidentielle 2027 propose de rendre en partie déductibles les intérêts d'emprunt immobilier dès le premier enfant pour faciliter l'accès à la propriété. Cette mesure impacterait les stratégies de financement des TPE/PME acquérant leurs locaux d'activité ou sièges sociaux.",
+      "impact": "Une éventuelle déductibilité des intérêts dès 2027 pourrait rendre les acquisitions immobilières plus attractives pour les entreprises PACA ; suivi des évolutions fiscales nécessaire pour les conseils d'investissement et structuration d'achats.",
+      "date": "18/12/2026",
+      "url": "https://www.laprovence.com/article/elections/16221333950319/presidentielle-2027-deduire-le-cout-des-taux-d-interet-comment-retailleau-veut-booster-l-acces-a-la-propriete",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "Taux",
+          "cls": "tt"
+        },
+        {
+          "label": "Investissement",
+          "cls": "ti2"
         }
       ]
     }
@@ -100,50 +100,54 @@
   "macro": [
     {
       "id": "m1",
-      "title": "Taux OAT 10Y stable à 3.70% : refinancement maîtrisé",
-      "body": "Les obligations françaises se maintiennent à 3.70% reflétant une relative stabilité macroéconomique. L'Euribor3M demeure à 2.15% supportant une conjoncture de financement modérée pour les PME.",
-      "impact": "Maintenir une vigilance sur les conditions de financement immobilier pour les acquisitions/développements en PACA.",
-      "date": "18/12/2026",
-      "url": "https://www.laprovence.com/article/economie/",
-      "source": "Données marché",
-      "tags": [
-        {
-          "label": "Taux",
-          "cls": "tt"
-        }
-      ]
-    },
-    {
-      "id": "m2",
-      "title": "France : conjoncture mitigée, contraction consommation",
-      "body": "L'inflation modérée à 1.7% ne suffit pas à compenser la perte de pouvoir d'achat français (64% de renonciation consommateurs). La France traverse une période de faible dynamique économique pénalisant retail et services.",
-      "impact": "Anticiper une contraction de la demande immobilière commerciale/activité en PACA et affiner la valorisation des petites surfaces.",
-      "date": "18/12/2026",
-      "url": "https://www.laprovence.com/article/economie/269910294068514/pouvoir-d-achat-ces-aliments-auxquels-les-francais-ont-renonce-cette-annee-pour-preserver-leur-budget",
+      "title": "Hausse des coûts énergétiques et tensions géopolitiques stimulent la transition",
+      "body": "Les tensions géopolitiques prolongent la hausse des prix de l'énergie, portant les startups de transition énergétique comme Ensol vers une croissance accélérée. Le Brent reste orienté à 96 USD/baril, reflétant ces tensions persistantes.",
+      "impact": "Les risques énergétiques restent élevés en 2027 ; les entreprises PACA doivent intégrer la résilience énergétique dans leurs stratégies immobilières.",
+      "date": "19/12/2026",
+      "url": "https://www.laprovence.com/article/economie/3638904755399314/face-a-la-hausse-des-prix-de-l-energie-ensol-mise-sur-l-abonnement",
       "source": "La Provence",
-      "tags": [
-        {
-          "label": "Conjoncture",
-          "cls": "tg"
-        }
-      ]
-    },
-    {
-      "id": "m3",
-      "title": "BCE 2.15% : politique monétaire restrictive maintenue",
-      "body": "La Banque centrale européenne maintient son taux directeur à 2.15% dans un contexte d'inflation contrôlée à 1.7% en France. Cette stabilité monétaire prolonge un environnement de financement coûteux pour l'investissement immobilier.",
-      "impact": "Le coût du capital reste élevé pour les acquisitions CRE ; favoriser les stratégies de leasing/location longue durée plutôt que l'achat.",
-      "date": "18/12/2026",
-      "url": "https://www.laprovence.com/article/economie/",
-      "source": "Données marché BCE",
       "tags": [
         {
           "label": "Géopolitique",
           "cls": "tg"
         },
         {
+          "label": "Énergie",
+          "cls": "tg"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Stabilité budgétaire France 2027 : investissements et recettes fiscales renforcées",
+      "body": "Le budget 2027 de l'État et de la Sécurité sociale a été définitivement adopté le 18 décembre 2026, combinant investissements accrus, baisses de dépenses sélectives et recettes fiscales plus fortes que prévu. Cette architecture budgétaire fournit un cadre macroéconomique plus stable pour l'année 2027.",
+      "impact": "Visibilité renforcée sur la fiscalité et les investissements publics en 2027 ; réduction de l'incertitude pour les décisions d'investissement immobilier stratégiques.",
+      "date": "18/12/2026",
+      "url": "https://www.laprovence.com/article/politique/11504548131444/budgets-de-letat-et-de-la-securite-sociale-pour-2027-tout-savoir-sur-les-grandes-mesures-des-textes-adoptes",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "Conjoncture France",
+          "cls": "tg"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "title": "Taux et inflation : maintien de la stabilité avec OAT 3.70% et Euribor 2.15%",
+      "body": "Au 19 décembre 2026, les taux longs français (OAT) se maintiennent à 3.70% et l'Euribor 3M à 2.15%, reflétant une stabilité relative. L'inflation française modérée à 1.7% et la BCE à 2.15% offrent un environnement de taux toujours soutenu mais prévisible.",
+      "impact": "Les conditions de financement restent soutenues pour les acquisitions immobilières tertiaires ; les taux OAT à 3.70% justifient une accélération des décisions d'achat avant toute remontée supplémentaire.",
+      "date": "19/12/2026",
+      "url": "https://www.laprovence.com/article/economie/3638904755399314/face-a-la-hausse-des-prix-de-l-energie-ensol-mise-sur-l-abonnement",
+      "source": "La Provence - Données marché",
+      "tags": [
+        {
           "label": "Taux",
           "cls": "tt"
+        },
+        {
+          "label": "Inflation",
+          "cls": "tg"
         }
       ]
     }

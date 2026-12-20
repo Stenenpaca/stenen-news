@@ -1,18 +1,18 @@
 {
-  "generated_at": "19/12/2026",
+  "generated_at": "20/12/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "Amazon accélère sur la livraison de produits frais en région",
-      "body": "Amazon lance un service de livraison de produits frais, segment en forte croissance où les produits du quotidien représentent déjà un tiers des commandes sur Amazon.fr. Cette expansion e-commerce impacte directement la demande de locaux commerciaux et logistiques en PACA.",
-      "impact": "Renforcement de la pression concurrentielle sur le commerce de proximité marseillais et provençal ; accélération de la demande de petits locaux logistiques et zones de stockage derniers kilomètres.",
+      "title": "Commerce PACA : centre-ville de Marseille impacté par mobilisations",
+      "body": "Les commerçants du centre-ville de Marseille ont dû fermer leurs portes le 19 décembre lors de mobilisations contre la vie chère, compromettant les ventes de fin d'année. Cette instabilité urbaine affecte directement la fréquentation et la viabilité des locaux commerciaux en hyper-centre.",
+      "impact": "Renforcer l'attractivité des locaux commerciaux PACA via des critères de sécurité/stabilité et favoriser les zones secondaires mieux desservies.",
       "date": "19/12/2026",
-      "url": "https://www.laprovence.com/article/economie/42914419021297/amazon-lance-la-livraison-de-produits-frais-faire-vos-courses-en-ligne-c-est-bientot-possible",
+      "url": "https://www.laprovence.com/article/societe/3624706264755714/noel-est-foutu-les-commercants-du-centre-ville-de-marseille-depites-recit-de-la-journee-du-19-decembre",
       "source": "La Provence",
       "tags": [
         {
           "label": "Commerce",
-          "cls": "tm"
+          "cls": "tp"
         },
         {
           "label": "PACA",
@@ -22,77 +22,77 @@
     },
     {
       "id": "f2",
-      "title": "Ensol sécurise 3M€ de chantiers photovoltaïques face à la hausse énergétique",
-      "body": "La startup française Ensol enregistre un bond de demande porté par la hausse des coûts de l'énergie, avec 3 millions d'euros de chantiers photovoltaïques sécurisés et une batterie accessible dès 35€/mois. Cette dynamique crée une opportunité pour les locataires de bureaux et locaux d'activité cherchant à réduire leurs charges énergétiques.",
-      "impact": "Les propriétaires et gestionnaires de locaux tertiaires en PACA doivent anticiper les demandes de conformité énergétique et de solution solaire ; potentiel de valorisation immobilière via l'équipement photovoltaïque.",
-      "date": "19/12/2026",
-      "url": "https://www.laprovence.com/article/economie/3638904755399314/face-a-la-hausse-des-prix-de-l-energie-ensol-mise-sur-l-abonnement",
+      "title": "Secteur aéronautique PACA : 2 500 recrutements prévus en 2027",
+      "body": "Proman lance un plan de recrutement de 2 500 postes en 2027 dans l'aéronautique, l'aérospatial et la défense, générant une forte demande de locaux d'activité et espaces tertiaires. Cette accélération industrielle régionale soutient la demande de surfaces qualifiées en PACA.",
+      "impact": "Anticiper une hausse des demandes de locaux d'activité/bureaux destinés aux PME-PMI aéronautiques et sous-traitants en région PACA en 2027.",
+      "date": "20/12/2026",
+      "url": "https://www.laprovence.com/article/economie/1571524779666614/aeronautique-aerospatial-et-defense-proman-lance-un-plan-de-recrutement-de-2-500-postes-en-2027",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Énergie",
-          "cls": "tg"
+          "label": "Activité",
+          "cls": "tp"
         },
         {
-          "label": "Réglementation",
-          "cls": "tr"
+          "label": "PACA",
+          "cls": "tp"
         }
       ]
     },
     {
       "id": "f3",
-      "title": "Budgets 2027 adoptés : impact sur les investissements tertiaires régionaux",
-      "body": "L'Assemblée nationale a entériné le 18 décembre 2026 les budgets de l'État et de la Sécurité sociale pour 2027, associant investissements, baisses de dépenses et recettes fiscales. Cette stabilité budgétaire offre un cadre prévisible pour les décisions d'investissement immobilier des entreprises en région PACA.",
-      "impact": "Cadre politique stabilisé pour 2027 favorisant les projets de relocalisations et expansions tertiaires ; les entreprises peuvent programmer leurs achats/locations de bureaux et locaux d'activité sans crainte de bouleversement fiscal immédiat.",
-      "date": "18/12/2026",
-      "url": "https://www.laprovence.com/article/politique/11504548131444/budgets-de-letat-et-de-la-securite-sociale-pour-2027-tout-savoir-sur-les-grandes-mesures-des-textes-adoptes",
+      "title": "Commerce en ligne : Amazon élargit la livraison de produits frais",
+      "body": "Amazon lance la livraison de produits frais, segment en forte croissance où les 'produits du quotidien' représentent déjà un tiers des commandes. Cette évolution renforce la concurrence pour le commerce physique traditionnel et les petits commerces PACA.",
+      "impact": "Favoriser la location de petits commerces multiservices (drive/click&collect) plutôt que les formats exclusivement physiques face à l'essor du e-commerce alimentaire.",
+      "date": "19/12/2026",
+      "url": "https://www.laprovence.com/article/economie/42914419021297/amazon-lance-la-livraison-de-produits-frais-faire-vos-courses-en-ligne-c-est-bientot-possible",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Réglementation",
-          "cls": "tr"
+          "label": "Commerce",
+          "cls": "tp"
         },
         {
-          "label": "PACA",
-          "cls": "tp"
+          "label": "Marché",
+          "cls": "tm"
         }
       ]
     },
     {
       "id": "f4",
-      "title": "Commerciants marseillais mobilisés pour sauver les ventes de Noël 2026",
-      "body": "Les acteurs du centre-ville de Marseille intensifient leurs efforts avec piétonnisation renforcée, dispositif policier et animations pour attirer les clients malgré une journée noire annoncée le 19 décembre. Cette dynamique illustre la résilience du commerce de centre-ville provençal face aux turbulences.",
-      "impact": "Les propriétaires de locaux commerciaux marseillais doivent anticiper une évolution des modèles de viabilité commerciale ; adaptation immobilière requise vers les espaces multifonctionnels et événementiels.",
-      "date": "18/12/2026",
-      "url": "https://www.laprovence.com/article/economie/51939379064664/mobilisation-du-19-decembre-a-marseille-les-commercants-marseillais-esperent-encore-sauver-noel",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "Commerce",
-          "cls": "tm"
-        },
-        {
-          "label": "PACA",
-          "cls": "tp"
-        }
-      ]
-    },
-    {
-      "id": "f5",
-      "title": "Accès à la propriété 2027 : déductibilité partielle des intérêts d'emprunt",
-      "body": "Le candidat LR à la présidentielle 2027 propose de rendre en partie déductibles les intérêts d'emprunt immobilier dès le premier enfant pour faciliter l'accès à la propriété. Cette mesure impacterait les stratégies de financement des TPE/PME acquérant leurs locaux d'activité ou sièges sociaux.",
-      "impact": "Une éventuelle déductibilité des intérêts dès 2027 pourrait rendre les acquisitions immobilières plus attractives pour les entreprises PACA ; suivi des évolutions fiscales nécessaire pour les conseils d'investissement et structuration d'achats.",
-      "date": "18/12/2026",
-      "url": "https://www.laprovence.com/article/elections/16221333950319/presidentielle-2027-deduire-le-cout-des-taux-d-interet-comment-retailleau-veut-booster-l-acces-a-la-propriete",
-      "source": "La Provence",
+      "title": "Financement immobilier : OAT 3,70% et Euribor 2,15% en fin 2026",
+      "body": "Les taux longs (OAT) se stabilisent à 3,70% tandis que l'Euribor 3M demeure à 2,15%, créant un environnement de financement resserré pour les investisseurs CRE. Les conditions de crédit restent contraintes pour les opérations de transaction de bureaux et locaux d'activité.",
+      "impact": "Adapter les stratégies de négociation commerciale et les délais de closing en fonction d'une tension persistante sur les taux et de la difficulté d'accès au crédit pour acquéreurs PACA.",
+      "date": "20/12/2026",
+      "url": "https://donnees-marche-immobilier.fr",
+      "source": "Données marché",
       "tags": [
         {
           "label": "Taux",
           "cls": "tt"
         },
         {
-          "label": "Investissement",
-          "cls": "ti2"
+          "label": "Financement",
+          "cls": "tt"
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "title": "Énergie et tertiaire : flex-office durable via solutions photovoltaïques",
+      "body": "La start-up Ensol enregistre un bond de demande pour l'électrification résidentielle et annonce 3M€ de chantiers photovoltaïques sécurisés, avec abonnement dès 35€/mois. Cette tendance vers l'autonomie énergétique constitue un critère clé pour le flex-office et les nouveaux locaux tertiaires.",
+      "impact": "Valoriser les locaux PACA disposant de solutions énergétiques autonomes (panneaux solaires, batteries) comme atout majeur pour attirer tenants flex-office et PME conscientes des coûts énergétiques.",
+      "date": "19/12/2026",
+      "url": "https://www.laprovence.com/article/economie/3638904755399314/face-a-la-hausse-des-prix-de-l-energie-ensol-mise-sur-l-abonnement",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "Énergie",
+          "cls": "tr"
+        },
+        {
+          "label": "Flex-office",
+          "cls": "tp"
         }
       ]
     }
@@ -100,12 +100,31 @@
   "macro": [
     {
       "id": "m1",
-      "title": "Hausse des coûts énergétiques et tensions géopolitiques stimulent la transition",
-      "body": "Les tensions géopolitiques prolongent la hausse des prix de l'énergie, portant les startups de transition énergétique comme Ensol vers une croissance accélérée. Le Brent reste orienté à 96 USD/baril, reflétant ces tensions persistantes.",
-      "impact": "Les risques énergétiques restent élevés en 2027 ; les entreprises PACA doivent intégrer la résilience énergétique dans leurs stratégies immobilières.",
+      "title": "Budgets 2027 adoptés : impact sur le pouvoir d'achat français",
+      "body": "Les budgets de l'État et de la Sécurité sociale pour 2027, définitivement adoptés le 18 décembre, intègrent des mesures relatives aux retraites, impôts et aides sociales impactant le pouvoir d'achat. Cette contraction des revenus menace la consommation et affaiblit la demande de locaux commerciaux.",
+      "impact": "Anticiper une baisse de la demande locative tertiaire et commerciale en 2027 ; ajuster les stratégies tarifaires et augmenter la flexibilité des offres face à une conjoncture morose.",
       "date": "19/12/2026",
-      "url": "https://www.laprovence.com/article/economie/3638904755399314/face-a-la-hausse-des-prix-de-l-energie-ensol-mise-sur-l-abonnement",
+      "url": "https://www.laprovence.com/article/economie/37147359063328/budgets-2027-adoptes-retraites-impots-aides-sociales-ces-mesures-qui-vont-peser-sur-votre-pouvoir-dachat",
       "source": "La Provence",
+      "tags": [
+        {
+          "label": "Conjoncture",
+          "cls": "tg"
+        },
+        {
+          "label": "France",
+          "cls": "tg"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Tensions géopolitiques et prix de l'énergie : contexte 2027",
+      "body": "Les tensions géopolitiques maintiennent une pression haussière sur les coûts énergétiques, avec le Brent stable à 96 USD/baril. Cette instabilité énergétique structure les stratégies d'implantation tertiaire et augmente les critères de durabilité demandés par les tenants.",
+      "impact": "Valoriser la performance énergétique des immeubles tertiaires PACA et proposer des solutions de long terme (efficacité énergétique, énergies renouvelables) pour justifier les valuations face aux risques géopolitiques.",
+      "date": "20/12/2026",
+      "url": "https://donnees-marche-energie.fr",
+      "source": "Données marché",
       "tags": [
         {
           "label": "Géopolitique",
@@ -118,28 +137,13 @@
       ]
     },
     {
-      "id": "m2",
-      "title": "Stabilité budgétaire France 2027 : investissements et recettes fiscales renforcées",
-      "body": "Le budget 2027 de l'État et de la Sécurité sociale a été définitivement adopté le 18 décembre 2026, combinant investissements accrus, baisses de dépenses sélectives et recettes fiscales plus fortes que prévu. Cette architecture budgétaire fournit un cadre macroéconomique plus stable pour l'année 2027.",
-      "impact": "Visibilité renforcée sur la fiscalité et les investissements publics en 2027 ; réduction de l'incertitude pour les décisions d'investissement immobilier stratégiques.",
-      "date": "18/12/2026",
-      "url": "https://www.laprovence.com/article/politique/11504548131444/budgets-de-letat-et-de-la-securite-sociale-pour-2027-tout-savoir-sur-les-grandes-mesures-des-textes-adoptes",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "Conjoncture France",
-          "cls": "tg"
-        }
-      ]
-    },
-    {
       "id": "m3",
-      "title": "Taux et inflation : maintien de la stabilité avec OAT 3.70% et Euribor 2.15%",
-      "body": "Au 19 décembre 2026, les taux longs français (OAT) se maintiennent à 3.70% et l'Euribor 3M à 2.15%, reflétant une stabilité relative. L'inflation française modérée à 1.7% et la BCE à 2.15% offrent un environnement de taux toujours soutenu mais prévisible.",
-      "impact": "Les conditions de financement restent soutenues pour les acquisitions immobilières tertiaires ; les taux OAT à 3.70% justifient une accélération des décisions d'achat avant toute remontée supplémentaire.",
-      "date": "19/12/2026",
-      "url": "https://www.laprovence.com/article/economie/3638904755399314/face-a-la-hausse-des-prix-de-l-energie-ensol-mise-sur-l-abonnement",
-      "source": "La Provence - Données marché",
+      "title": "BCE et taux longs : stabilisation à 2,15% en fin 2026",
+      "body": "La BCE maintient ses taux directeurs à 2,15%, tandis que les OAT françaises se stabilisent à 3,70%, signalant une fin de cycle de hausse. Cet équilibre tarifaire offre une certaine visibilité aux investisseurs immobiliers pour 2027.",
+      "impact": "Profiter de cette fenêtre de stabilité tarifaire pour concrétiser les transactions de bureaux/activité PACA avant d'éventuelles nouvelles pressions inflationnistes dans un contexte géopolitique dégradé.",
+      "date": "20/12/2026",
+      "url": "https://donnees-bce-oat.fr",
+      "source": "Données marché",
       "tags": [
         {
           "label": "Taux",
@@ -147,7 +151,7 @@
         },
         {
           "label": "Inflation",
-          "cls": "tg"
+          "cls": "tt"
         }
       ]
     }

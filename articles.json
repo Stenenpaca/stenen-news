@@ -1,55 +1,55 @@
 {
-  "generated_at": "20/12/2026",
+  "generated_at": "21/12/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "Commerce PACA : centre-ville de Marseille impacté par mobilisations",
-      "body": "Les commerçants du centre-ville de Marseille ont dû fermer leurs portes le 19 décembre lors de mobilisations contre la vie chère, compromettant les ventes de fin d'année. Cette instabilité urbaine affecte directement la fréquentation et la viabilité des locaux commerciaux en hyper-centre.",
-      "impact": "Renforcer l'attractivité des locaux commerciaux PACA via des critères de sécurité/stabilité et favoriser les zones secondaires mieux desservies.",
-      "date": "19/12/2026",
-      "url": "https://www.laprovence.com/article/societe/3624706264755714/noel-est-foutu-les-commercants-du-centre-ville-de-marseille-depites-recit-de-la-journee-du-19-decembre",
+      "title": "Commerce PACA : crise aigüe avant Noël, -40% CA samedi 19 décembre",
+      "body": "Les manifestations du 19 décembre ont provoqué une chute drastique de 40% du chiffre d'affaires des commerçants PACA par rapport à 2025, sur un samedi crucial avant Noël. Les fermetures d'après-midi ont durement impacté les derniers achats festifs dans les centres-villes régionaux.",
+      "impact": "Renégociation urgente des loyers commerciaux PACA : les propriétaires doivent anticiper les difficultés de paiement des locataires et adapter les conditions Q1 2027.",
+      "date": "20/12/2026",
+      "url": "https://www.laprovence.com/article/economie/2445880259824914/manifestations-du-19-decembre-les-commercants-ont-perdu-40-de-chiffre-daffaires-par-rapport-a-lan-dernier",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Commerce",
+          "label": "PACA",
           "cls": "tp"
         },
         {
-          "label": "PACA",
-          "cls": "tp"
+          "label": "Commerce",
+          "cls": "tm"
         }
       ]
     },
     {
       "id": "f2",
-      "title": "Secteur aéronautique PACA : 2 500 recrutements prévus en 2027",
-      "body": "Proman lance un plan de recrutement de 2 500 postes en 2027 dans l'aéronautique, l'aérospatial et la défense, générant une forte demande de locaux d'activité et espaces tertiaires. Cette accélération industrielle régionale soutient la demande de surfaces qualifiées en PACA.",
-      "impact": "Anticiper une hausse des demandes de locaux d'activité/bureaux destinés aux PME-PMI aéronautiques et sous-traitants en région PACA en 2027.",
-      "date": "20/12/2026",
-      "url": "https://www.laprovence.com/article/economie/1571524779666614/aeronautique-aerospatial-et-defense-proman-lance-un-plan-de-recrutement-de-2-500-postes-en-2027",
+      "title": "Marseille : commerçants indépendants face à pression « quitte ou double »",
+      "body": "Décembre 2026 concentre pour les petits commerces du cœur de Marseille (Cours Julien) un enjeu « quitte ou double » : survie de boutiques multigénérationnelles menacées par la baisse du pouvoir d'achat et la concurrence e-commerce. Les dernières 96 heures de décembre deviennent décisives pour limiter les dégâts annuels.",
+      "impact": "Opportunités de consolidation immobilière : identification des locaux commerciaux vacants ou en difficulté pour conversion flex-office/coworking à Marseille centre.",
+      "date": "21/12/2026",
+      "url": "https://www.laprovence.com/article/economie/4979858812384114/noel-2026-pour-ces-commercants-independants-a-marseille-les-fetes-de-fin-dannee-cest-quitte-ou-double",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Activité",
+          "label": "PACA",
           "cls": "tp"
         },
         {
-          "label": "PACA",
-          "cls": "tp"
+          "label": "Retail",
+          "cls": "tm"
         }
       ]
     },
     {
       "id": "f3",
-      "title": "Commerce en ligne : Amazon élargit la livraison de produits frais",
-      "body": "Amazon lance la livraison de produits frais, segment en forte croissance où les 'produits du quotidien' représentent déjà un tiers des commandes. Cette évolution renforce la concurrence pour le commerce physique traditionnel et les petits commerces PACA.",
-      "impact": "Favoriser la location de petits commerces multiservices (drive/click&collect) plutôt que les formats exclusivement physiques face à l'essor du e-commerce alimentaire.",
-      "date": "19/12/2026",
-      "url": "https://www.laprovence.com/article/economie/42914419021297/amazon-lance-la-livraison-de-produits-frais-faire-vos-courses-en-ligne-c-est-bientot-possible",
+      "title": "Marignane : appel au commerce local face à précarité économique",
+      "body": "Les commerçants de Marignane lancent une mobilisation locale pour préserver le commerce de centre-ville, confronté à l'érosion du pouvoir d'achat, à la concurrence numérique et aux mutations des habitudes de consommation. Cette tension expose les faiblesses structurelles des centralités commerciales PACA périurbaines.",
+      "impact": "Diagnostic immobilier urgent : évaluer la viabilité des locaux commerciaux Marignane et identifier les conversions possibles en espaces tertiaires/services aux entreprises.",
+      "date": "21/12/2026",
+      "url": "https://www.laprovence.com/article/economie/5429034153653114/les-commercants-de-marignane-appellent-a-consommer-dans-les-magasins-du-centre-ville-pour-noel",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Commerce",
+          "label": "PACA",
           "cls": "tp"
         },
         {
@@ -60,11 +60,70 @@
     },
     {
       "id": "f4",
-      "title": "Financement immobilier : OAT 3,70% et Euribor 2,15% en fin 2026",
-      "body": "Les taux longs (OAT) se stabilisent à 3,70% tandis que l'Euribor 3M demeure à 2,15%, créant un environnement de financement resserré pour les investisseurs CRE. Les conditions de crédit restent contraintes pour les opérations de transaction de bureaux et locaux d'activité.",
-      "impact": "Adapter les stratégies de négociation commerciale et les délais de closing en fonction d'une tension persistante sur les taux et de la difficulté d'accès au crédit pour acquéreurs PACA.",
+      "title": "Cyberattaque E.Leclerc : vulnérabilité des systèmes commerciaux PACA",
+      "body": "L'enseigne E.Leclerc a signalé le 18 décembre une cyberattaque majeure exposant données personnelles et cartes de fidélité de clients, révélant les risques croissants en matière de sécurité informatique pour le secteur retail régional. Cette brèche de sécurité impacte la confiance consommateurs et renforce la nécessité d'investissements en infrastructures sécurisées.",
+      "impact": "Préconiser aux locataires commerciaux/activité PACA des clauses de conformité cyber dans les baux et audit des systèmes de paiement/données aux standards élevés.",
       "date": "20/12/2026",
-      "url": "https://donnees-marche-immobilier.fr",
+      "url": "https://www.laprovence.com/article/economie/4093995666796814/cyberattaque-visant-e-leclerc-les-donnees-personnelles-et-les-cartes-de-fidelite-des-clients-exposees",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "Réglementation",
+          "cls": "tr"
+        },
+        {
+          "label": "Commerce",
+          "cls": "tm"
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "title": "Budgets 2027 : compression du pouvoir d'achat, impact sur consommation PACA",
+      "body": "L'adoption définitive des budgets État et Sécurité sociale le 18 décembre annonce des pressions substantielles sur le pouvoir d'achat français en 2027 (retraites, impôts, aides sociales). Cette contraction attendue pèsera directement sur les flux de fréquentation et les ventes des commerces et services PACA.",
+      "impact": "Anticiper dès janvier 2027 un renégociation à la baisse des loyers commerciaux PACA et revoir les stratégies locatives flex avec clauses d'ajustement conjoncturel.",
+      "date": "19/12/2026",
+      "url": "https://www.laprovence.com/article/economie/37147359063328/budgets-2027-adoptes-retraites-impots-aides-sociales-ces-mesures-qui-vont-peser-sur-votre-pouvoir-dachat",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "Conjoncture",
+          "cls": "tm"
+        },
+        {
+          "label": "PACA",
+          "cls": "tp"
+        }
+      ]
+    }
+  ],
+  "macro": [
+    {
+      "id": "m1",
+      "title": "Conjoncture France : pouvoir d'achat en décélération structurelle",
+      "body": "Les décisions budgétaires 2027 finalisées le 18 décembre signalent une compression durable du pouvoir d'achat français via l'ajustement retraite-impôts-sociales. Cette contraction économique préfigure un ralentissement de la demande domestique et une fragilisation prolongée du secteur tertiaire-commerce.",
+      "impact": "Repositionner les stratégies d'investissement CRE vers des actifs résilients (services essentiels, santé, logistique urbaine) et réviser à la baisse les prévisions de croissance revenus immobiliers 2027.",
+      "date": "19/12/2026",
+      "url": "https://www.laprovence.com/article/economie/37147359063328/budgets-2027-adoptes-retraites-impots-aides-sociales-ces-mesures-qui-vont-peser-sur-votre-pouvoir-dachat",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "Géopolitique",
+          "cls": "tg"
+        },
+        {
+          "label": "Conjoncture",
+          "cls": "tm"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Taux OAT 2027 : stabilité à 3.70%, Euribor 3M 2.15%, BCE 2.15%",
+      "body": "Le contexte macro-économique français dégradé maintient les OAT à 3.70% sur le segment long, tandis que l'Euribor 3M reste stable à 2.15% et les taux directeurs BCE à 2.15%. Cette configuration inverse la courbe des taux et traduit les craintes d'inflation persistante en 2027.",
+      "impact": "Opportunité de refinancement immobilier PACA avant reprises de hausse : verrouiller les conditions 2027 sur locataires-occupants avant nouvelle volatilité des marchés obligataires.",
+      "date": "21/12/2026",
+      "url": "https://www.laprovence.com/article/economie/37147359063328/budgets-2027-adoptes-retraites-impots-aides-sociales-ces-mesures-qui-vont-peser-sur-votre-pouvoir-dachat",
       "source": "Données marché",
       "tags": [
         {
@@ -78,52 +137,12 @@
       ]
     },
     {
-      "id": "f5",
-      "title": "Énergie et tertiaire : flex-office durable via solutions photovoltaïques",
-      "body": "La start-up Ensol enregistre un bond de demande pour l'électrification résidentielle et annonce 3M€ de chantiers photovoltaïques sécurisés, avec abonnement dès 35€/mois. Cette tendance vers l'autonomie énergétique constitue un critère clé pour le flex-office et les nouveaux locaux tertiaires.",
-      "impact": "Valoriser les locaux PACA disposant de solutions énergétiques autonomes (panneaux solaires, batteries) comme atout majeur pour attirer tenants flex-office et PME conscientes des coûts énergétiques.",
-      "date": "19/12/2026",
-      "url": "https://www.laprovence.com/article/economie/3638904755399314/face-a-la-hausse-des-prix-de-l-energie-ensol-mise-sur-l-abonnement",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "Énergie",
-          "cls": "tr"
-        },
-        {
-          "label": "Flex-office",
-          "cls": "tp"
-        }
-      ]
-    }
-  ],
-  "macro": [
-    {
-      "id": "m1",
-      "title": "Budgets 2027 adoptés : impact sur le pouvoir d'achat français",
-      "body": "Les budgets de l'État et de la Sécurité sociale pour 2027, définitivement adoptés le 18 décembre, intègrent des mesures relatives aux retraites, impôts et aides sociales impactant le pouvoir d'achat. Cette contraction des revenus menace la consommation et affaiblit la demande de locaux commerciaux.",
-      "impact": "Anticiper une baisse de la demande locative tertiaire et commerciale en 2027 ; ajuster les stratégies tarifaires et augmenter la flexibilité des offres face à une conjoncture morose.",
-      "date": "19/12/2026",
+      "id": "m3",
+      "title": "Brent 96 USD : résilience énergétique malgré ralentissement économique global",
+      "body": "Le Brent demeure ancré à 96 USD/baril malgré les signaux de ralentissement économique français et européen, reflétant les tensions géopolitiques persistantes et les risques d'approvisionnement énergétique. Cette stabilité tarifaire maintient une pression inflationniste modérée mais structurelle.",
+      "impact": "Factoriser la volatilité énergétique 2027 dans les bilans économiques des locataires activités-industrielles PACA et durcir les clauses d'indexation énergétique des baux.",
+      "date": "21/12/2026",
       "url": "https://www.laprovence.com/article/economie/37147359063328/budgets-2027-adoptes-retraites-impots-aides-sociales-ces-mesures-qui-vont-peser-sur-votre-pouvoir-dachat",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "Conjoncture",
-          "cls": "tg"
-        },
-        {
-          "label": "France",
-          "cls": "tg"
-        }
-      ]
-    },
-    {
-      "id": "m2",
-      "title": "Tensions géopolitiques et prix de l'énergie : contexte 2027",
-      "body": "Les tensions géopolitiques maintiennent une pression haussière sur les coûts énergétiques, avec le Brent stable à 96 USD/baril. Cette instabilité énergétique structure les stratégies d'implantation tertiaire et augmente les critères de durabilité demandés par les tenants.",
-      "impact": "Valoriser la performance énergétique des immeubles tertiaires PACA et proposer des solutions de long terme (efficacité énergétique, énergies renouvelables) pour justifier les valuations face aux risques géopolitiques.",
-      "date": "20/12/2026",
-      "url": "https://donnees-marche-energie.fr",
       "source": "Données marché",
       "tags": [
         {
@@ -133,25 +152,6 @@
         {
           "label": "Énergie",
           "cls": "tg"
-        }
-      ]
-    },
-    {
-      "id": "m3",
-      "title": "BCE et taux longs : stabilisation à 2,15% en fin 2026",
-      "body": "La BCE maintient ses taux directeurs à 2,15%, tandis que les OAT françaises se stabilisent à 3,70%, signalant une fin de cycle de hausse. Cet équilibre tarifaire offre une certaine visibilité aux investisseurs immobiliers pour 2027.",
-      "impact": "Profiter de cette fenêtre de stabilité tarifaire pour concrétiser les transactions de bureaux/activité PACA avant d'éventuelles nouvelles pressions inflationnistes dans un contexte géopolitique dégradé.",
-      "date": "20/12/2026",
-      "url": "https://donnees-bce-oat.fr",
-      "source": "Données marché",
-      "tags": [
-        {
-          "label": "Taux",
-          "cls": "tt"
-        },
-        {
-          "label": "Inflation",
-          "cls": "tt"
         }
       ]
     }

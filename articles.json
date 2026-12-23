@@ -1,13 +1,13 @@
 {
-  "generated_at": "22/12/2026",
+  "generated_at": "23/12/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "Soldes d'hiver prolongés : opportunité pour les commerces PACA",
-      "body": "Le ministre du Commerce prolonge les soldes d'hiver d'une semaine supplémentaire pour soutenir les commerçants après un automne difficile. Cette mesure vise à dynamiser les centres-villes et les zones commerciales en Provence-Alpes-Côte d'Azur.",
-      "impact": "Excellente opportunité de redynamisation pour les locaux commerciaux en centre-ville ; anticiper hausse de fréquentation et demande de surfaces avant fin d'année.",
-      "date": "21/12/2026",
-      "url": "https://www.laprovence.com/article/economie/59707408687334/les-soldes-d-hiver-prolonges-d-une-semaine-pour-soutenir-les-commercants-annonce-sebastien-lecornu",
+      "title": "Vaucluse : croissance démographique portée par les nouveaux résidents",
+      "body": "Le Vaucluse confirme une tendance à la hausse de sa population, désormais tirée principalement par l'arrivée de nouveaux résidents plutôt que par le solde naturel. Cette dynamique migratoire positive renforce l'attractivité du département et crée de la demande en locaux tertiaires et commerciaux.",
+      "impact": "Accélération attendue de la demande en bureaux et locaux d'activité en Vaucluse : privilégier les acquisitions/locations en zones résidentielles de croissance pour soutenir services et commerce.",
+      "date": "23/12/2026",
+      "url": "https://www.laprovence.com/article/economie/6573182088034714/vaucluse-toujours-plus-d-habitants-dans-le-departement-mais-grace-aux-nouveaux-residents",
       "source": "La Provence",
       "tags": [
         {
@@ -15,18 +15,18 @@
           "cls": "tp"
         },
         {
-          "label": "Commerce",
+          "label": "Marché",
           "cls": "tm"
         }
       ]
     },
     {
       "id": "f2",
-      "title": "Résidences étudiantes : demande croissante en Provence",
-      "body": "La Provence attire chaque année des étudiants venus de toute la France, stimulant la demande de logements adaptés aux besoins universitaires. Cette tendance renforce le marché des petits locaux et surfaces d'activité dans les villes universitaires régionales.",
-      "impact": "Opportunité pour investisseurs : demande structurelle de petits locaux pour résidences étudiantes dans les pôles universitaires (Aix, Marseille, Nice) ; considérer acquisitions de petites surfaces tertiaires.",
+      "title": "Clients Bouches-du-Rhône : migration commerciale vers Toulon",
+      "body": "À l'approche de Noël, les habitants des Bouches-du-Rhône se déplacent à Toulon pour bénéficier de moins de foule, plus de choix et de commerces à ciel ouvert. Ce phénomène reflète une réorganisation des flux commerciaux inter-départementaux en PACA.",
+      "impact": "Renforcer les stratégies d'implantation commerciale à Toulon et revoir les valorisations des zones de commerce saturées à Marseille/Bouches-du-Rhône pour anticiper des reprises.",
       "date": "22/12/2026",
-      "url": "https://www.laprovence.com/article/economie/622921758654614/lpm-5-conseils-pour-choisir-une-residence-etudiante-en-provence",
+      "url": "https://www.laprovence.com/article/region/6501328069438614/noel-2026-moins-de-foule-plus-de-choix-ces-clients-qui-viennent-des-bouches-du-rhone-font-leurs-courses-a-toulon",
       "source": "La Provence",
       "tags": [
         {
@@ -41,11 +41,11 @@
     },
     {
       "id": "f3",
-      "title": "Conseil régional experts-comptables : accompagnement global en mutation",
-      "body": "Nicole Carrion, nouvelle présidente du Conseil régional des experts-comptables, promeut une approche intégrée d'accompagnement des dirigeants combinant expertise comptable et services de conseil. Cette évolution reflète la complexification croissante des besoins des PME-PMI régionales.",
-      "impact": "Pour cabinets conseil CRE : adapter offre de services aux demandes d'accompagnement global des TPE/PME ; opportunité de partenariats avec experts-comptables PACA.",
-      "date": "21/12/2026",
-      "url": "https://www.laprovence.com/article/economie/29896244179734/nicole-carrion-presidente-du-conseil-regional-des-experts-comptables-notre-profession-vit-un-moment-charniere",
+      "title": "Corsiglia Aubagne : 130 ans de manufacture, modèle économique durable",
+      "body": "La manufacture Corsiglia, implantée à Aubagne depuis 2002, célèbre ses 130 ans en conjuguant savoir-faire ancestral et renouvellement. Six générations se sont succédé pour pérenniser cette activité artisanale de production dans la région.",
+      "impact": "Identifier les locaux d'activité/artisanaux aubagnais à usage productif : forte demande de petites surfaces pour PME/TPE locales avec stabilité économique longue durée.",
+      "date": "23/12/2026",
+      "url": "https://www.laprovence.com/article/economie/7152062251433214/on-souffle-la-bougie-et-on-repart-au-travail-a-aubagne-la-maison-corsiglia-fait-recette-depuis-130-ans",
       "source": "La Provence",
       "tags": [
         {
@@ -60,30 +60,11 @@
     },
     {
       "id": "f4",
-      "title": "Sobriété de consommation : impact sur les surfaces commerciales",
-      "body": "La tradition du Secret Santa s'impose à Marseille et en Provence pour limiter la surconsommation et les dépenses de Noël. Cette évolution comportementale vers plus de sobriété affecte directement le trafic et les besoins en surfaces commerciales.",
-      "impact": "Vigilance requise : anticipation d'une réduction de la fréquentation des petits commerces et centres ; valoriser espaces avec expérience client et services différenciants auprès des bailleurs.",
-      "date": "22/12/2026",
-      "url": "https://www.laprovence.com/article/economie/23546360275663/avec-secret-santa-le-pere-noel-change-tout-le-temps-comment-le-cadeau-unique-sest-impose-sous-le-sapin",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "PACA",
-          "cls": "tp"
-        },
-        {
-          "label": "Commerce",
-          "cls": "tm"
-        }
-      ]
-    },
-    {
-      "id": "f5",
-      "title": "Budget 2027 : réduction postes France Travail impact emploi régional",
-      "body": "France Travail annonce 900 suppressions de postes en 2027 (au lieu de 400 initialement prévus), dépassant largement les prévisions de la loi de finance. Cette réduction d'effectifs aura des répercussions sur les services aux demandeurs d'emploi et l'accompagnement territorial en PACA.",
-      "impact": "Contexte d'emploi dégradé : anticiper baisse de demande bureaux et activité pour structures publiques ; renforcer proposition de valeur auprès de bailleurs publics diversifiés.",
-      "date": "21/12/2026",
-      "url": "https://www.laprovence.com/article/economie/25338127968427/france-travail-des-syndicats-inquiets-des-900-suppressions-de-postes-annoncees-pour-2027",
+      "title": "Créateurs de bijoux Provence : essor du e-commerce et places de marché",
+      "body": "La Provence concentre nombreux créateurs de bijoux (céramique Aubagne, laiton Marseille, perles Aix) qui vendent via marchés estivaux, boutiques créateurs et salons de fin d'année. L'émergence de places de marché françaises ouvre nouvelles opportunités de distribution digitale.",
+      "impact": "Opportunité : petits locaux commerciaux/showrooms pour artisans bijoutiers en centres-villes PACA valorisés par connectivité e-commerce et tourisme.",
+      "date": "23/12/2026",
+      "url": "https://www.laprovence.com/article/economie/4826066627963/lpm-createurs-de-bijoux-en-provence-vendre-ses-pieces-sur-une-place-de-marche-francaise",
       "source": "La Provence",
       "tags": [
         {
@@ -95,33 +76,60 @@
           "cls": "tm"
         }
       ]
+    },
+    {
+      "id": "f5",
+      "title": "GEO : nouvelle discipline marketing pour visibilité IA générative",
+      "body": "Le GEO émerge comme discipline stratégique visant à optimiser la citation des marques dans les réponses des intelligences artificielles génératives. Cinq agences françaises proposent désormais une offre dédiée à cette nouvelle forme de visibilité digitale.",
+      "impact": "Conseiller aux clients immobiliers PACA (bureaux services, agences) l'adoption de stratégies GEO pour renforcer leur présence dans les résultats IA : compétitivité digitale accrue.",
+      "date": "23/12/2026",
+      "url": "https://www.laprovence.com/article/economie/17575576986942/lpm-top-agence-geo-les-5-agences-francaises-a-connaitre",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "Marché",
+          "cls": "tm"
+        },
+        {
+          "label": "Investissement",
+          "cls": "ti2"
+        }
+      ]
     }
   ],
   "macro": [
     {
       "id": "m1",
-      "title": "OAT 10Y stable à 3,70% : contexte de financement soutenable",
-      "body": "Les obligations françaises (OAT 10 ans) demeurent à 3,70% de rendement, offrant un cadre de financement stable pour les opérateurs immobiliers. Cette stabilité des taux long terme facilite la structuration des montages de financement.",
-      "impact": "Opportunité : taux OAT favorable pour montages LBO et financements moyen terme ; anticiper taux crédit à 3,8-4,2% pour acquisitions CRE PACA.",
+      "title": "France : dette record de 340 milliards d'euros empruntés en 2027",
+      "body": "La France devrait émettre 340 milliards d'euros de dette en 2027, battant le record de 2026 (310 milliards). Cette augmentation massive des emprunts souverains reflète la détérioration des finances publiques et augmente les tensions sur les marchés obligataires.",
+      "impact": "Hausse attendue des taux OAT : surveiller 3.70% et anticiper impact sur financement SCPI et crédit immobilier entreprise PACA en 2027.",
       "date": "22/12/2026",
-      "url": "https://www.laprovence.com",
-      "source": "Données marché",
+      "url": "https://www.laprovence.com/article/economie/4240380045426614/dette-la-france-devrait-emprunter-340-milliards-d-euros-en-2027-un-nouveau-record",
+      "source": "La Provence",
       "tags": [
         {
           "label": "Taux",
           "cls": "tt"
+        },
+        {
+          "label": "Conjoncture",
+          "cls": "tg"
         }
       ]
     },
     {
       "id": "m2",
-      "title": "Inflation France 1,7% : modération soutenant consommation commerciale",
-      "body": "L'inflation en France se modère à 1,7%, bien en-deçà de la cible ECB de 2%, soutenant le pouvoir d'achat des ménages et la stabilité de la demande commerciale. Cet environnement désinflationniste favorable persiste malgré les tensions géopolitiques.",
-      "impact": "Contexte macro positif : inflation modérée soutient demande commerces PACA ; pour investisseurs, cet environnement améliore prévisibilité revenus locatifs à court terme.",
+      "title": "BCE : cash résilient face aux cyberattaques, infrastr. paiement fragile",
+      "body": "La Banque centrale européenne recommande aux citoyens européens de conserver du cash liquide pour prévenir les crises affectant les infrastructures de paiement par carte. Cette publication souligne les vulnérabilités croissantes des systèmes numériques de paiement.",
+      "impact": "Implications légères pour immobilier : maintenir liquidités disponibles et diversifier modes paiement pour transactions CRE PACA en contexte de fragilité infra cyber.",
       "date": "22/12/2026",
-      "url": "https://www.laprovence.com",
-      "source": "Données marché",
+      "url": "https://www.laprovence.com/article/economie/94433915237977/le-cash-un-moyen-de-paiement-resilient-face-aux-cyberattaques",
+      "source": "La Provence",
       "tags": [
+        {
+          "label": "Géopolitique",
+          "cls": "tg"
+        },
         {
           "label": "Inflation",
           "cls": "tt"
@@ -130,15 +138,19 @@
     },
     {
       "id": "m3",
-      "title": "Aide publique La Poste 3Mds€ : reconstitution capacités service public",
-      "body": "La Commission européenne approuve 3 milliards d'euros d'aide publique à La Poste pour son rôle de service universel, mission d'aménagement territorial et distribution presse jusqu'en 2030. Ce soutien restructure les capacités logistiques et de distribution de proximité en région.",
-      "impact": "Impact indirect PACA : renforcement des mailles de logistique urbaine et de proximité ; anticiper demande stable de petits locaux logistiques/activité pour opérateurs postaux et leurs partenaires.",
-      "date": "21/12/2026",
-      "url": "https://www.laprovence.com/article/economie/5161817782867614/feu-vert-de-la-commission-europeenne-a-un-projet-d-aide-publique-a-la-poste-a-hauteur-de-3-milliards-d-euros",
+      "title": "Épargne française : fuite du Livret A (-590M€) vers placements rentables",
+      "body": "Les épargnants français ont retiré 590 millions d'euros du Livret A en novembre, marquant une nouvelle décollecte nette. Cette fuite reflète la recherche de rendements supérieurs et le manque d'attrait relatif de ce placement face à l'inflation et aux opportunités alternatives.",
+      "impact": "Opportunité SCPI/investissement immobilier : redynamiser offres de rendement collectif PACA pour capter épargne migrante et financer acquisitions locales tertiaires/commerciales.",
+      "date": "23/12/2026",
+      "url": "https://www.laprovence.com/article/economie/1400200365796214/le-livret-a-boude-par-les-francais-des-centaines-de-millions-d-euros-senvolent-vers-des-placements-plus-rentables",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Géopolitique",
+          "label": "Investissement",
+          "cls": "ti2"
+        },
+        {
+          "label": "Conjoncture",
           "cls": "tg"
         }
       ]

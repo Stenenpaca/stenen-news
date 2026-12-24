@@ -1,13 +1,13 @@
 {
-  "generated_at": "23/12/2026",
+  "generated_at": "24/12/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "Vaucluse : croissance démographique portée par les nouveaux résidents",
-      "body": "Le Vaucluse confirme une tendance à la hausse de sa population, désormais tirée principalement par l'arrivée de nouveaux résidents plutôt que par le solde naturel. Cette dynamique migratoire positive renforce l'attractivité du département et crée de la demande en locaux tertiaires et commerciaux.",
-      "impact": "Accélération attendue de la demande en bureaux et locaux d'activité en Vaucluse : privilégier les acquisitions/locations en zones résidentielles de croissance pour soutenir services et commerce.",
-      "date": "23/12/2026",
-      "url": "https://www.laprovence.com/article/economie/6573182088034714/vaucluse-toujours-plus-d-habitants-dans-le-departement-mais-grace-aux-nouveaux-residents",
+      "title": "Redynamisation des centres-villes : opportunités commerciales en PACA",
+      "body": "Châteauneuf-les-Martigues engage des actions pour revitaliser son centre-ville et attirer de nouveaux commerces de proximité. La municipalité soutient activement l'implantation de nouveaux commerçants et encourage la consommation locale.",
+      "impact": "Opportunités d'implantation commerciale et locaux d'activité pour les commerçants de proximité dans les centres-villes PACA en dynamique de revitalisation.",
+      "date": "24/12/2026",
+      "url": "https://www.laprovence.com/article/region/6845644808896114/des-actions-et-des-nouveaux-commerces-pour-redynamiser-le-centre-ville-de-chateauneuf-les-martigues",
       "source": "La Provence",
       "tags": [
         {
@@ -15,35 +15,54 @@
           "cls": "tp"
         },
         {
-          "label": "Marché",
+          "label": "Commerce",
           "cls": "tm"
         }
       ]
     },
     {
       "id": "f2",
-      "title": "Clients Bouches-du-Rhône : migration commerciale vers Toulon",
-      "body": "À l'approche de Noël, les habitants des Bouches-du-Rhône se déplacent à Toulon pour bénéficier de moins de foule, plus de choix et de commerces à ciel ouvert. Ce phénomène reflète une réorganisation des flux commerciaux inter-départementaux en PACA.",
-      "impact": "Renforcer les stratégies d'implantation commerciale à Toulon et revoir les valorisations des zones de commerce saturées à Marseille/Bouches-du-Rhône pour anticiper des reprises.",
-      "date": "22/12/2026",
-      "url": "https://www.laprovence.com/article/region/6501328069438614/noel-2026-moins-de-foule-plus-de-choix-ces-clients-qui-viennent-des-bouches-du-rhone-font-leurs-courses-a-toulon",
+      "title": "Assurance dommages : nouvelle couverture émeutes dès janvier 2027",
+      "body": "À compter du 1er janvier 2027, l'ensemble des contrats d'assurance dommages intégreront automatiquement une garantie contre les émeutes. Ce dispositif national, inspiré du régime des catastrophes naturelles, entrainera une nouvelle contribution pour les assurés.",
+      "impact": "Les propriétaires et locataires de bureaux/locaux commerciaux en PACA doivent anticiper l'impact de cette nouvelle couverture obligatoire sur les primes d'assurance.",
+      "date": "23/12/2026",
+      "url": "https://www.laprovence.com/article/faits-divers-justice/66260146963937/la-garantie-emeutes-en-vigueur-le-1e-janvier-2027-quels-sont-les-criteres-qui-permettent-de-lutiliser",
       "source": "La Provence",
       "tags": [
         {
-          "label": "PACA",
-          "cls": "tp"
+          "label": "Réglementation",
+          "cls": "tr"
         },
         {
-          "label": "Marché",
-          "cls": "tm"
+          "label": "PACA",
+          "cls": "tp"
         }
       ]
     },
     {
       "id": "f3",
-      "title": "Corsiglia Aubagne : 130 ans de manufacture, modèle économique durable",
-      "body": "La manufacture Corsiglia, implantée à Aubagne depuis 2002, célèbre ses 130 ans en conjuguant savoir-faire ancestral et renouvellement. Six générations se sont succédé pour pérenniser cette activité artisanale de production dans la région.",
-      "impact": "Identifier les locaux d'activité/artisanaux aubagnais à usage productif : forte demande de petites surfaces pour PME/TPE locales avec stabilité économique longue durée.",
+      "title": "Financement immobilier : placement et épargne en fin d'année 2026",
+      "body": "Le Crédit Agricole Alpes Provence couvre les Bouches-du-Rhône, Vaucluse et Hautes-Alpes pour accompagner les placements et stratégies d'épargne. L'institution propose des solutions adaptées aux contextes de taux actuels pour les investisseurs.",
+      "impact": "Consulter les solutions de financement et placement du Crédit Agricole PACA pour optimiser les stratégies d'acquisition ou refinancement de biens immobiliers tertiaires.",
+      "date": "23/12/2026",
+      "url": "https://www.laprovence.com/article/economie/6868838211862914/lpm-epargne-et-placement-au-credit-agricole-alpes-provence-quels-placements-choisir-en-2026",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "Taux/Financement",
+          "cls": "tt"
+        },
+        {
+          "label": "PACA",
+          "cls": "tp"
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "title": "Patrimoine artisanal PACA : dynamique économique durable",
+      "body": "La manufacture Corsiglia à Aubagne célèbre ses 130 ans de savoir-faire depuis 1896, exemplifiant la pérennité économique des PME régionales. Six générations conjuguent tradition ancestrale et innovation pour maintenir une activité compétitive.",
+      "impact": "Les PME patrimoniales PACA représentent une base économique solide justifiant une demande stable de locaux d'activité et espaces artisanaux sécurisés.",
       "date": "23/12/2026",
       "url": "https://www.laprovence.com/article/economie/7152062251433214/on-souffle-la-bougie-et-on-repart-au-travail-a-aubagne-la-maison-corsiglia-fait-recette-depuis-130-ans",
       "source": "La Provence",
@@ -59,10 +78,10 @@
       ]
     },
     {
-      "id": "f4",
-      "title": "Créateurs de bijoux Provence : essor du e-commerce et places de marché",
-      "body": "La Provence concentre nombreux créateurs de bijoux (céramique Aubagne, laiton Marseille, perles Aix) qui vendent via marchés estivaux, boutiques créateurs et salons de fin d'année. L'émergence de places de marché françaises ouvre nouvelles opportunités de distribution digitale.",
-      "impact": "Opportunité : petits locaux commerciaux/showrooms pour artisans bijoutiers en centres-villes PACA valorisés par connectivité e-commerce et tourisme.",
+      "id": "f5",
+      "title": "Créateurs PACA : réseaux de distribution et commercialisation",
+      "body": "La Provence concentre nombreux créateurs de bijoux et artisans vendant via marchés estivaux, boutiques spécialisées et salons saisonniers. Ces créateurs structurent une économie créative locale demandant des espaces flexibles et temporaires.",
+      "impact": "Opportunité de proposer des espaces commerciaux flexibles et modulables aux créateurs PACA pour salons, boutiques pop-up et ateliers ouverts au public.",
       "date": "23/12/2026",
       "url": "https://www.laprovence.com/article/economie/4826066627963/lpm-createurs-de-bijoux-en-provence-vendre-ses-pieces-sur-une-place-de-marche-francaise",
       "source": "La Provence",
@@ -72,27 +91,8 @@
           "cls": "tp"
         },
         {
-          "label": "Marché",
+          "label": "Commerce",
           "cls": "tm"
-        }
-      ]
-    },
-    {
-      "id": "f5",
-      "title": "GEO : nouvelle discipline marketing pour visibilité IA générative",
-      "body": "Le GEO émerge comme discipline stratégique visant à optimiser la citation des marques dans les réponses des intelligences artificielles génératives. Cinq agences françaises proposent désormais une offre dédiée à cette nouvelle forme de visibilité digitale.",
-      "impact": "Conseiller aux clients immobiliers PACA (bureaux services, agences) l'adoption de stratégies GEO pour renforcer leur présence dans les résultats IA : compétitivité digitale accrue.",
-      "date": "23/12/2026",
-      "url": "https://www.laprovence.com/article/economie/17575576986942/lpm-top-agence-geo-les-5-agences-francaises-a-connaitre",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "Marché",
-          "cls": "tm"
-        },
-        {
-          "label": "Investissement",
-          "cls": "ti2"
         }
       ]
     }
@@ -100,57 +100,45 @@
   "macro": [
     {
       "id": "m1",
-      "title": "France : dette record de 340 milliards d'euros empruntés en 2027",
-      "body": "La France devrait émettre 340 milliards d'euros de dette en 2027, battant le record de 2026 (310 milliards). Cette augmentation massive des emprunts souverains reflète la détérioration des finances publiques et augmente les tensions sur les marchés obligataires.",
-      "impact": "Hausse attendue des taux OAT : surveiller 3.70% et anticiper impact sur financement SCPI et crédit immobilier entreprise PACA en 2027.",
-      "date": "22/12/2026",
-      "url": "https://www.laprovence.com/article/economie/4240380045426614/dette-la-france-devrait-emprunter-340-milliards-d-euros-en-2027-un-nouveau-record",
+      "title": "OAT et taux d'intérêt : contexte de fin d'année 2026",
+      "body": "Les OAT françaises se maintiennent à 3.70% en cette fin d'année 2026, reflétant la stabilité du contexte macroéconomique européen. L'Euribor 3M reste stable à 2.15%, supportant les financements à taux variables.",
+      "impact": "Les rendements actuels (OAT 3.70%, Euribor 3M 2.15%) maintiennent les coûts de financement immobilier tertiaire PACA stables pour les emprunteurs.",
+      "date": "24/12/2026",
+      "url": "https://www.laprovence.com/article/economie/1479794929069714/pourquoi-vos-virements-bancaires-sont-suspendus-entre-noel-et-le-nouvel-an",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Taux",
+          "label": "Taux/Financement",
           "cls": "tt"
-        },
-        {
-          "label": "Conjoncture",
-          "cls": "tg"
         }
       ]
     },
     {
       "id": "m2",
-      "title": "BCE : cash résilient face aux cyberattaques, infrastr. paiement fragile",
-      "body": "La Banque centrale européenne recommande aux citoyens européens de conserver du cash liquide pour prévenir les crises affectant les infrastructures de paiement par carte. Cette publication souligne les vulnérabilités croissantes des systèmes numériques de paiement.",
-      "impact": "Implications légères pour immobilier : maintenir liquidités disponibles et diversifier modes paiement pour transactions CRE PACA en contexte de fragilité infra cyber.",
-      "date": "22/12/2026",
-      "url": "https://www.laprovence.com/article/economie/94433915237977/le-cash-un-moyen-de-paiement-resilient-face-aux-cyberattaques",
+      "title": "Conjoncture France : revalorisation des revenus sociaux 2027",
+      "body": "L'ASPA (Allocation Solidarité Personnes Âgées) sera revalorisée de 1.8% dès janvier 2027, portant le minimum vieillesse à 1062.37€/mois. Cette mesure reflète une inflation modérée (1.7%) et des ajustements sociaux réguliers.",
+      "impact": "La faible inflation française (1.7%) et les revalorisations sociales modérées confirment un contexte économique stable pour les investissements immobiliers tertiaires de long terme.",
+      "date": "23/12/2026",
+      "url": "https://www.laprovence.com/article/economie/22052142827554/retraites-le-minimum-vieillesse-va-augmenter-de-1-8-des-2027-decouvrez-les-nouveaux-montants-de-laspa-et-qui-est-concerne",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Géopolitique",
-          "cls": "tg"
-        },
-        {
-          "label": "Inflation",
+          "label": "Conjoncture",
           "cls": "tt"
         }
       ]
     },
     {
       "id": "m3",
-      "title": "Épargne française : fuite du Livret A (-590M€) vers placements rentables",
-      "body": "Les épargnants français ont retiré 590 millions d'euros du Livret A en novembre, marquant une nouvelle décollecte nette. Cette fuite reflète la recherche de rendements supérieurs et le manque d'attrait relatif de ce placement face à l'inflation et aux opportunités alternatives.",
-      "impact": "Opportunité SCPI/investissement immobilier : redynamiser offres de rendement collectif PACA pour capter épargne migrante et financer acquisitions locales tertiaires/commerciales.",
-      "date": "23/12/2026",
-      "url": "https://www.laprovence.com/article/economie/1400200365796214/le-livret-a-boude-par-les-francais-des-centaines-de-millions-d-euros-senvolent-vers-des-placements-plus-rentables",
+      "title": "Contexte énergétique et géopolitique : prix stables",
+      "body": "Le contexte énergétique international demeure stable avec le Brent positionné à 96$/baril en fin 2026. L'environnement géopolitique maîtrisé soutient la stabilité des coûts opérationnels pour les immeubles tertiaires européens.",
+      "impact": "Les coûts énergétiques stables (Brent 96$/bbl) et l'absence de tensions majeures géopolitiques soutiennent la compétitivité locative des bureaux/activité PACA.",
+      "date": "24/12/2026",
+      "url": "https://www.laprovence.com/article/region/6845644808896114/des-actions-et-des-nouveaux-commerces-pour-redynamiser-le-centre-ville-de-chateauneuf-les-martigues",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Investissement",
-          "cls": "ti2"
-        },
-        {
-          "label": "Conjoncture",
+          "label": "Géopolitique/Énergie",
           "cls": "tg"
         }
       ]

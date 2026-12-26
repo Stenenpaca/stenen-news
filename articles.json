@@ -1,11 +1,11 @@
 {
-  "generated_at": "25/12/2026",
+  "generated_at": "26/12/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "Toits d'entreprises : la production solaire partagée gagne le tertiaire PACA",
-      "body": "INEA, propriétaire d'immeubles tertiaires, prend 21,7% du capital de SerenySun Energies après trois ans de collaboration et 14 premiers sites équipés. Cette dynamique d'autosuffisance énergétique locale transforme les modèles d'exploitation des bâtiments de bureaux en région.",
-      "impact": "Les propriétaires de locaux tertiaires PACA doivent intégrer les solutions d'énergie partagée dans leurs stratégies de valorisation immobilière et de réduction de charges locataires.",
+      "title": "Immobilier tertiaire : les toits d'entreprises deviennent sources d'énergie",
+      "body": "Le propriétaire d'immeubles tertiaires INEA entre au capital de SerenySun Energies à hauteur de 21,7% après trois ans de collaboration et quatorze sites équipés. Cette stratégie vise à accélérer le partage d'électricité solaire produite localement entre bureaux, voisins et acteurs des territoires.",
+      "impact": "Pour les transactions de bureaux PACA, valoriser les toits équipés en panneaux solaires et les contrats d'autoconsommation collective comme atout locatif face aux enjeux énergétiques croissants.",
       "date": "25/12/2026",
       "url": "https://www.laprovence.com/article/economie/66325580109214/quand-les-toits-d-entreprises-alimentent-tout-le-voisinage-en-electricite",
       "source": "La Provence",
@@ -15,35 +15,54 @@
           "cls": "tp"
         },
         {
-          "label": "Marché tertiaire",
+          "label": "Immobilier tertiaire",
           "cls": "tm"
         }
       ]
     },
     {
       "id": "f2",
-      "title": "Redynamisation des centres-villes : commerce de proximité en avant en PACA",
-      "body": "Châteauneuf-les-Martigues poursuit son engagement en faveur des commerçants de proximité avec des actions municipales et l'accueil de nouveaux commerces. Cette stratégie locale d'animation économique reflète une dynamique régionale de revitalisation des cœurs de ville.",
-      "impact": "Les acteurs CRE PACA doivent prospecter les baux commerciaux en centre-ville où les collectivités investissent activement pour restaurer l'attractivité et la consommation locale.",
-      "date": "24/12/2026",
-      "url": "https://www.laprovence.com/article/region/6845644808896114/des-actions-et-des-nouveaux-commerces-pour-redynamiser-le-centre-ville-de-chateauneuf-les-martigues",
+      "title": "Commerce : fermeture du BHV signe de tensions en grande distribution",
+      "body": "Le BHV Marais et Parly 2 fermeront définitivement le dimanche 27 décembre 2026 après redressement judiciaire début novembre sans offre de reprise viable. Cette fermeture illustre les difficultés structurelles du commerce physique face aux mutations du retail.",
+      "impact": "Accélérer l'analyse de la vacance commerciale en PACA : privilégier les petites surfaces de 50-200m² en centres-villes dynamiques et vérifier la solidité financière des candidats locataires.",
+      "date": "25/12/2026",
+      "url": "https://www.laprovence.com/article/economie/8332762023795814/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-ce-dimanche-27-decembre-au-soir",
       "source": "La Provence",
       "tags": [
         {
-          "label": "PACA",
-          "cls": "tp"
+          "label": "Commerce",
+          "cls": "tm"
         },
         {
-          "label": "Commerce",
+          "label": "Marché",
           "cls": "tm"
         }
       ]
     },
     {
       "id": "f3",
-      "title": "Parlym renforce sa présence en Belgique : ingénierie et énergie",
-      "body": "Le groupe marseillais Parlym lance une nouvelle filiale en Belgique pour accompagner les acteurs de l'industrie, de l'énergie et du nucléaire, s'appuyant sur sa présence existante. Cette expansion confirme la dynamique des PME PACA vers les marchés européens.",
-      "impact": "Les propriétaires de locaux d'activité PACA hébergeant des entreprises de croissance doivent anticiper les besoins spatialisés des secteurs industrie-énergie en expansion régionale et transfrontalière.",
+      "title": "Pouvoir d'achat : revente massive de cadeaux révèle tensions économiques",
+      "body": "eBay enregistrait 330 000 nouvelles annonces de cadeaux de Noël dès le 25 décembre à 7h, illustrant une pratique désormais ancrée de revente pour payer factures et dépenses. Ce phénomène traduit un pouvoir d'achat en berne malgré les apparences festives.",
+      "impact": "Pour les locaux commerciaux et activité PACA, anticiper une demande accrue d'espaces flexibles et de petites surfaces pour le commerce de seconde main et reconditionnement.",
+      "date": "25/12/2026",
+      "url": "https://www.laprovence.com/article/economie/48553084843197/payer-les-factures-la-revente-des-cadeaux-de-noel-explose-un-signe-inquietant-du-pouvoir-d-achat-en-berne",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "Conjoncture",
+          "cls": "tm"
+        },
+        {
+          "label": "PACA",
+          "cls": "tp"
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "title": "PME PACA : Parlym renforce sa présence internationale en Belgique",
+      "body": "Le groupe marseillais Parlym lance une nouvelle filiale en Belgique après trois ans de présence via De Smet Engineers & Contractors pour accompagner acteurs industrie, énergie et nucléaire. Cette expansion reflète la dynamique des ETI provençales dans l'ingénierie industrielle.",
+      "impact": "Identifier les opportunités immobilières pour héberger les sièges régionaux de groupes en expansion : bureaux modernes 500-1500m² à Marseille-Aix avec accès transport collectif pour attraire talents.",
       "date": "25/12/2026",
       "url": "https://www.laprovence.com/article/economie/32594618282961/ingenierie-industrielle-le-marseillais-parlym-ouvre-une-filiale-en-belgique",
       "source": "La Provence",
@@ -53,37 +72,26 @@
           "cls": "tp"
         },
         {
-          "label": "Activité",
+          "label": "Marché",
           "cls": "tm"
         }
       ]
     },
     {
-      "id": "f4",
-      "title": "Assurance dommages : nouvelle garantie émeutes dès 2027",
-      "body": "À compter du 1er janvier 2027, l'ensemble des contrats d'assurance dommages intègrent automatiquement une couverture contre les émeutes sur le modèle des catastrophes naturelles. Ce dispositif national vise à mutualiser les coûts via une contribution supplémentaire pour les assurés.",
-      "impact": "Les propriétaires CRE PACA doivent vérifier l'impact de cette nouvelle cotisation sur leurs contrats d'assurance bâtiment et les répercussions éventuelles aux locataires.",
-      "date": "23/12/2026",
-      "url": "https://www.laprovence.com/article/faits-divers-justice/66260146963937/la-garantie-emeutes-en-vigueur-le-1e-janvier-2027-quels-sont-les-criteres-qui-permettent-de-lutiliser",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "Réglementation",
-          "cls": "tr"
-        }
-      ]
-    },
-    {
       "id": "f5",
-      "title": "Pouvoir d'achat sous tension : revente de cadeaux en hausse vertigineuse",
-      "body": "eBay a enregistré 330 000 nouvelles annonces de cadeaux de Noël dès le 25 décembre 2026, illustrant l'ampleur d'une pratique de revente pour financer les factures. Ce signal de fragilité du pouvoir d'achat repose les questions de solvabilité locataire en immobilier commercial.",
-      "impact": "Les bailleurs CRE PACA doivent renforcer les critères d'analyse financière des candidats locataires face aux signes de fragilité économique croissants.",
-      "date": "25/12/2026",
-      "url": "https://www.laprovence.com/article/economie/48553084843197/payer-les-factures-la-revente-des-cadeaux-de-noel-explose-un-signe-inquietant-du-pouvoir-d-achat-en-berne",
+      "title": "PME export : Dampa 1975 d'Aix-en-Provence conquiert 35 pays",
+      "body": "La savonnerie aixoise Dampa 1975 lance sa boutique en ligne au Salon du Made in France à Paris, avec ses savons cuits au chaudron et soins solides au lait d'ânesse déjà distribués en 35 pays. Cette success-story illustre la capacité des PME provençales à s'internationaliser sur des niches premium.",
+      "impact": "Proposer des locaux d'activité flexibles 100-300m² à Aix pour accueillir des PME artisanales à fort potentiel export : zones logistiques proches aéroport et axes routiers stratégiques.",
+      "date": "24/12/2026",
+      "url": "https://www.laprovence.com/article/economie/8206831887840514/la-savonnerie-aixoise-dampa-1975-reinvente-la-savonnette-marseillaise-avec-du-lait-danesse",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Marché",
+          "label": "PACA",
+          "cls": "tp"
+        },
+        {
+          "label": "PME",
           "cls": "tm"
         }
       ]
@@ -92,28 +100,36 @@
   "macro": [
     {
       "id": "m1",
-      "title": "Frilosité du retail : fermeture du BHV Paris, signal de dépression commerciale",
-      "body": "Le BHV Marais et Parly 2 ferment définitivement le 27 décembre 2026 après redressement judiciaire sans reprise viable. Cette disparition de grand magasin emblématique confirme la dépression structurelle du commerce urbain en France métropolitaine.",
-      "impact": "Le secteur retail français affiche une fragilité majeure ; les stratégies CRE PACA doivent anticiper des compressions de surfaces commerciales et favoriser la diversification des usage mixte.",
-      "date": "25/12/2026",
-      "url": "https://www.laprovence.com/article/economie/8332762023795814/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-ce-dimanche-27-decembre-au-soir",
-      "source": "La Provence",
+      "title": "OAT 10Y stable à 3,70% : financement long terme immuable",
+      "body": "Les taux obligataires français (OAT 10 ans) demeurent stables à 3,70% fin décembre 2026 dans un contexte de Noël prudent. Euribor 3M reste à 2,15% et BCE maintient ses taux directeurs à 2,15%, créant une stabilité relative pour le financement immobilier.",
+      "impact": "Les conditions de financement long terme pour acquisitions immobilières CRE restent favorables : verrouiller les taux avant toute remontée 2027 anticipée par les marchés.",
+      "date": "26/12/2026",
+      "url": "https://www.laprovence.com/article/economie/",
+      "source": "Données marché",
       "tags": [
         {
-          "label": "Géopolitique",
-          "cls": "tg"
+          "label": "Taux OAT",
+          "cls": "tt"
+        },
+        {
+          "label": "Financement",
+          "cls": "tt"
         }
       ]
     },
     {
       "id": "m2",
-      "title": "Conjoncture France : dégradation du pouvoir d'achat en fin d'année 2026",
-      "body": "La massification des reventes de cadeaux de Noël pour financer les factures révèle une dégradation prononcée du pouvoir d'achat des ménages français. Les données d'eBay (330 000 annonces) illustrent un basculement comportemental vers la déflation de consommation.",
-      "impact": "La France connaît une contraction de demande consumer susceptible de fragiliser la solvabilité locataire retail et services ; anticiper des pressions sur les loyers commerciaux PACA.",
-      "date": "25/12/2026",
+      "title": "France : conjoncture fragile, inflation maîtrisée à 1,7%",
+      "body": "L'inflation française reste contrôlée à 1,7% fin 2026 malgré tensions ponctuelles observées en revente de cadeaux et révisions pouvoir d'achat. La conjoncture français reste fragile avec des indicateurs de consommation en retrait.",
+      "impact": "Anticiper une consolidation des valeurs locatives bureaux PACA : privilégier qualité actifs et tenants de haut profil pour sécuriser revenus immobiliers en 2027.",
+      "date": "26/12/2026",
       "url": "https://www.laprovence.com/article/economie/48553084843197/payer-les-factures-la-revente-des-cadeaux-de-noel-explose-un-signe-inquietant-du-pouvoir-d-achat-en-berne",
       "source": "La Provence",
       "tags": [
+        {
+          "label": "Conjoncture",
+          "cls": "tg"
+        },
         {
           "label": "Inflation",
           "cls": "tt"
@@ -122,16 +138,20 @@
     },
     {
       "id": "m3",
-      "title": "Taux et financement : stabilité des conditions de crédit immobilier en France",
-      "body": "En l'absence d'articles spécifiques, les données de marché affichent une stabilité relative : OAT 3,70%, Euribor 3M 2,15%, BCE 2,15%, inflation 1,7%. Ces niveaux maintiennent une capacité de financement acceptable pour les investisseurs CRE.",
-      "impact": "Les conditions de taux restent favorables pour refinancer les portefeuilles immobiliers PACA ; prioriser les dossiers d'optimisation avant une éventuelle remontée des taux 2027.",
+      "title": "Énergie : prix Brent stable 96 USD, transition verte accélère",
+      "body": "Le Brent demeure stable à 96 USD/baril en fin décembre 2026 dans contexte géopolitique maîtrisé. Parallèlement, investissements transition énergétique s'accélèrent avec projets solaires immobiliers (SerenySun INEA) symbolisant pivot vers décarbonation.",
+      "impact": "Valoriser aux clients CRE PACA les projets immobiliers labellisés environnement et capacités énergétiques décarbonées : primes locatives +2-3% attendues pour tertiaire vert certifié 2027.",
       "date": "25/12/2026",
-      "url": "https://www.laprovence.com/article/economie/8206831887840514/la-savonnerie-aixoise-dampa-1975-reinvente-la-savonnette-marseillaise-avec-du-lait-danesse",
+      "url": "https://www.laprovence.com/article/economie/66325580109214/quand-les-toits-d-entreprises-alimentent-tout-le-voisinage-en-electricite",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Taux",
-          "cls": "tt"
+          "label": "Énergie",
+          "cls": "tg"
+        },
+        {
+          "label": "Transition",
+          "cls": "tr"
         }
       ]
     }

@@ -1,13 +1,13 @@
 {
-  "generated_at": "26/12/2026",
+  "generated_at": "27/12/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "Immobilier tertiaire : les toits d'entreprises deviennent sources d'énergie",
-      "body": "Le propriétaire d'immeubles tertiaires INEA entre au capital de SerenySun Energies à hauteur de 21,7% après trois ans de collaboration et quatorze sites équipés. Cette stratégie vise à accélérer le partage d'électricité solaire produite localement entre bureaux, voisins et acteurs des territoires.",
-      "impact": "Pour les transactions de bureaux PACA, valoriser les toits équipés en panneaux solaires et les contrats d'autoconsommation collective comme atout locatif face aux enjeux énergétiques croissants.",
-      "date": "25/12/2026",
-      "url": "https://www.laprovence.com/article/economie/66325580109214/quand-les-toits-d-entreprises-alimentent-tout-le-voisinage-en-electricite",
+      "title": "Sisteron : aides à l'investissement élargies pour commercants",
+      "body": "La CCSB Sisteronais-Buëch étend son enveloppe d'aides aux commerçants et artisans dès 2027, portant l'aide à 7 000€ sur 60 communes. Cette mesure cible le renforcement des activités commerciales et artisanales du territoire régional.",
+      "impact": "Opportunité de développement pour les PME/TPE en Pays de Sisteron ; à valoriser auprès des candidats locataires en quête d'aides à l'investissement.",
+      "date": "26/12/2026",
+      "url": "https://www.laprovence.com/article/societe/1672179495423814/pays-de-sisteron-des-aides-a-l-investissement-renforcees-et-elargies-pour-les-artisans-et-commercants",
       "source": "La Provence",
       "tags": [
         {
@@ -15,56 +15,52 @@
           "cls": "tp"
         },
         {
-          "label": "Immobilier tertiaire",
-          "cls": "tm"
+          "label": "Investissement",
+          "cls": "ti2"
         }
       ]
     },
     {
       "id": "f2",
-      "title": "Commerce : fermeture du BHV signe de tensions en grande distribution",
-      "body": "Le BHV Marais et Parly 2 fermeront définitivement le dimanche 27 décembre 2026 après redressement judiciaire début novembre sans offre de reprise viable. Cette fermeture illustre les difficultés structurelles du commerce physique face aux mutations du retail.",
-      "impact": "Accélérer l'analyse de la vacance commerciale en PACA : privilégier les petites surfaces de 50-200m² en centres-villes dynamiques et vérifier la solidité financière des candidats locataires.",
+      "title": "Revente de cadeaux : baromètre du pouvoir d'achat en berne",
+      "body": "eBay enregistre 330 000 annonces de cadeaux de Noël dès le 25 décembre, reflétant une pratique croissante liée aux tensions sur le pouvoir d'achat. Ce phénomène illustre les difficultés financières des ménages français face aux factures.",
+      "impact": "Signal d'alerte sur la demande commerciale et locative en 2027 ; adapter les stratégies de commercialisation des locaux commerce aux enjeux de trésorerie des petits commerçants.",
       "date": "25/12/2026",
-      "url": "https://www.laprovence.com/article/economie/8332762023795814/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-ce-dimanche-27-decembre-au-soir",
+      "url": "https://www.laprovence.com/article/economie/48553084843197/payer-les-factures-la-revente-des-cadeaux-de-noel-explose-un-signe-inquietant-du-pouvoir-d-achat-en-berne",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Commerce",
-          "cls": "tm"
-        },
-        {
-          "label": "Marché",
+          "label": "Marché PACA",
           "cls": "tm"
         }
       ]
     },
     {
       "id": "f3",
-      "title": "Pouvoir d'achat : revente massive de cadeaux révèle tensions économiques",
-      "body": "eBay enregistrait 330 000 nouvelles annonces de cadeaux de Noël dès le 25 décembre à 7h, illustrant une pratique désormais ancrée de revente pour payer factures et dépenses. Ce phénomène traduit un pouvoir d'achat en berne malgré les apparences festives.",
-      "impact": "Pour les locaux commerciaux et activité PACA, anticiper une demande accrue d'espaces flexibles et de petites surfaces pour le commerce de seconde main et reconditionnement.",
-      "date": "25/12/2026",
-      "url": "https://www.laprovence.com/article/economie/48553084843197/payer-les-factures-la-revente-des-cadeaux-de-noel-explose-un-signe-inquietant-du-pouvoir-d-achat-en-berne",
+      "title": "Friches industrielles : reconversion en résidence, modèle rentable",
+      "body": "La résidence Les Iris à Cheval-Blanc, bâtie sur une friche industrielle, remporte le Palmarès régional de l'habitat 2026. Ce projet de Grand Delta Habitat démontre la viabilité économique et sociale des reconversions immobilières.",
+      "impact": "Valoriser auprès des investisseurs les friches PACA comme gisements d'actifs tertaires reconvertis ; explorer les synergies entre habitat social et locaux d'activité.",
+      "date": "26/12/2026",
+      "url": "https://www.laprovence.com/article/economie/9518706209031114/a-cheval-blanc-une-ancienne-friche-devenue-residence-sociale-les-iris-decroche-un-prix-regional-de-l-habitat",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Conjoncture",
-          "cls": "tm"
-        },
-        {
           "label": "PACA",
           "cls": "tp"
+        },
+        {
+          "label": "Investissement",
+          "cls": "ti2"
         }
       ]
     },
     {
       "id": "f4",
-      "title": "PME PACA : Parlym renforce sa présence internationale en Belgique",
-      "body": "Le groupe marseillais Parlym lance une nouvelle filiale en Belgique après trois ans de présence via De Smet Engineers & Contractors pour accompagner acteurs industrie, énergie et nucléaire. Cette expansion reflète la dynamique des ETI provençales dans l'ingénierie industrielle.",
-      "impact": "Identifier les opportunités immobilières pour héberger les sièges régionaux de groupes en expansion : bureaux modernes 500-1500m² à Marseille-Aix avec accès transport collectif pour attraire talents.",
-      "date": "25/12/2026",
-      "url": "https://www.laprovence.com/article/economie/32594618282961/ingenierie-industrielle-le-marseillais-parlym-ouvre-une-filiale-en-belgique",
+      "title": "Commerces Digne-les-Bains : marché de Noël, bilan mitigé d'attractivité",
+      "body": "Le marché de Noël de Digne-les-Bains (11-24 déc) génère une fréquentation décevante selon les commerçants des chalets. La nouvelle équipe municipale est attendue pour redynamiser l'événement et l'aménagement urbain.",
+      "impact": "Évaluer l'impact des événements commerciaux sur la location de locaux à Digne ; anticiper les besoins de restructuration de l'offre retail locale.",
+      "date": "26/12/2026",
+      "url": "https://www.laprovence.com/article/region/68150388870857/digne-les-bains-les-commercants-des-chalets-appellent-a-davantage-de-feerie-pour-le-prochain-marche-de-noel",
       "source": "La Provence",
       "tags": [
         {
@@ -79,20 +75,16 @@
     },
     {
       "id": "f5",
-      "title": "PME export : Dampa 1975 d'Aix-en-Provence conquiert 35 pays",
-      "body": "La savonnerie aixoise Dampa 1975 lance sa boutique en ligne au Salon du Made in France à Paris, avec ses savons cuits au chaudron et soins solides au lait d'ânesse déjà distribués en 35 pays. Cette success-story illustre la capacité des PME provençales à s'internationaliser sur des niches premium.",
-      "impact": "Proposer des locaux d'activité flexibles 100-300m² à Aix pour accueillir des PME artisanales à fort potentiel export : zones logistiques proches aéroport et axes routiers stratégiques.",
-      "date": "24/12/2026",
-      "url": "https://www.laprovence.com/article/economie/8206831887840514/la-savonnerie-aixoise-dampa-1975-reinvente-la-savonnette-marseillaise-avec-du-lait-danesse",
-      "source": "La Provence",
+      "title": "Euribor 3M 2.15% : contexte de taux pour financement immobilier tertiaire",
+      "body": "L'Euribor 3M se maintient à 2.15% en fin décembre 2026, impactant les coûts de financement des projets tertiaires. Les taux OAT français demeurent stables à 3.70%, reflétant une stabilité relative du marché.",
+      "impact": "Communiquer auprès des investisseurs sur les conditions de financement favorables aux acquisitions/développements de bureaux et locaux d'activité en PACA.",
+      "date": "27/12/2026",
+      "url": "https://www.laprovence.com/article/economie",
+      "source": "Données Marché",
       "tags": [
         {
-          "label": "PACA",
-          "cls": "tp"
-        },
-        {
-          "label": "PME",
-          "cls": "tm"
+          "label": "Taux",
+          "cls": "tt"
         }
       ]
     }
@@ -100,58 +92,50 @@
   "macro": [
     {
       "id": "m1",
-      "title": "OAT 10Y stable à 3,70% : financement long terme immuable",
-      "body": "Les taux obligataires français (OAT 10 ans) demeurent stables à 3,70% fin décembre 2026 dans un contexte de Noël prudent. Euribor 3M reste à 2,15% et BCE maintient ses taux directeurs à 2,15%, créant une stabilité relative pour le financement immobilier.",
-      "impact": "Les conditions de financement long terme pour acquisitions immobilières CRE restent favorables : verrouiller les taux avant toute remontée 2027 anticipée par les marchés.",
-      "date": "26/12/2026",
-      "url": "https://www.laprovence.com/article/economie/",
-      "source": "Données marché",
+      "title": "Berre-l'Étang : torchages pétrochimiques, impact environnemental régional",
+      "body": "Le site pétrochimique de Berre-l'Étang enregistre trois jours d'épisodes de torchage massif d'hydrocarbures (27-29 décembre). Ces émissions soulèvent des enjeux environnementaux et sanitaires locaux.",
+      "impact": "Alerter sur les risques de dépréciation immobilière et les externalités négatives pour les locaux d'activité proches des zones industrielles polluées ; renforcer la due diligence ESG.",
+      "date": "27/12/2026",
+      "url": "https://www.laprovence.com/article/region/8426648274640114/au-moins-trois-jours-depisodes-de-torchages-de-stock-dhydrocarbures-sur-le-site-petrochimique-de-berre-letang",
+      "source": "La Provence",
       "tags": [
         {
-          "label": "Taux OAT",
-          "cls": "tt"
+          "label": "Géopolitique/Énergie",
+          "cls": "tg"
         },
         {
-          "label": "Financement",
-          "cls": "tt"
+          "label": "PACA",
+          "cls": "tp"
         }
       ]
     },
     {
       "id": "m2",
-      "title": "France : conjoncture fragile, inflation maîtrisée à 1,7%",
-      "body": "L'inflation française reste contrôlée à 1,7% fin 2026 malgré tensions ponctuelles observées en revente de cadeaux et révisions pouvoir d'achat. La conjoncture français reste fragile avec des indicateurs de consommation en retrait.",
-      "impact": "Anticiper une consolidation des valeurs locatives bureaux PACA : privilégier qualité actifs et tenants de haut profil pour sécuriser revenus immobiliers en 2027.",
-      "date": "26/12/2026",
-      "url": "https://www.laprovence.com/article/economie/48553084843197/payer-les-factures-la-revente-des-cadeaux-de-noel-explose-un-signe-inquietant-du-pouvoir-d-achat-en-berne",
-      "source": "La Provence",
+      "title": "France : conjoncture fragile, inflation maîtrisée à 1.7%",
+      "body": "L'inflation française se stabilise à 1.7% fin décembre 2026, reflétant une certaine maîtrise des prix malgré les tensions économiques. La reprise reste fragile face aux enjeux de pouvoir d'achat en berne.",
+      "impact": "Contexte inflationniste modéré favorable aux locataires ; anticiper une stagnation des loyers et une pression accrue sur les renouvellements de bail tertiaire en 2027.",
+      "date": "27/12/2026",
+      "url": "https://www.laprovence.com/article/economie",
+      "source": "Données Marché",
       "tags": [
         {
           "label": "Conjoncture",
-          "cls": "tg"
-        },
-        {
-          "label": "Inflation",
-          "cls": "tt"
+          "cls": "tm"
         }
       ]
     },
     {
       "id": "m3",
-      "title": "Énergie : prix Brent stable 96 USD, transition verte accélère",
-      "body": "Le Brent demeure stable à 96 USD/baril en fin décembre 2026 dans contexte géopolitique maîtrisé. Parallèlement, investissements transition énergétique s'accélèrent avec projets solaires immobiliers (SerenySun INEA) symbolisant pivot vers décarbonation.",
-      "impact": "Valoriser aux clients CRE PACA les projets immobiliers labellisés environnement et capacités énergétiques décarbonées : primes locatives +2-3% attendues pour tertiaire vert certifié 2027.",
-      "date": "25/12/2026",
-      "url": "https://www.laprovence.com/article/economie/66325580109214/quand-les-toits-d-entreprises-alimentent-tout-le-voisinage-en-electricite",
-      "source": "La Provence",
+      "title": "BCE 2.15% : politique monétaire stable, OAT 3.70%",
+      "body": "La BCE maintient son taux directeur à 2.15%, soutenant une stabilité relative des marchés obligataires. Les OAT françaises restent ancrées à 3.70%, signalant une confiance modérée envers les finances publiques.",
+      "impact": "Cadre de taux stable pour les emprunts structurants en 2027 ; valoriser la prévisibilité pour les investisseurs tertiaires en PACA face aux rendements obligataires.",
+      "date": "27/12/2026",
+      "url": "https://www.laprovence.com/article/economie",
+      "source": "Données Marché",
       "tags": [
         {
-          "label": "Énergie",
-          "cls": "tg"
-        },
-        {
-          "label": "Transition",
-          "cls": "tr"
+          "label": "Taux/BCE",
+          "cls": "tt"
         }
       ]
     }

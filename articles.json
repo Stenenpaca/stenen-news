@@ -1,66 +1,13 @@
 {
-  "generated_at": "27/12/2026",
+  "generated_at": "28/12/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "Sisteron : aides à l'investissement élargies pour commercants",
-      "body": "La CCSB Sisteronais-Buëch étend son enveloppe d'aides aux commerçants et artisans dès 2027, portant l'aide à 7 000€ sur 60 communes. Cette mesure cible le renforcement des activités commerciales et artisanales du territoire régional.",
-      "impact": "Opportunité de développement pour les PME/TPE en Pays de Sisteron ; à valoriser auprès des candidats locataires en quête d'aides à l'investissement.",
-      "date": "26/12/2026",
-      "url": "https://www.laprovence.com/article/societe/1672179495423814/pays-de-sisteron-des-aides-a-l-investissement-renforcees-et-elargies-pour-les-artisans-et-commercants",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "PACA",
-          "cls": "tp"
-        },
-        {
-          "label": "Investissement",
-          "cls": "ti2"
-        }
-      ]
-    },
-    {
-      "id": "f2",
-      "title": "Revente de cadeaux : baromètre du pouvoir d'achat en berne",
-      "body": "eBay enregistre 330 000 annonces de cadeaux de Noël dès le 25 décembre, reflétant une pratique croissante liée aux tensions sur le pouvoir d'achat. Ce phénomène illustre les difficultés financières des ménages français face aux factures.",
-      "impact": "Signal d'alerte sur la demande commerciale et locative en 2027 ; adapter les stratégies de commercialisation des locaux commerce aux enjeux de trésorerie des petits commerçants.",
-      "date": "25/12/2026",
-      "url": "https://www.laprovence.com/article/economie/48553084843197/payer-les-factures-la-revente-des-cadeaux-de-noel-explose-un-signe-inquietant-du-pouvoir-d-achat-en-berne",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "Marché PACA",
-          "cls": "tm"
-        }
-      ]
-    },
-    {
-      "id": "f3",
-      "title": "Friches industrielles : reconversion en résidence, modèle rentable",
-      "body": "La résidence Les Iris à Cheval-Blanc, bâtie sur une friche industrielle, remporte le Palmarès régional de l'habitat 2026. Ce projet de Grand Delta Habitat démontre la viabilité économique et sociale des reconversions immobilières.",
-      "impact": "Valoriser auprès des investisseurs les friches PACA comme gisements d'actifs tertaires reconvertis ; explorer les synergies entre habitat social et locaux d'activité.",
-      "date": "26/12/2026",
-      "url": "https://www.laprovence.com/article/economie/9518706209031114/a-cheval-blanc-une-ancienne-friche-devenue-residence-sociale-les-iris-decroche-un-prix-regional-de-l-habitat",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "PACA",
-          "cls": "tp"
-        },
-        {
-          "label": "Investissement",
-          "cls": "ti2"
-        }
-      ]
-    },
-    {
-      "id": "f4",
-      "title": "Commerces Digne-les-Bains : marché de Noël, bilan mitigé d'attractivité",
-      "body": "Le marché de Noël de Digne-les-Bains (11-24 déc) génère une fréquentation décevante selon les commerçants des chalets. La nouvelle équipe municipale est attendue pour redynamiser l'événement et l'aménagement urbain.",
-      "impact": "Évaluer l'impact des événements commerciaux sur la location de locaux à Digne ; anticiper les besoins de restructuration de l'offre retail locale.",
-      "date": "26/12/2026",
-      "url": "https://www.laprovence.com/article/region/68150388870857/digne-les-bains-les-commercants-des-chalets-appellent-a-davantage-de-feerie-pour-le-prochain-marche-de-noel",
+      "title": "Comme Avant s'installe à Bouc-Bel-Air : 130 salariés en PACA",
+      "body": "L'entreprise familiale Comme Avant poursuit son développement régional en s'implantant à Bouc-Bel-Air avec 130 collaborateurs. Cette croissance illustre l'attractivité des zones d'activité PACA pour les ETI en quête d'espaces flexibles.",
+      "impact": "Opportunité de transaction locaux d'activité/bureaux : identifier les surfaces 1000-2000m² accessibles en périphérie Aix pour ETI en croissance.",
+      "date": "27/12/2026",
+      "url": "https://www.laprovence.com/article/economie/4967873780236114/l-entreprise-familiale-comme-avant-s-installe-a-bouc-bel-air-et-poursuit-son-developpement-en-2026",
       "source": "La Provence",
       "tags": [
         {
@@ -74,17 +21,70 @@
       ]
     },
     {
-      "id": "f5",
-      "title": "Euribor 3M 2.15% : contexte de taux pour financement immobilier tertiaire",
-      "body": "L'Euribor 3M se maintient à 2.15% en fin décembre 2026, impactant les coûts de financement des projets tertiaires. Les taux OAT français demeurent stables à 3.70%, reflétant une stabilité relative du marché.",
-      "impact": "Communiquer auprès des investisseurs sur les conditions de financement favorables aux acquisitions/développements de bureaux et locaux d'activité en PACA.",
-      "date": "27/12/2026",
-      "url": "https://www.laprovence.com/article/economie",
-      "source": "Données Marché",
+      "id": "f2",
+      "title": "Friches industrielles en résidences : réinvestissement territorial PACA",
+      "body": "À Cheval-Blanc, l'ancienne friche industrielle transformée en résidence sociale Les Iris remporte le Palmarès régional de l'habitat 2026. Cette reconversion démontre la viabilité économique et sociale des projects mixtes sur sites redéveloppés.",
+      "impact": "Évaluer les mutations foncières : identifier friches industrielles PACA éligibles aux aides tertiaire/conversion, créant nouvelles opportunités locatives bureaux et commerces.",
+      "date": "26/12/2026",
+      "url": "https://www.laprovence.com/article/economie/9518706209031114/a-cheval-blanc-une-ancienne-friche-devenue-residence-sociale-les-iris-decroche-un-prix-regional-de-lhabitat",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "PACA",
+          "cls": "tp"
+        },
+        {
+          "label": "Réglementation",
+          "cls": "tr"
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "title": "Euribor 3M stable à 2.15% : financement CRE inchangé",
+      "body": "L'Euribor 3 mois reste stable à 2.15%, confirmant l'environnement de taux rigide pour le refinancement des acquisitions. Cette stabilité préserve les conditions de crédit CRE actuelles en PACA.",
+      "impact": "Conseiller à la clientèle de finaliser les acquisitions avant février 2027 : la stabilité tarifaire actuelle peut basculer rapidement selon l'orientation BCE.",
+      "date": "28/12/2026",
+      "url": "https://www.laprovence.com/article/economie/0",
+      "source": "Données marché",
       "tags": [
         {
           "label": "Taux",
           "cls": "tt"
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "title": "PER déblocable : nouvelle opportunité financement retraite ETI PACA",
+      "body": "Depuis le 27 décembre 2026, les parents d'enfants handicapés peuvent débloquer leur PER, élargissant les possibilités de financement personnel. Cette mesure peut dynamiser l'accès au capital pour dirigeants investisseurs PACA.",
+      "impact": "Proposer aux clients entrepreneurs des stratégies de financement mixte (PER + crédit bancaire) pour acquisitions immobilières d'entreprise.",
+      "date": "27/12/2026",
+      "url": "https://www.laprovence.com/article/economie/4959702070621414/epargne-retraite-les-parents-dun-enfant-handicape-vont-pouvoir-debloquer-leur-per",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "Investissement",
+          "cls": "ti2"
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "title": "Fos-sur-Mer accélère le tournant industriel vert : redynamisation CRE",
+      "body": "L'Opération d'intérêt national à Fos-sur-Mer vise la réindustrialisation décarbonée, créant une demande nouvelle de locaux ateliers/bureaux tertiaires. Cette initiative régionale structure l'offre immobilière d'activité pour 2027-2030.",
+      "impact": "Référencer parcelles/bâtis disponibles secteur Fos-sur-Mer : identifier surfaces tertiaires/activités compatibles avec opérations d'intérêt national (minimum 500m²).",
+      "date": "27/12/2026",
+      "url": "https://www.laprovence.com/article/economie/9395816533623914/operation-dinteret-national-la-commune-de-fos-sur-mer-invitee-a-donner-son-avis-sur-le-tournant-industriel-vert",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "PACA",
+          "cls": "tp"
+        },
+        {
+          "label": "Réglementation",
+          "cls": "tr"
         }
       ]
     }
@@ -92,49 +92,45 @@
   "macro": [
     {
       "id": "m1",
-      "title": "Berre-l'Étang : torchages pétrochimiques, impact environnemental régional",
-      "body": "Le site pétrochimique de Berre-l'Étang enregistre trois jours d'épisodes de torchage massif d'hydrocarbures (27-29 décembre). Ces émissions soulèvent des enjeux environnementaux et sanitaires locaux.",
-      "impact": "Alerter sur les risques de dépréciation immobilière et les externalités négatives pour les locaux d'activité proches des zones industrielles polluées ; renforcer la due diligence ESG.",
-      "date": "27/12/2026",
-      "url": "https://www.laprovence.com/article/region/8426648274640114/au-moins-trois-jours-depisodes-de-torchages-de-stock-dhydrocarbures-sur-le-site-petrochimique-de-berre-letang",
-      "source": "La Provence",
+      "title": "Brut Brent stable à 96 USD : contexte pétrolier maîtrisé",
+      "body": "Le Brut Brent se maintient à 96 USD/baril, reflet d'un équilibre offre-demande stable post-fêtes. Cette stabilité énergétique préserve les coûts exploitation immobilière régionaux.",
+      "impact": "Coûts tertiaires (chauffage, électricité) prévisibles Q1 2027 : intégrer cette stabilité dans modèles de rendement CRE.",
+      "date": "28/12/2026",
+      "url": "https://www.laprovence.com/article/macro/0",
+      "source": "Données marché",
       "tags": [
         {
           "label": "Géopolitique/Énergie",
           "cls": "tg"
-        },
-        {
-          "label": "PACA",
-          "cls": "tp"
         }
       ]
     },
     {
       "id": "m2",
-      "title": "France : conjoncture fragile, inflation maîtrisée à 1.7%",
-      "body": "L'inflation française se stabilise à 1.7% fin décembre 2026, reflétant une certaine maîtrise des prix malgré les tensions économiques. La reprise reste fragile face aux enjeux de pouvoir d'achat en berne.",
-      "impact": "Contexte inflationniste modéré favorable aux locataires ; anticiper une stagnation des loyers et une pression accrue sur les renouvellements de bail tertiaire en 2027.",
-      "date": "27/12/2026",
-      "url": "https://www.laprovence.com/article/economie",
-      "source": "Données Marché",
+      "title": "Inflation France à 1.7% : tendance déflationniste confirmée",
+      "body": "L'inflation française se maintient à 1.7%, traduisant une maîtrise de la pression prix post-crise. Ce contexte déflationniste soutient la stabilité des loyers commerciaux et modère les valorisations immobilières.",
+      "impact": "Valoriser portefeuille PACA : inflation basse justifie reconduction loyers sans hausse significative en 2027.",
+      "date": "28/12/2026",
+      "url": "https://www.laprovence.com/article/macro/0",
+      "source": "Données marché",
       "tags": [
         {
           "label": "Conjoncture",
-          "cls": "tm"
+          "cls": "tt"
         }
       ]
     },
     {
       "id": "m3",
-      "title": "BCE 2.15% : politique monétaire stable, OAT 3.70%",
-      "body": "La BCE maintient son taux directeur à 2.15%, soutenant une stabilité relative des marchés obligataires. Les OAT françaises restent ancrées à 3.70%, signalant une confiance modérée envers les finances publiques.",
-      "impact": "Cadre de taux stable pour les emprunts structurants en 2027 ; valoriser la prévisibilité pour les investisseurs tertiaires en PACA face aux rendements obligataires.",
-      "date": "27/12/2026",
-      "url": "https://www.laprovence.com/article/economie",
-      "source": "Données Marché",
+      "title": "BCE 2.15% : politique monétaire restrictive maintenue",
+      "body": "Le taux directeur BCE reste à 2.15%, confirmant l'orientation restrictive de la Banque Centrale Européenne. Cette stance préserve les conditions de crédit serrées pour le segment CRE jusqu'à mi-2027.",
+      "impact": "Accélérer transactions clients avant nouvelle décision BCE février 2027 : conditions actuelles 2.15% peuvent durcir.",
+      "date": "28/12/2026",
+      "url": "https://www.laprovence.com/article/macro/0",
+      "source": "Données marché",
       "tags": [
         {
-          "label": "Taux/BCE",
+          "label": "Taux BCE",
           "cls": "tt"
         }
       ]

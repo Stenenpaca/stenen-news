@@ -1,13 +1,32 @@
 {
-  "generated_at": "28/12/2026",
+  "generated_at": "29/12/2026",
   "feed": [
     {
       "id": "f1",
-      "title": "Comme Avant s'installe à Bouc-Bel-Air : 130 salariés en PACA",
-      "body": "L'entreprise familiale Comme Avant poursuit son développement régional en s'implantant à Bouc-Bel-Air avec 130 collaborateurs. Cette croissance illustre l'attractivité des zones d'activité PACA pour les ETI en quête d'espaces flexibles.",
-      "impact": "Opportunité de transaction locaux d'activité/bureaux : identifier les surfaces 1000-2000m² accessibles en périphérie Aix pour ETI en croissance.",
-      "date": "27/12/2026",
-      "url": "https://www.laprovence.com/article/economie/4967873780236114/l-entreprise-familiale-comme-avant-s-installe-a-bouc-bel-air-et-poursuit-son-developpement-en-2026",
+      "title": "DPE et réglementation immobilière : changements majeurs 2027",
+      "body": "Le 1er janvier 2027 marque l'entrée en vigueur de nouvelles normes DPE et réglementations immobilières en France. Ces évolutions impactent directement les critères de conformité pour les bureaux et locaux d'activité en PACA.",
+      "impact": "Vérifier la conformité DPE de tous les biens commercialisés et anticiper les mises aux normes pour maintenir la valeur locative en PACA.",
+      "date": "29/12/2026",
+      "url": "https://www.laprovence.com/article/societe/1232915340827815/retraites-gaz-timbres-dpe-tout-ce-qui-change-a-partir-du-1er-janvier-2027",
+      "source": "La Provence",
+      "tags": [
+        {
+          "label": "Réglementation",
+          "cls": "tr"
+        },
+        {
+          "label": "PACA",
+          "cls": "tp"
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "title": "Performance énergétique : priorité immobilière PACA 2027",
+      "body": "Le chèque énergie 2027 débute le 14 janvier, trois mois plus tôt qu'en 2026, répondant à la précarité énergétique de plus d'un foyer sur dix en Provence. Cette mesure souligne l'urgence de rénover un parc immobilier mal isolé.",
+      "impact": "Valoriser les locaux commerciaux et bureaux performants énergétiquement en PACA, opportunité de valorisation locative pour les biens aux normes.",
+      "date": "29/12/2026",
+      "url": "https://www.laprovence.com/article/economie/1177254540331215/cheque-energie-2027-des-le-14-janvier-pourquoi-cette-avance-est-particulierement-attendue-en-provence",
       "source": "La Provence",
       "tags": [
         {
@@ -21,12 +40,12 @@
       ]
     },
     {
-      "id": "f2",
-      "title": "Friches industrielles en résidences : réinvestissement territorial PACA",
-      "body": "À Cheval-Blanc, l'ancienne friche industrielle transformée en résidence sociale Les Iris remporte le Palmarès régional de l'habitat 2026. Cette reconversion démontre la viabilité économique et sociale des projects mixtes sur sites redéveloppés.",
-      "impact": "Évaluer les mutations foncières : identifier friches industrielles PACA éligibles aux aides tertiaire/conversion, créant nouvelles opportunités locatives bureaux et commerces.",
-      "date": "26/12/2026",
-      "url": "https://www.laprovence.com/article/economie/9518706209031114/a-cheval-blanc-une-ancienne-friche-devenue-residence-sociale-les-iris-decroche-un-prix-regional-de-lhabitat",
+      "id": "f3",
+      "title": "Bouc-Bel-Air : secteur activité en dynamique PME PACA",
+      "body": "Comme Avant inaugure une usine de 2 200 m² à Bouc-Bel-Air, exemplifiant la croissance des PME-PMI du secteur manufacture en PACA. Cette expansion témoigne d'une demande soutenue en locaux d'activité performants.",
+      "impact": "Opportunité de structuration d'offre immobilière tertiaire et activité pour les PME en croissance sur l'axe Marseille-Aix, avec demande de surfaces modernes.",
+      "date": "28/12/2026",
+      "url": "https://www.laprovence.com/article/economie/33401000125073/comme-avant-change-d-echelle-a-bouc-bel-air-la-cosmetique-naturelle-en-pleine-ascension",
       "source": "La Provence",
       "tags": [
         {
@@ -34,18 +53,18 @@
           "cls": "tp"
         },
         {
-          "label": "Réglementation",
-          "cls": "tr"
+          "label": "Marché",
+          "cls": "tm"
         }
       ]
     },
     {
-      "id": "f3",
-      "title": "Euribor 3M stable à 2.15% : financement CRE inchangé",
-      "body": "L'Euribor 3 mois reste stable à 2.15%, confirmant l'environnement de taux rigide pour le refinancement des acquisitions. Cette stabilité préserve les conditions de crédit CRE actuelles en PACA.",
-      "impact": "Conseiller à la clientèle de finaliser les acquisitions avant février 2027 : la stabilité tarifaire actuelle peut basculer rapidement selon l'orientation BCE.",
-      "date": "28/12/2026",
-      "url": "https://www.laprovence.com/article/economie/0",
+      "id": "f4",
+      "title": "Taux de financement OAT stable en fin d'année",
+      "body": "À 3,70%, les OAT 10 ans reflètent une stabilité relative des conditions de financement immobilier pour 2027. L'Euribor 3M demeure à 2,15%, soutenant les taux des emprunts structurés.",
+      "impact": "Conditions de crédit favorables pour les investisseurs CRE PACA : anticiper les montages financiers avant la fin Q1 2027.",
+      "date": "29/12/2026",
+      "url": "https://www.banque-france.fr",
       "source": "Données marché",
       "tags": [
         {
@@ -55,27 +74,12 @@
       ]
     },
     {
-      "id": "f4",
-      "title": "PER déblocable : nouvelle opportunité financement retraite ETI PACA",
-      "body": "Depuis le 27 décembre 2026, les parents d'enfants handicapés peuvent débloquer leur PER, élargissant les possibilités de financement personnel. Cette mesure peut dynamiser l'accès au capital pour dirigeants investisseurs PACA.",
-      "impact": "Proposer aux clients entrepreneurs des stratégies de financement mixte (PER + crédit bancaire) pour acquisitions immobilières d'entreprise.",
-      "date": "27/12/2026",
-      "url": "https://www.laprovence.com/article/economie/4959702070621414/epargne-retraite-les-parents-dun-enfant-handicape-vont-pouvoir-debloquer-leur-per",
-      "source": "La Provence",
-      "tags": [
-        {
-          "label": "Investissement",
-          "cls": "ti2"
-        }
-      ]
-    },
-    {
       "id": "f5",
-      "title": "Fos-sur-Mer accélère le tournant industriel vert : redynamisation CRE",
-      "body": "L'Opération d'intérêt national à Fos-sur-Mer vise la réindustrialisation décarbonée, créant une demande nouvelle de locaux ateliers/bureaux tertiaires. Cette initiative régionale structure l'offre immobilière d'activité pour 2027-2030.",
-      "impact": "Référencer parcelles/bâtis disponibles secteur Fos-sur-Mer : identifier surfaces tertiaires/activités compatibles avec opérations d'intérêt national (minimum 500m²).",
-      "date": "27/12/2026",
-      "url": "https://www.laprovence.com/article/economie/9395816533623914/operation-dinteret-national-la-commune-de-fos-sur-mer-invitee-a-donner-son-avis-sur-le-tournant-industriel-vert",
+      "title": "Tourisme PACA : dynamique positive pour zones tertiaires",
+      "body": "Istres enregistre 47 175 visiteurs en 2025 (+9% vs 2024), signe d'une reprise touristique régionale bénéfique aux zones commerciales. Cette dynamique crée une demande accrue pour commerces et services en PACA.",
+      "impact": "Opportunités de transaction pour locaux commerciaux en zones touristiques PACA, avec potentiel de hausse des valeurs locatives.",
+      "date": "29/12/2026",
+      "url": "https://www.laprovence.com/article/tourisme/5789802000856714/l-office-de-tourisme-d-istres-se-porte-bien-avec-47-175-visiteurs-accueillis-en-2025",
       "source": "La Provence",
       "tags": [
         {
@@ -83,8 +87,8 @@
           "cls": "tp"
         },
         {
-          "label": "Réglementation",
-          "cls": "tr"
+          "label": "Marché",
+          "cls": "tm"
         }
       ]
     }
@@ -92,46 +96,54 @@
   "macro": [
     {
       "id": "m1",
-      "title": "Brut Brent stable à 96 USD : contexte pétrolier maîtrisé",
-      "body": "Le Brut Brent se maintient à 96 USD/baril, reflet d'un équilibre offre-demande stable post-fêtes. Cette stabilité énergétique préserve les coûts exploitation immobilière régionaux.",
-      "impact": "Coûts tertiaires (chauffage, électricité) prévisibles Q1 2027 : intégrer cette stabilité dans modèles de rendement CRE.",
-      "date": "28/12/2026",
-      "url": "https://www.laprovence.com/article/macro/0",
-      "source": "Données marché",
+      "title": "Inflation France : 1,7% favorable à l'immobilier tertiaire",
+      "body": "L'inflation modérée à 1,7% en France crée un environnement stable pour les investissements immobiliers d'entreprise. Les rendements réels demeurent attractifs pour les SCPI et fonds de commerce.",
+      "impact": "Contexte favorable aux montages investisseurs CRE : maintien des flux immobiliers d'entreprise sur le marché PACA.",
+      "date": "29/12/2026",
+      "url": "https://www.banque-france.fr",
+      "source": "Données INSEE",
       "tags": [
         {
-          "label": "Géopolitique/Énergie",
+          "label": "Conjoncture",
           "cls": "tg"
         }
       ]
     },
     {
       "id": "m2",
-      "title": "Inflation France à 1.7% : tendance déflationniste confirmée",
-      "body": "L'inflation française se maintient à 1.7%, traduisant une maîtrise de la pression prix post-crise. Ce contexte déflationniste soutient la stabilité des loyers commerciaux et modère les valorisations immobilières.",
-      "impact": "Valoriser portefeuille PACA : inflation basse justifie reconduction loyers sans hausse significative en 2027.",
-      "date": "28/12/2026",
-      "url": "https://www.laprovence.com/article/macro/0",
-      "source": "Données marché",
+      "title": "BCE et taux directeurs : 2,15% stabilité monétaire",
+      "body": "La BCE maintient ses taux directeurs à 2,15%, signalant une pause dans le cycle de resserrement monétaire. Cette stabilité soutient les conditions de financement européen pour 2027.",
+      "impact": "Conditions de crédit stabilisées pour les investisseurs CRE PACA : fenêtre d'opportunité pour sécuriser les taux avant ajustements potentiels.",
+      "date": "29/12/2026",
+      "url": "https://www.ecb.europa.eu",
+      "source": "BCE",
       "tags": [
         {
-          "label": "Conjoncture",
+          "label": "Géopolitique",
+          "cls": "tg"
+        },
+        {
+          "label": "Taux",
           "cls": "tt"
         }
       ]
     },
     {
       "id": "m3",
-      "title": "BCE 2.15% : politique monétaire restrictive maintenue",
-      "body": "Le taux directeur BCE reste à 2.15%, confirmant l'orientation restrictive de la Banque Centrale Européenne. Cette stance préserve les conditions de crédit serrées pour le segment CRE jusqu'à mi-2027.",
-      "impact": "Accélérer transactions clients avant nouvelle décision BCE février 2027 : conditions actuelles 2.15% peuvent durcir.",
+      "title": "Énergie et climat : adaptation prioritaire PACA 2027",
+      "body": "L'année 2026 a connu des records de chaleur et une volatilité énergétique ; le Brent se stabilise à 96 USD/baril. L'adaptation climatique devient un critère majeur de viabilité immobilière en PACA.",
+      "impact": "Évaluer l'impact climatique sur les locaux d'activité et bureaux PACA : refroidissement, isolation, résilience énergétique sont désormais des critères de négociation.",
       "date": "28/12/2026",
-      "url": "https://www.laprovence.com/article/macro/0",
-      "source": "Données marché",
+      "url": "https://www.laprovence.com/article/ecoplanete/24518297846908/les-cinq-actus-environnementales-qui-ont-marque-2026-d-aubagne-a-la-ciotat",
+      "source": "La Provence",
       "tags": [
         {
-          "label": "Taux BCE",
-          "cls": "tt"
+          "label": "Géopolitique",
+          "cls": "tg"
+        },
+        {
+          "label": "Énergie",
+          "cls": "tg"
         }
       ]
     }

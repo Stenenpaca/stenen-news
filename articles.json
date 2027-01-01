@@ -1,93 +1,93 @@
 {
-  "generated_at": "31/12/2026",
+  "generated_at": "01/01/2027",
   "feed": [
     {
       "id": "f1",
-      "title": "Budget 2027 promulgué : stabilité financière retrouvée pour les entreprises",
-      "body": "La promulgation des lois de finances 2027 au Journal officiel assure à la France un cadre budgétaire clair dès le 1er janvier 2027, première fois depuis la crise politique de 2024. Cette stabilité macroéconomique renforce la prévisibilité pour les décisions d'investissement immobilier en région PACA.",
-      "impact": "Les bailleurs et investisseurs CRE PACA peuvent anticiper sereinement les négociations 2027 avec un contexte budgétaire normalisé et des politiques publiques stabilisées.",
+      "title": "Centres-villes PACA : fermetures commerciales et redynamisation",
+      "body": "La boutique L'Occitane en Provence a fermé définitivement son magasin du centre-ville de Manosque le 23 décembre 2026, illustrant les difficultés du retail traditionnel. Parallèlement, Emmaüs ouvre une boutique éphémère à Avignon intra-muros pour un an, marquant une diversification des usages commerciaux en centre-ville.",
+      "impact": "Opportunité de repositionnement des surfaces commerciales vacantes en PACA via des concepts alternatifs ou temporaires, et demande croissante pour des locaux flexibles adaptés aux nouveaux modèles retail.",
       "date": "31/12/2026",
-      "url": "https://www.laprovence.com/article/economie/45992887491814/le-budget-2027-promulgue-au-journal-officiel",
+      "url": "https://www.laprovence.com/article/ecoplanete/1201950321998815/avignon-une-boutique-ephemere-d-emmaues-s-installe-dans-le-centre-ville",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Conjoncture",
-          "cls": "tg"
-        },
-        {
           "label": "PACA",
           "cls": "tp"
+        },
+        {
+          "label": "Commerce",
+          "cls": "tm"
         }
       ]
     },
     {
       "id": "f2",
-      "title": "Augmentations tarifaires 2027 : impact sur les charges d'exploitation immobilière",
-      "body": "L'année 2027 s'ouvre sur une série d'augmentations tarifaires affectant TGV, gaz, timbres et autres services essentiels, maintenant une pression inflationniste modérée. Cette hausse des coûts de fonctionnement impacte directement les budgets d'exploitation des immeubles tertiaires et de commerce.",
-      "impact": "Prévoir une clause d'indexation des loyers 2027 et anticiper la répercussion des charges énergétiques accrues dans les négociations de taux nets avec locataires PACA.",
-      "date": "30/12/2026",
-      "url": "https://www.laprovence.com/article/economie/1425580170317814/tarifs-du-tgv-prix-du-gaz-et-des-timbres-taux-du-livret-a-tout-ce-qui-augmente-en-2027",
+      "title": "Redynamisation économique régionale : technopôles et secteur tertiaire",
+      "body": "Le laboratoire d'astrophysique de Marseille au Technopôle de Château-Gombert consolide son rayonnement international via des partenariats NASA (projets Roman et Prima). Cette dynamique de clusters technologiques renforce l'attractivité du tissu économique PACA pour les activités tertiaires qualifiées.",
+      "impact": "Accélération de la demande de locaux bureaux et activité haut-de-gamme dans les technopôles PACA, particulièrement à Marseille, justifiant des investissements en rénovation et modernisation.",
+      "date": "01/01/2027",
+      "url": "https://www.laprovence.com/article/region/27163760201934/recherche-spatiale-le-laboratoire-d-astrophysique-de-marseille-encore-dans-les-petits-papiers-de-la-nasa",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Inflation",
-          "cls": "tt"
-        },
-        {
           "label": "PACA",
           "cls": "tp"
+        },
+        {
+          "label": "Activité",
+          "cls": "tm"
         }
       ]
     },
     {
       "id": "f3",
-      "title": "Redynamisation commerciale PACA : nouvelles ouvertures de proximité",
-      "body": "Deux nouveaux commerces ont récemment ouvert en PACA : la boulangerie Cruciani à Simiane-Collongue et la boulangerie-vin Saisons à Manosque, illustrant une reprise du secteur commercial de proximité. Ces initiatives témoin d'une dynamique de réoccupation des centres-bourgs.",
-      "impact": "Opportunités de transaction : petits locaux commerce (100-250m²) en centres-villes PACA demeurent demandés ; valoriser les micro-formats polyvalents dans les stratégies de relocation.",
-      "date": "31/12/2026",
-      "url": "https://www.laprovence.com/article/region/63584893099316/avec-la-boulangerie-cruciani-le-commerce-de-proximite-reprend-du-service-en-plein-coeur-de-simiane-collongue",
+      "title": "Modernisation infrastruktur port et logistique PACA",
+      "body": "Les travaux de rénovation de l'avenue du port à Port-Saint-Louis-du-Rhône reprennent le 4 janvier 2027, entre l'avenue Pierre Gabrielli et la rue Guy Môquet. Cette modernisation du corridor logistique Rhône-port renforce l'infrastructure tertiaire et d'activité en zone côtière.",
+      "impact": "Amélioration des conditions d'accès aux zones portuaires PACA et hausse de la valeur des locaux activité logistique et entreposage à proximité des axes rénovés.",
+      "date": "01/01/2027",
+      "url": "https://www.laprovence.com/article/politique/2010552557964114/port-saint-louis-du-rhone-les-travaux-de-renovation-de-lavenue-du-port-reprendront-le-4-janvier",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Commerce",
-          "cls": "tm"
-        },
-        {
           "label": "PACA",
           "cls": "tp"
+        },
+        {
+          "label": "Infrastructure",
+          "cls": "tm"
         }
       ]
     },
     {
       "id": "f4",
-      "title": "Formation professionnelle tertiaire : l'Afpa répond aux besoins de compétences",
-      "body": "L'Afpa d'Istres propose des formations courtes et opérationnelles alignées sur les demandes actuelles des recruteurs du secteur tertiaire. Cette offre de montée en compétences reflète l'évolution rapide des métiers du tertiaire et les besoins structurels de l'économie locale.",
-      "impact": "Pour les mandants immobilier, identifier les entreprises de services tertiaires en croissance (formation, digital, BPO) comme prospects qualifiés pour locaux flexibles et modulables.",
-      "date": "30/12/2026",
-      "url": "https://www.laprovence.com/article/economie/55508256134266/lafpa-distres-propose-des-formations-courtes-pour-developper-ses-competences-et-saisir-de-nouvelles-opportunites",
+      "title": "Taux de financement stabilisés : contexte favorable transactions CRE",
+      "body": "L'Euribor 3M se stabilise à 2,15% et les OAT françaises à 3,70% en début 2027, après une année 2026 marquée par des tensions géopolitiques. Ces niveaux de taux restent accessibles pour les financements immobiliers d'entreprise en PACA.",
+      "impact": "Fenêtre de financement toujours favorable pour les transactions bureaux et activité en PACA avant d'éventuelles remontées de taux, justifiant une accélération des acquisitions en début d'année 2027.",
+      "date": "01/01/2027",
+      "url": "https://www.laprovence.com/article/economie/53385265552174/bourse-de-paris-le-cac-40-a-gagne-2-80-sur-toute-l-annee-2026",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Marché tertiaire",
-          "cls": "tm"
+          "label": "Taux",
+          "cls": "tt"
         },
         {
-          "label": "PACA",
-          "cls": "tp"
+          "label": "Financement",
+          "cls": "tt"
         }
       ]
     },
     {
       "id": "f5",
-      "title": "Deeptech marseillaise : succès exportation et impact écosystème immobilier",
-      "body": "Enogia, deeptech marseillaise, enregistre +57% de croissance en 2025 et signe son plus gros contrat (10M€) au Japon pour une centrale géothermique. Ce succès catalyse la demande de bureaux R&D et espaces innovation dans l'écosystème Marseille-PACA.",
-      "impact": "Accélérateur d'opportunités : rechercher des mandats flex-office et R&D auprès des entreprises cleantech PACA ; repositionner offre immobilière sur proximité écosystèmes innovation (Marseille, Sophia Antipolis).",
-      "date": "30/12/2026",
-      "url": "https://www.laprovence.com/article/economie/29552586921928/enogia-du-pari-marseillais-de-la-micro-turbomachine-au-contrat-record-au-japon",
+      "title": "Dynamique automobile booste secteur activité industrielle",
+      "body": "Le marché automobile français a rebondi de 6,55% en 2026, dopé par l'essor des véhicules électriques et malgré une concurrence accrue des acteurs non-européens. Cette reprise du secteur automobile bénéficie directement aux zones d'activité et logistique régionales liées à la filière.",
+      "impact": "Renforcement de la demande locaux activité et entreposage en PACA pour les chaînes de valeur automobiles électriques et logistique de distribution.",
+      "date": "01/01/2027",
+      "url": "https://www.laprovence.com/article/economie/1271790862228415/spectaculaire-rebondissement-des-ventes-de-voitures-neuves-plus-6-55-en-2026-selon-les-professionnels",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Secteur Tech",
+          "label": "Activité",
           "cls": "tm"
         },
         {
@@ -100,58 +100,54 @@
   "macro": [
     {
       "id": "m1",
-      "title": "Budget 2027 validé : stabilité macroéconomique retrouvée en France",
-      "body": "Le Conseil constitutionnel a validé l'essentiel du budget 2027, censurant uniquement la taxe lapin. Cette validation assure au cadre français une trajectoire budgétaire claire dès janvier 2027, première certitude depuis la crise politique post-dissolution 2024.",
-      "impact": "Contexte macro-français stabilisé : facilite la structuration des financements immobiliers longs et renforce la confiance des investisseurs instititutionnels pour acquisitions CRE.",
-      "date": "30/12/2026",
-      "url": "https://www.laprovence.com/article/economie/1629326971874914/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-securite-sociale-pour-2027",
+      "title": "Choc énergétique 2026 : Brent +48% sur tensions Moyen-Orient",
+      "body": "Le baril de Brent a bondi de 48,45% à 90,33 USD en 2026, tandis que le WTI américain a grimpé de 40,84% à 80,87 USD, propulsés par les tensions géopolitiques en Moyen-Orient. Cette hausse significative des coûts énergétiques pèse sur les dépenses d'exploitation immobilière française.",
+      "impact": "Hausse des charges énergétiques des bâtiments tertiaires PACA impactant les baux commerciaux et d'activité ; valorisation accrue de l'efficacité énergétique et décret tertiaire dans la négociation.",
+      "date": "31/12/2026",
+      "url": "https://www.laprovence.com/article/france-monde/88189184388232/bourses-mondiales-une-annee-2026-dans-le-vert-mais-a-plusieurs-vitesses",
       "source": "La Provence",
       "tags": [
         {
-          "label": "Politique budgétaire",
+          "label": "Géopolitique",
           "cls": "tg"
         },
         {
-          "label": "France",
+          "label": "Énergie",
           "cls": "tg"
         }
       ]
     },
     {
       "id": "m2",
-      "title": "Données marchés financiers : OAT/Euribor/BCE stables en fin d'année 2026",
-      "body": "Au 31/12/2026, les taux d'intérêt longs français se maintiennent à 3.70% (OAT), l'Euribor 3M à 2.15% et le taux directeur BCE à 2.15%. Cette stabilité tarifaire en fin d'exercice soutient la finançabilité des opérations immobilières longues sans choc de taux majeur.",
-      "impact": "Conditions de crédit immobilier demeurent accessibles : arbitrer rapidement les acquisitions CRE PACA avant fin Q1 2027 si anticipation de remontée taux supérieure à 25bps.",
+      "title": "Conjoncture française : CAC40 à la traîne avec +2,80% vs Stoxx +11,92%",
+      "body": "Le CAC 40 affiche une performance faible de +2,80% en 2026 comparé aux +10,42% de 2025, tandis que l'indice paneuropéen Stoxx Europe 600 gagne 11,92%. La France reste en retard par rapport à ses homologues européens malgré la dynamique de l'IA.",
+      "impact": "Contexte d'incertitude macroéconomique française freinant les décisions d'investissement immobilier tertiaire PACA ; valorisations moins dynamiques que régions européennes comparables.",
       "date": "31/12/2026",
-      "url": "https://donnees-marche-stenen.ref",
-      "source": "Données marché",
+      "url": "https://www.laprovence.com/article/economie/53385265552174/bourse-de-paris-le-cac-40-a-gagne-2-80-sur-toute-l-annee-2026",
+      "source": "La Provence",
       "tags": [
         {
-          "label": "Taux OAT/Euribor",
-          "cls": "tt"
-        },
-        {
-          "label": "BCE",
-          "cls": "tt"
+          "label": "Conjoncture",
+          "cls": "tm"
         }
       ]
     },
     {
       "id": "m3",
-      "title": "Inflation France 2026 modérée : 1.7% annualisé, conjoncture maîtrisée",
-      "body": "L'inflation française clôt 2026 à 1.7% annualisé, reflet d'une conjoncture maîtrisée et d'une politique monétaire bien calibrée de la BCE. Ce contexte d'inflation basse limite les risques de révision majeure des politiques d'indexation immobilière.",
-      "impact": "Stabilité du pouvoir d'achat locataires 2027 : construire les valorisations CRE sur base 1.5-2.0% revalorisation annuelle maximale sans décrochage demand-side.",
-      "date": "31/12/2026",
-      "url": "https://donnees-marche-stenen.ref",
-      "source": "Données marché",
+      "title": "Politique monétaire : BCE stable 2,15%, inflation contrôlée 1,7%",
+      "body": "La BCE maintient ses taux directeurs à 2,15% en début 2027, dans un contexte d'inflation française modérée à 1,7%. Les tensions géopolitiques et chocs énergétiques restent surveillés mais ne justifient pas de nouveau cycle restrictif immédiat.",
+      "impact": "Stabilité des conditions de financement pour projets CRE en PACA ; inflexion positive possible si inflation demeure maîtrisée, soutenant les décisions de transactions au T1 2027.",
+      "date": "01/01/2027",
+      "url": "https://www.laprovence.com/article/economie/53385265552174/bourse-de-paris-le-cac-40-a-gagne-2-80-sur-toute-l-annee-2026",
+      "source": "La Provence",
       "tags": [
         {
-          "label": "Inflation",
+          "label": "Taux",
           "cls": "tt"
         },
         {
-          "label": "Conjoncture",
-          "cls": "tg"
+          "label": "Inflation",
+          "cls": "tt"
         }
       ]
     }
